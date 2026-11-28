@@ -1,8 +1,24 @@
 {
   "round": 17,
   "max_z_klubu": 3,
-  "formation": "4-3-3",
+  "formation": "3-4-3",
   "players": [
+    {
+      "position": "MID",
+      "id": 1327,
+      "name": "Kacper Urbański",
+      "team": "górnik zabrze",
+      "predicted": 6.5,
+      "actual": null,
+      "opponents": [
+        "Pogoń Szczecin"
+      ],
+      "is_home_list": [
+        false
+      ],
+      "fixtures_count": 1,
+      "is_captain": false
+    },
     {
       "position": "DEF",
       "id": 2123,
@@ -52,6 +68,22 @@
       "is_captain": false
     },
     {
+      "position": "MID",
+      "id": 2747,
+      "name": "Hugo Vallejo",
+      "team": "piast gliwice",
+      "predicted": 6.7,
+      "actual": null,
+      "opponents": [
+        "Jagiellonia Białystok"
+      ],
+      "is_home_list": [
+        true
+      ],
+      "fixtures_count": 1,
+      "is_captain": false
+    },
+    {
       "position": "DEF",
       "id": 1225,
       "name": "Jan Grzesik",
@@ -72,7 +104,7 @@
       "id": 2325,
       "name": "Erick Otieno",
       "team": "raków częstochowa",
-      "predicted": 7.6,
+      "predicted": 7.0,
       "actual": null,
       "opponents": [
         "Radomiak Radom"
@@ -100,46 +132,14 @@
       "is_captain": false
     },
     {
-      "position": "MID",
-      "id": 1092,
-      "name": "Piotr Samiec-Talar",
-      "team": "śląsk wrocław",
-      "predicted": 7.1,
-      "actual": null,
-      "opponents": [
-        "Wisła Płock"
-      ],
-      "is_home_list": [
-        false
-      ],
-      "fixtures_count": 1,
-      "is_captain": false
-    },
-    {
       "position": "FWD",
       "id": 95,
       "name": "Karol Świderski",
       "team": "widzew łódź",
-      "predicted": 6.8,
+      "predicted": 6.6,
       "actual": null,
       "opponents": [
         "Cracovia"
-      ],
-      "is_home_list": [
-        false
-      ],
-      "fixtures_count": 1,
-      "is_captain": false
-    },
-    {
-      "position": "DEF",
-      "id": 2869,
-      "name": "Jakub Krzyżanowski",
-      "team": "wisła kraków",
-      "predicted": 7.3,
-      "actual": null,
-      "opponents": [
-        "Zagłębie Lubin"
       ],
       "is_home_list": [
         false
@@ -152,7 +152,7 @@
       "id": 724,
       "name": "Zlatan Alomerović",
       "team": "zagłębie lubin",
-      "predicted": 8.1,
+      "predicted": 6.2,
       "actual": null,
       "opponents": [
         "Wisła Kraków"
@@ -181,5 +181,5 @@
     }
   ],
   "captain": "Pablo Rodríguez",
-  "predicted_total": 109.0
+  "predicted_total": 105.1
 }

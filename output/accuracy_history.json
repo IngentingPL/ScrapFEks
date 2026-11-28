@@ -4770,17 +4770,23 @@
   {
     "round": 16,
     "date": "2026-11-28",
-    "mae": 3.6,
+    "mae": 3.3,
     "mae_by_pos": {
-      "BR": 2.4,
-      "OBR": 3.3,
-      "POM": 4.8,
-      "NAP": 5.8
+      "BR": 3.3,
+      "OBR": 3.6,
+      "POM": 3.0,
+      "NAP": 2.6
     },
-    "top10_mae": 4.5,
+    "top10_mae": 5.0,
     "hit_rate": 0.5,
-    "sample_size": 18,
+    "sample_size": 42,
     "worst_misses": [
+      {
+        "name": "Pau Resta",
+        "predicted": 2.3,
+        "actual": 12,
+        "error": -9.7
+      },
       {
         "name": "Kacper Urbański",
         "predicted": 4.6,
@@ -4800,51 +4806,90 @@
         "error": 6.8
       },
       {
-        "name": "Maksym Chłań",
-        "predicted": 1.5,
-        "actual": 8,
-        "error": -6.5
-      },
-      {
-        "name": "Patryk Makuch",
-        "predicted": 7.8,
-        "actual": 2,
-        "error": 5.8
+        "name": "Zlatan Alomerović",
+        "predicted": 7.5,
+        "actual": 1,
+        "error": 6.5
       }
     ],
     "best_hits": [
       {
-        "name": "Peter González",
-        "predicted": 3.6,
-        "actual": 3,
-        "error": 0.6
+        "name": "Steve Kapuadi",
+        "predicted": 5.9,
+        "actual": 6,
+        "error": -0.1
       },
       {
-        "name": "Jakub Lewicki",
-        "predicted": 3.9,
-        "actual": 3,
-        "error": 0.9
-      },
-      {
-        "name": "José Manuel Josema",
-        "predicted": 2.9,
+        "name": "Ángel Rodado",
+        "predicted": 2.1,
         "actual": 2,
-        "error": 0.9
+        "error": 0.1
       },
       {
-        "name": "Juande Rivas",
-        "predicted": 4.3,
-        "actual": 3,
-        "error": 1.3
+        "name": "Adam Ciućka",
+        "predicted": 1.1,
+        "actual": 1,
+        "error": 0.1
       },
       {
-        "name": "Philipp Schulze",
-        "predicted": 3.4,
-        "actual": 2,
-        "error": 1.4
+        "name": "Bartosz Nowak",
+        "predicted": 6.6,
+        "actual": 7,
+        "error": -0.4
+      },
+      {
+        "name": "Rony Lopes",
+        "predicted": 4.4,
+        "actual": 5,
+        "error": -0.6
       }
     ],
     "details": [
+      {
+        "player_id": "1931",
+        "name": "Steve Kapuadi",
+        "position": "OBR",
+        "team": "widzew łódź",
+        "predicted": 5.9,
+        "actual": 6,
+        "error": -0.1
+      },
+      {
+        "player_id": "2881",
+        "name": "Ángel Rodado",
+        "position": "NAP",
+        "team": "wisła kraków",
+        "predicted": 2.1,
+        "actual": 2,
+        "error": 0.1
+      },
+      {
+        "player_id": "2893",
+        "name": "Adam Ciućka",
+        "position": "POM",
+        "team": "śląsk wrocław",
+        "predicted": 1.1,
+        "actual": 1,
+        "error": 0.1
+      },
+      {
+        "player_id": "480",
+        "name": "Bartosz Nowak",
+        "position": "POM",
+        "team": "gks katowice",
+        "predicted": 6.6,
+        "actual": 7,
+        "error": -0.4
+      },
+      {
+        "player_id": "3004",
+        "name": "Rony Lopes",
+        "position": "POM",
+        "team": "motor lublin",
+        "predicted": 4.4,
+        "actual": 5,
+        "error": -0.6
+      },
       {
         "player_id": "2943",
         "name": "Peter González",
@@ -4853,6 +4898,24 @@
         "predicted": 3.6,
         "actual": 3,
         "error": 0.6
+      },
+      {
+        "player_id": "1880",
+        "name": "Ilja Szkurin",
+        "position": "NAP",
+        "team": "gks katowice",
+        "predicted": 2.6,
+        "actual": 2,
+        "error": 0.6
+      },
+      {
+        "player_id": "2417",
+        "name": "Filip Luberecki",
+        "position": "OBR",
+        "team": "motor lublin",
+        "predicted": 1.8,
+        "actual": 1,
+        "error": 0.8
       },
       {
         "player_id": "2016",
@@ -4882,6 +4945,15 @@
         "error": 1.3
       },
       {
+        "player_id": "2671",
+        "name": "Karol Czubak",
+        "position": "NAP",
+        "team": "motor lublin",
+        "predicted": 3.4,
+        "actual": 2,
+        "error": 1.4
+      },
+      {
         "player_id": "2895",
         "name": "Philipp Schulze",
         "position": "BR",
@@ -4889,6 +4961,15 @@
         "predicted": 3.4,
         "actual": 2,
         "error": 1.4
+      },
+      {
+        "player_id": "2659",
+        "name": "Marcel Łubik",
+        "position": "BR",
+        "team": "wisła kraków",
+        "predicted": 4.6,
+        "actual": 3,
+        "error": 1.6
       },
       {
         "player_id": "2924",
@@ -4918,6 +4999,15 @@
         "error": 2.3
       },
       {
+        "player_id": "2531",
+        "name": "Gašper Tratnik",
+        "position": "BR",
+        "team": "motor lublin",
+        "predicted": 1.4,
+        "actual": 4,
+        "error": -2.6
+      },
+      {
         "player_id": "2747",
         "name": "Hugo Vallejo",
         "position": "POM",
@@ -4925,6 +5015,24 @@
         "predicted": 7.7,
         "actual": 5,
         "error": 2.7
+      },
+      {
+        "player_id": "2940",
+        "name": "Mario García",
+        "position": "OBR",
+        "team": "widzew łódź",
+        "predicted": 3.2,
+        "actual": 6,
+        "error": -2.8
+      },
+      {
+        "player_id": "374",
+        "name": "Alan Uryga",
+        "position": "OBR",
+        "team": "wisła kraków",
+        "predicted": 4.9,
+        "actual": 2,
+        "error": 2.9
       },
       {
         "player_id": "701",
@@ -4936,6 +5044,24 @@
         "error": 3.0
       },
       {
+        "player_id": "2423",
+        "name": "Mbaye N'Diaye",
+        "position": "POM",
+        "team": "motor lublin",
+        "predicted": 4.1,
+        "actual": 1,
+        "error": 3.1
+      },
+      {
+        "player_id": "1673",
+        "name": "Przemysław Banaszak",
+        "position": "NAP",
+        "team": "śląsk wrocław",
+        "predicted": 3.5,
+        "actual": 0,
+        "error": 3.5
+      },
+      {
         "player_id": "2848",
         "name": "Ondřej Zmrzlý",
         "position": "OBR",
@@ -4943,6 +5069,24 @@
         "predicted": 5.6,
         "actual": 2,
         "error": 3.6
+      },
+      {
+        "player_id": "2801",
+        "name": "Bartłomiej Drągowski",
+        "position": "BR",
+        "team": "widzew łódź",
+        "predicted": 3.2,
+        "actual": 7,
+        "error": -3.8
+      },
+      {
+        "player_id": "2869",
+        "name": "Jakub Krzyżanowski",
+        "position": "OBR",
+        "team": "wisła kraków",
+        "predicted": 5.9,
+        "actual": 2,
+        "error": 3.9
       },
       {
         "player_id": "1411",
@@ -4954,6 +5098,24 @@
         "error": 4.0
       },
       {
+        "player_id": "2877",
+        "name": "Julius Ertlthaler",
+        "position": "POM",
+        "team": "wisła kraków",
+        "predicted": 6.1,
+        "actual": 2,
+        "error": 4.1
+      },
+      {
+        "player_id": "95",
+        "name": "Karol Świderski",
+        "position": "NAP",
+        "team": "widzew łódź",
+        "predicted": 7.4,
+        "actual": 3,
+        "error": 4.4
+      },
+      {
         "player_id": "166",
         "name": "Rafał Janicki",
         "position": "OBR",
@@ -4961,6 +5123,42 @@
         "predicted": 3.6,
         "actual": 8,
         "error": -4.4
+      },
+      {
+        "player_id": "1925",
+        "name": "Gabriel Kobylak",
+        "position": "BR",
+        "team": "gks katowice",
+        "predicted": 3.5,
+        "actual": 8,
+        "error": -4.5
+      },
+      {
+        "player_id": "2577",
+        "name": "Josip Ćorluka",
+        "position": "OBR",
+        "team": "zagłębie lubin",
+        "predicted": 5.7,
+        "actual": 1,
+        "error": 4.7
+      },
+      {
+        "player_id": "994",
+        "name": "Lukas Klemenz",
+        "position": "OBR",
+        "team": "gks katowice",
+        "predicted": 3.1,
+        "actual": 8,
+        "error": -4.9
+      },
+      {
+        "player_id": "1455",
+        "name": "Aleks Ławniczak",
+        "position": "OBR",
+        "team": "zagłębie lubin",
+        "predicted": 6.0,
+        "actual": 1,
+        "error": 5.0
       },
       {
         "player_id": "1168",
@@ -4972,13 +5170,22 @@
         "error": 5.8
       },
       {
-        "player_id": "2406",
-        "name": "Maksym Chłań",
+        "player_id": "1092",
+        "name": "Piotr Samiec-Talar",
         "position": "POM",
-        "team": "górnik zabrze",
-        "predicted": 1.5,
-        "actual": 8,
-        "error": -6.5
+        "team": "śląsk wrocław",
+        "predicted": 7.1,
+        "actual": 1,
+        "error": 6.1
+      },
+      {
+        "player_id": "724",
+        "name": "Zlatan Alomerović",
+        "position": "BR",
+        "team": "zagłębie lubin",
+        "predicted": 7.5,
+        "actual": 1,
+        "error": 6.5
       },
       {
         "player_id": "1853",
@@ -5006,6 +5213,15 @@
         "predicted": 4.6,
         "actual": 14,
         "error": -9.4
+      },
+      {
+        "player_id": "2454",
+        "name": "Pau Resta",
+        "position": "OBR",
+        "team": "gks katowice",
+        "predicted": 2.3,
+        "actual": 12,
+        "error": -9.7
       }
     ],
     "predictions": [
