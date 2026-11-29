@@ -4770,17 +4770,29 @@
   {
     "round": 16,
     "date": "2026-11-29",
-    "mae": 3.3,
+    "mae": 3.4,
     "mae_by_pos": {
       "BR": 3.3,
-      "OBR": 3.6,
-      "POM": 3.0,
-      "NAP": 2.6
+      "OBR": 3.8,
+      "POM": 2.8,
+      "NAP": 3.7
     },
-    "top10_mae": 5.0,
-    "hit_rate": 0.5,
-    "sample_size": 42,
+    "top10_mae": 6.4,
+    "hit_rate": 0.52,
+    "sample_size": 75,
     "worst_misses": [
+      {
+        "name": "Jan Grzesik",
+        "predicted": 15.0,
+        "actual": 1,
+        "error": 14.0
+      },
+      {
+        "name": "Jordi Sánchez",
+        "predicted": 4.2,
+        "actual": 15,
+        "error": -10.8
+      },
       {
         "name": "Pau Resta",
         "predicted": 2.3,
@@ -4794,25 +4806,19 @@
         "error": -9.4
       },
       {
-        "name": "Erick Otieno",
-        "predicted": 9.0,
-        "actual": 1,
-        "error": 8.0
-      },
-      {
-        "name": "Bogdan Racovițan",
-        "predicted": 7.8,
-        "actual": 1,
-        "error": 6.8
-      },
-      {
-        "name": "Zlatan Alomerović",
-        "predicted": 7.5,
-        "actual": 1,
-        "error": 6.5
+        "name": "Michał Gurgul",
+        "predicted": 9.3,
+        "actual": 0,
+        "error": 9.3
       }
     ],
     "best_hits": [
+      {
+        "name": "Tobiasz Mras",
+        "predicted": 1.0,
+        "actual": 1,
+        "error": 0.0
+      },
       {
         "name": "Steve Kapuadi",
         "predicted": 5.9,
@@ -4826,25 +4832,28 @@
         "error": 0.1
       },
       {
+        "name": "Tobias Christensen",
+        "predicted": 2.1,
+        "actual": 2,
+        "error": 0.1
+      },
+      {
         "name": "Adam Ciućka",
         "predicted": 1.1,
         "actual": 1,
         "error": 0.1
-      },
-      {
-        "name": "Bartosz Nowak",
-        "predicted": 6.6,
-        "actual": 7,
-        "error": -0.4
-      },
-      {
-        "name": "Rony Lopes",
-        "predicted": 4.4,
-        "actual": 5,
-        "error": -0.6
       }
     ],
     "details": [
+      {
+        "player_id": "2306",
+        "name": "Tobiasz Mras",
+        "position": "POM",
+        "team": "wieczysta kraków",
+        "predicted": 1.0,
+        "actual": 1,
+        "error": 0.0
+      },
       {
         "player_id": "1931",
         "name": "Steve Kapuadi",
@@ -4859,6 +4868,15 @@
         "name": "Ángel Rodado",
         "position": "NAP",
         "team": "wisła kraków",
+        "predicted": 2.1,
+        "actual": 2,
+        "error": 0.1
+      },
+      {
+        "player_id": "2901",
+        "name": "Tobias Christensen",
+        "position": "POM",
+        "team": "wieczysta kraków",
         "predicted": 2.1,
         "actual": 2,
         "error": 0.1
@@ -4909,6 +4927,24 @@
         "error": 0.6
       },
       {
+        "player_id": "2490",
+        "name": "Darko Čurlinov",
+        "position": "POM",
+        "team": "pogoń szczecin",
+        "predicted": 3.3,
+        "actual": 4,
+        "error": -0.7
+      },
+      {
+        "player_id": "765",
+        "name": "Jesús Imaz",
+        "position": "POM",
+        "team": "jagiellonia białystok",
+        "predicted": 7.2,
+        "actual": 8,
+        "error": -0.8
+      },
+      {
         "player_id": "2417",
         "name": "Filip Luberecki",
         "position": "OBR",
@@ -4936,6 +4972,15 @@
         "error": 0.9
       },
       {
+        "player_id": "2384",
+        "name": "Borja Galán",
+        "position": "OBR",
+        "team": "gks katowice",
+        "predicted": 2.2,
+        "actual": 1,
+        "error": 1.2
+      },
+      {
         "player_id": "2728",
         "name": "Juande Rivas",
         "position": "OBR",
@@ -4943,6 +4988,15 @@
         "predicted": 4.3,
         "actual": 3,
         "error": 1.3
+      },
+      {
+        "player_id": "923",
+        "name": "Rafał Augustyniak",
+        "position": "OBR",
+        "team": "legia warszawa",
+        "predicted": 4.6,
+        "actual": 6,
+        "error": -1.4
       },
       {
         "player_id": "2671",
@@ -4963,6 +5017,15 @@
         "error": 1.4
       },
       {
+        "player_id": "1540",
+        "name": "Norbert Wojtuszek",
+        "position": "OBR",
+        "team": "jagiellonia białystok",
+        "predicted": 1.6,
+        "actual": 3,
+        "error": -1.4
+      },
+      {
         "player_id": "2659",
         "name": "Marcel Łubik",
         "position": "BR",
@@ -4981,6 +5044,51 @@
         "error": 1.7
       },
       {
+        "player_id": "1319",
+        "name": "Paweł Wszołek",
+        "position": "OBR",
+        "team": "legia warszawa",
+        "predicted": 4.3,
+        "actual": 6,
+        "error": -1.7
+      },
+      {
+        "player_id": "2491",
+        "name": "Maciej Wojciechowski",
+        "position": "POM",
+        "team": "pogoń szczecin",
+        "predicted": 2.3,
+        "actual": 4,
+        "error": -1.7
+      },
+      {
+        "player_id": "2945",
+        "name": "Rodrigo Conceicao",
+        "position": "OBR",
+        "team": "jagiellonia białystok",
+        "predicted": 3.9,
+        "actual": 2,
+        "error": 1.9
+      },
+      {
+        "player_id": "2431",
+        "name": "Rúben Vinagre",
+        "position": "OBR",
+        "team": "legia warszawa",
+        "predicted": 4.0,
+        "actual": 6,
+        "error": -2.0
+      },
+      {
+        "player_id": "1126",
+        "name": "Kamil Piątkowski",
+        "position": "OBR",
+        "team": "legia warszawa",
+        "predicted": 3.9,
+        "actual": 6,
+        "error": -2.1
+      },
+      {
         "player_id": "1299",
         "name": "Jean Carlos Silva",
         "position": "OBR",
@@ -4990,6 +5098,24 @@
         "error": 2.1
       },
       {
+        "player_id": "1026",
+        "name": "Mateusz Lis",
+        "position": "BR",
+        "team": "lech poznań",
+        "predicted": 3.2,
+        "actual": 1,
+        "error": 2.2
+      },
+      {
+        "player_id": "2902",
+        "name": "Lucas Piazón",
+        "position": "POM",
+        "team": "wieczysta kraków",
+        "predicted": 3.2,
+        "actual": 1,
+        "error": 2.2
+      },
+      {
         "player_id": "2781",
         "name": "Žan Rogelj",
         "position": "OBR",
@@ -4997,6 +5123,42 @@
         "predicted": 3.3,
         "actual": 1,
         "error": 2.3
+      },
+      {
+        "player_id": "2698",
+        "name": "Leo Bengtsson",
+        "position": "POM",
+        "team": "lech poznań",
+        "predicted": 4.5,
+        "actual": 2,
+        "error": 2.5
+      },
+      {
+        "player_id": "1507",
+        "name": "Łukasz Zjawiński",
+        "position": "NAP",
+        "team": "legia warszawa",
+        "predicted": 5.6,
+        "actual": 3,
+        "error": 2.6
+      },
+      {
+        "player_id": "1464",
+        "name": "Kajetan Szmyt",
+        "position": "POM",
+        "team": "jagiellonia białystok",
+        "predicted": 4.6,
+        "actual": 2,
+        "error": 2.6
+      },
+      {
+        "player_id": "2805",
+        "name": "Otto Hindrich",
+        "position": "BR",
+        "team": "legia warszawa",
+        "predicted": 3.4,
+        "actual": 6,
+        "error": -2.6
       },
       {
         "player_id": "2531",
@@ -5053,6 +5215,15 @@
         "error": 3.1
       },
       {
+        "player_id": "2821",
+        "name": "Attila Szalai",
+        "position": "OBR",
+        "team": "pogoń szczecin",
+        "predicted": 1.8,
+        "actual": 5,
+        "error": -3.2
+      },
+      {
         "player_id": "1673",
         "name": "Przemysław Banaszak",
         "position": "NAP",
@@ -5071,12 +5242,30 @@
         "error": 3.6
       },
       {
+        "player_id": "2767",
+        "name": "Yannick Agnero",
+        "position": "NAP",
+        "team": "lech poznań",
+        "predicted": 5.7,
+        "actual": 2,
+        "error": 3.7
+      },
+      {
         "player_id": "2801",
         "name": "Bartłomiej Drągowski",
         "position": "BR",
         "team": "widzew łódź",
         "predicted": 3.2,
         "actual": 7,
+        "error": -3.8
+      },
+      {
+        "player_id": "2505",
+        "name": "Dimítrios Keramítsis",
+        "position": "OBR",
+        "team": "pogoń szczecin",
+        "predicted": 2.2,
+        "actual": 6,
         "error": -3.8
       },
       {
@@ -5087,6 +5276,15 @@
         "predicted": 5.9,
         "actual": 2,
         "error": 3.9
+      },
+      {
+        "player_id": "2939",
+        "name": "Nik Prelec",
+        "position": "NAP",
+        "team": "jagiellonia białystok",
+        "predicted": 7.0,
+        "actual": 3,
+        "error": 4.0
       },
       {
         "player_id": "1411",
@@ -5107,6 +5305,15 @@
         "error": 4.1
       },
       {
+        "player_id": "2679",
+        "name": "Paul Mukairu",
+        "position": "POM",
+        "team": "pogoń szczecin",
+        "predicted": 2.7,
+        "actual": 7,
+        "error": -4.3
+      },
+      {
         "player_id": "95",
         "name": "Karol Świderski",
         "position": "NAP",
@@ -5125,6 +5332,15 @@
         "error": -4.4
       },
       {
+        "player_id": "2919",
+        "name": "Robert Deziel",
+        "position": "OBR",
+        "team": "legia warszawa",
+        "predicted": 1.6,
+        "actual": 6,
+        "error": -4.4
+      },
+      {
         "player_id": "1925",
         "name": "Gabriel Kobylak",
         "position": "BR",
@@ -5132,6 +5348,15 @@
         "predicted": 3.5,
         "actual": 8,
         "error": -4.5
+      },
+      {
+        "player_id": "2568",
+        "name": "Ousmane Sow",
+        "position": "POM",
+        "team": "jagiellonia białystok",
+        "predicted": 3.4,
+        "actual": 8,
+        "error": -4.6
       },
       {
         "player_id": "2577",
@@ -5143,12 +5368,39 @@
         "error": 4.7
       },
       {
+        "player_id": "2917",
+        "name": "Allahyar Sayyadmanesh",
+        "position": "POM",
+        "team": "lech poznań",
+        "predicted": 6.8,
+        "actual": 2,
+        "error": 4.8
+      },
+      {
+        "player_id": "1712",
+        "name": "Joel Pereira",
+        "position": "OBR",
+        "team": "lech poznań",
+        "predicted": 4.9,
+        "actual": 0,
+        "error": 4.9
+      },
+      {
         "player_id": "994",
         "name": "Lukas Klemenz",
         "position": "OBR",
         "team": "gks katowice",
         "predicted": 3.1,
         "actual": 8,
+        "error": -4.9
+      },
+      {
+        "player_id": "2286",
+        "name": "Valentin Cojocaru",
+        "position": "BR",
+        "team": "pogoń szczecin",
+        "predicted": 2.1,
+        "actual": 7,
         "error": -4.9
       },
       {
@@ -5159,6 +5411,15 @@
         "predicted": 6.0,
         "actual": 1,
         "error": 5.0
+      },
+      {
+        "player_id": "1169",
+        "name": "Mateusz Skrzypczak",
+        "position": "OBR",
+        "team": "lech poznań",
+        "predicted": 5.1,
+        "actual": 0,
+        "error": 5.1
       },
       {
         "player_id": "1168",
@@ -5188,6 +5449,15 @@
         "error": 6.5
       },
       {
+        "player_id": "2406",
+        "name": "Maksym Chłań",
+        "position": "POM",
+        "team": "górnik zabrze",
+        "predicted": 1.5,
+        "actual": 8,
+        "error": -6.5
+      },
+      {
         "player_id": "1853",
         "name": "Bogdan Racovițan",
         "position": "OBR",
@@ -5206,6 +5476,15 @@
         "error": 8.0
       },
       {
+        "player_id": "2123",
+        "name": "Michał Gurgul",
+        "position": "OBR",
+        "team": "lech poznań",
+        "predicted": 9.3,
+        "actual": 0,
+        "error": 9.3
+      },
+      {
         "player_id": "1327",
         "name": "Kacper Urbański",
         "position": "POM",
@@ -5222,6 +5501,24 @@
         "predicted": 2.3,
         "actual": 12,
         "error": -9.7
+      },
+      {
+        "player_id": "1987",
+        "name": "Jordi Sánchez",
+        "position": "NAP",
+        "team": "pogoń szczecin",
+        "predicted": 4.2,
+        "actual": 15,
+        "error": -10.8
+      },
+      {
+        "player_id": "1225",
+        "name": "Jan Grzesik",
+        "position": "OBR",
+        "team": "radomiak radom",
+        "predicted": 15.0,
+        "actual": 1,
+        "error": 14.0
       }
     ],
     "predictions": [

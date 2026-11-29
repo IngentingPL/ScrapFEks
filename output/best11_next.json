@@ -5,29 +5,13 @@
   "players": [
     {
       "position": "MID",
-      "id": 1327,
-      "name": "Kacper Urbański",
-      "team": "górnik zabrze",
-      "predicted": 6.5,
+      "id": 765,
+      "name": "Jesús Imaz",
+      "team": "jagiellonia białystok",
+      "predicted": 6.9,
       "actual": null,
       "opponents": [
-        "Pogoń Szczecin"
-      ],
-      "is_home_list": [
-        false
-      ],
-      "fixtures_count": 1,
-      "is_captain": false
-    },
-    {
-      "position": "DEF",
-      "id": 2123,
-      "name": "Michał Gurgul",
-      "team": "lech poznań",
-      "predicted": 7.8,
-      "actual": null,
-      "opponents": [
-        "Motor Lublin"
+        "Piast Gliwice"
       ],
       "is_home_list": [
         false
@@ -40,7 +24,7 @@
       "id": 2717,
       "name": "Pablo Rodríguez",
       "team": "lech poznań",
-      "predicted": 12.8,
+      "predicted": 13.2,
       "actual": null,
       "opponents": [
         "Motor Lublin"
@@ -50,22 +34,6 @@
       ],
       "fixtures_count": 1,
       "is_captain": true
-    },
-    {
-      "position": "FWD",
-      "id": 2767,
-      "name": "Yannick Agnero",
-      "team": "lech poznań",
-      "predicted": 7.9,
-      "actual": null,
-      "opponents": [
-        "Motor Lublin"
-      ],
-      "is_home_list": [
-        false
-      ],
-      "fixtures_count": 1,
-      "is_captain": false
     },
     {
       "position": "MID",
@@ -84,11 +52,27 @@
       "is_captain": false
     },
     {
+      "position": "FWD",
+      "id": 1987,
+      "name": "Jordi Sánchez",
+      "team": "pogoń szczecin",
+      "predicted": 7.4,
+      "actual": null,
+      "opponents": [
+        "Górnik Zabrze"
+      ],
+      "is_home_list": [
+        true
+      ],
+      "fixtures_count": 1,
+      "is_captain": false
+    },
+    {
       "position": "DEF",
       "id": 1225,
       "name": "Jan Grzesik",
       "team": "radomiak radom",
-      "predicted": 12.2,
+      "predicted": 10.4,
       "actual": null,
       "opponents": [
         "Raków Częstochowa"
@@ -124,6 +108,22 @@
       "actual": null,
       "opponents": [
         "Radomiak Radom"
+      ],
+      "is_home_list": [
+        false
+      ],
+      "fixtures_count": 1,
+      "is_captain": false
+    },
+    {
+      "position": "DEF",
+      "id": 1931,
+      "name": "Steve Kapuadi",
+      "team": "widzew łódź",
+      "predicted": 6.4,
+      "actual": null,
+      "opponents": [
+        "Cracovia"
       ],
       "is_home_list": [
         false
@@ -181,5 +181,5 @@
     }
   ],
   "captain": "Pablo Rodríguez",
-  "predicted_total": 105.1
+  "predicted_total": 102.6
 }

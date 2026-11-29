@@ -1,15 +1,15 @@
 {
   "90minut_table": {
-    "timestamp": "2026-11-28T22:38:47.414608",
+    "timestamp": "2026-11-29T22:49:37.313946",
     "ttl_hours": 24,
     "data": {
       "Lech Poznań": {
         "gf": 35,
-        "ga": 13,
-        "mp": 14,
+        "ga": 16,
+        "mp": 15,
         "gf_home": 22,
-        "ga_home": 6,
-        "mp_home": 8,
+        "ga_home": 9,
+        "mp_home": 9,
         "gf_away": 13,
         "ga_away": 7,
         "mp_away": 6
@@ -25,6 +25,17 @@
         "ga_away": 6,
         "mp_away": 8
       },
+      "Legia Warszawa": {
+        "gf": 28,
+        "ga": 15,
+        "mp": 16,
+        "gf_home": 17,
+        "ga_home": 9,
+        "mp_home": 8,
+        "gf_away": 11,
+        "ga_away": 6,
+        "mp_away": 8
+      },
       "Piast Gliwice": {
         "gf": 28,
         "ga": 21,
@@ -36,16 +47,16 @@
         "ga_away": 9,
         "mp_away": 8
       },
-      "Legia Warszawa": {
-        "gf": 26,
-        "ga": 15,
+      "Pogoń Szczecin": {
+        "gf": 24,
+        "ga": 17,
         "mp": 15,
         "gf_home": 15,
-        "ga_home": 9,
-        "mp_home": 7,
-        "gf_away": 11,
-        "ga_away": 6,
-        "mp_away": 8
+        "ga_home": 10,
+        "mp_home": 8,
+        "gf_away": 9,
+        "ga_away": 7,
+        "mp_away": 7
       },
       "Wisła Kraków": {
         "gf": 23,
@@ -80,24 +91,13 @@
         "ga_away": 13,
         "mp_away": 9
       },
-      "Pogoń Szczecin": {
+      "Jagiellonia Białystok": {
         "gf": 21,
-        "ga": 17,
-        "mp": 14,
-        "gf_home": 15,
+        "ga": 22,
+        "mp": 15,
+        "gf_home": 9,
         "ga_home": 10,
         "mp_home": 8,
-        "gf_away": 6,
-        "ga_away": 7,
-        "mp_away": 6
-      },
-      "Jagiellonia Białystok": {
-        "gf": 19,
-        "ga": 21,
-        "mp": 14,
-        "gf_home": 7,
-        "ga_home": 9,
-        "mp_home": 7,
         "gf_away": 12,
         "ga_away": 12,
         "mp_away": 7
@@ -169,15 +169,15 @@
         "mp_away": 9
       },
       "Radomiak Radom": {
-        "gf": 17,
-        "ga": 29,
-        "mp": 15,
+        "gf": 18,
+        "ga": 31,
+        "mp": 16,
         "gf_home": 10,
         "ga_home": 11,
         "mp_home": 8,
-        "gf_away": 7,
-        "ga_away": 18,
-        "mp_away": 7
+        "gf_away": 8,
+        "ga_away": 20,
+        "mp_away": 8
       },
       "Śląsk Wrocław": {
         "gf": 19,
@@ -192,14 +192,14 @@
       },
       "Wieczysta Kraków": {
         "gf": 20,
-        "ga": 29,
-        "mp": 15,
+        "ga": 31,
+        "mp": 16,
         "gf_home": 9,
         "ga_home": 9,
         "mp_home": 6,
         "gf_away": 11,
-        "ga_away": 20,
-        "mp_away": 9
+        "ga_away": 22,
+        "mp_away": 10
       }
     }
   },
