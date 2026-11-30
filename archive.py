@@ -705,6 +705,12 @@ def generate_archive_html(
       Bramkarz:'BR','Obrońca':'OBR',Pomocnik:'POM',Napastnik:'NAP'}};
     const DUETS_DATA = {duets_json};
 
+    // Wspólny escape dla tekstów wstawianych do innerHTML — nazwy zawodników
+    // i drużyn w archiwum pochodzą z zewnątrz i mogą zawierać znaki HTML.
+    function esc(v) {{
+      return String(v == null ? '' : v).replace(/[&<>"']/g, c => ({{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}}[c]));
+    }}
+
     // Stan aplikacji
     let tab = 'players';
     let pos = 'ALL';
@@ -799,8 +805,8 @@ def generate_archive_html(
     }}
     
     function nameCell(name, pid, style, prefix) {{
-      const attr = pid ? ' data-pid="'+pid+'"' : '';
-      return '<td class="clickable roster-trigger"'+attr+' style="cursor:pointer;'+(style||'')+'">'+(prefix||'')+name+' <span style="font-size:10px;color:#64748b">▸</span></td>';
+      const attr = pid ? ' data-pid="'+esc(pid)+'"' : '';
+      return '<td class="clickable roster-trigger"'+attr+' style="cursor:pointer;'+(style||'')+'">'+(prefix||'')+esc(name)+' <span style="font-size:10px;color:#64748b">▸</span></td>';
     }}
     
     function formChart(form, mini) {{
@@ -947,7 +953,7 @@ def generate_archive_html(
         const pk = POS_ID[p.position] || p.position || '';
         h += '<tr><td class="c-muted fw-600">'+(i+1)+'</td>';
         h += nameCell(p.name, p.player_id, 'font-weight:600');
-        h += '<td class="c-muted" style="font-size:13px">'+p.team+'</td>';
+        h += '<td class="c-muted" style="font-size:13px">'+esc(p.team)+'</td>';
         h += '<td class="text-center">'+posBadge(pk)+'</td>';
         h += '<td class="text-right c-muted">'+price.toFixed(1)+'M</td>';
         h += '<td class="text-right fw-700" style="color:'+ptsC+'">'+pts+'</td>';
@@ -1123,9 +1129,9 @@ function renderTeams() {{
     
     let rowStyle = hasPlayers ? 'cursor:pointer' : '';
     
-    h += '<tr'+(rowStyle ? ' style="'+rowStyle+'"' : '')+' data-teamslug="'+t.slug+'">';
+    h += '<tr'+(rowStyle ? ' style="'+rowStyle+'"' : '')+' data-teamslug="'+esc(t.slug)+'">';
     h += '<td class="text-center" style="font-size:'+(pos<=3?'18px':'14px')+'">' + medal + '</td>';
-    h += '<td style="font-weight:600">' + tName + (hasPlayers ? ' <span style="font-size:10px;color:#475569">'+(isOpen?'▼':'▶')+'</span>' : '') + '</td>';
+    h += '<td style="font-weight:600">' + esc(tName) + (hasPlayers ? ' <span style="font-size:10px;color:#475569">'+(isOpen?'▼':'▶')+'</span>' : '') + '</td>';
     h += '<td class="text-right" style="color:#94a3b8">' + (t.autumn_pts||0) + '</td>';
     h += '<td class="text-right" style="color:#94a3b8">' + (t.spring_pts||0) + '</td>';
     h += '<td class="text-right" style="font-weight:800;font-size:15px">' + (t.total_pts||0) + '</td>';
@@ -1341,7 +1347,7 @@ function renderSeason() {{
     pts.forEach((p, pi) => {{
       svg += '<circle cx="' + p.x + '" cy="' + p.y + '" r="' + (isOwn ? 5 : 3.5) + '" fill="' + color + '" stroke="#0f172a" stroke-width="1.5"'
         + ' data-season-pt="1"'
-        + ' data-tip="Kolejka ' + p.round + ': ' + p.team + ' — poz. ' + p.position + ' (' + p.total_points + ' pkt)"'
+        + ' data-tip="Kolejka ' + p.round + ': ' + esc(p.team) + ' — poz. ' + esc(p.position) + ' (' + p.total_points + ' pkt)"'
         + ' style="cursor:pointer" />';
     }});
   }});
@@ -1373,8 +1379,8 @@ function renderSeason() {{
   visibleTeams.forEach(team => {{
     const color = teamColor[team];
     const cls = seasonHidden[team] ? ' hidden' : '';
-    h += '<span class="season-legend-item' + cls + '" data-steam="' + team.replace(/"/g, '&quot;') + '">';
-    h += '<span class="swatch" style="background:' + color + '"></span>' + team;
+    h += '<span class="season-legend-item' + cls + '" data-steam="' + esc(team) + '">';
+    h += '<span class="swatch" style="background:' + color + '"></span>' + esc(team);
     h += '</span>';
   }});
   h += '</div>';
@@ -1436,7 +1442,7 @@ function renderSeason() {{
           : '<span class="trend-flat">●</span>';
       const color = teamColor[ts.team] || '#e2e8f0';
       h += '<tr>';
-      h += '<td class="text-left" style="color:' + color + ';font-weight:600">' + ts.team + '</td>';
+      h += '<td class="text-left" style="color:' + color + ';font-weight:600">' + esc(ts.team) + '</td>';
       h += '<td class="text-center fw-700">' + ts.position + '</td>';
       h += '<td class="text-right fw-600">' + ts.totalPts + '</td>';
       h += '<td class="text-right">' + ts.avg.toFixed(1) + '</td>';
