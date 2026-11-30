@@ -1,8 +1,24 @@
 {
   "round": 17,
   "max_z_klubu": 3,
-  "formation": "3-4-3",
+  "formation": "3-5-2",
   "players": [
+    {
+      "position": "MID",
+      "id": 480,
+      "name": "Bartosz Nowak",
+      "team": "gks katowice",
+      "predicted": 6.8,
+      "actual": null,
+      "opponents": [
+        "Legia Warszawa"
+      ],
+      "is_home_list": [
+        true
+      ],
+      "fixtures_count": 1,
+      "is_captain": false
+    },
     {
       "position": "MID",
       "id": 765,
@@ -40,7 +56,7 @@
       "id": 2747,
       "name": "Hugo Vallejo",
       "team": "piast gliwice",
-      "predicted": 6.7,
+      "predicted": 7.0,
       "actual": null,
       "opponents": [
         "Jagiellonia Białystok"
@@ -88,7 +104,23 @@
       "id": 2325,
       "name": "Erick Otieno",
       "team": "raków częstochowa",
-      "predicted": 7.0,
+      "predicted": 7.6,
+      "actual": null,
+      "opponents": [
+        "Radomiak Radom"
+      ],
+      "is_home_list": [
+        false
+      ],
+      "fixtures_count": 1,
+      "is_captain": false
+    },
+    {
+      "position": "DEF",
+      "id": 1853,
+      "name": "Bogdan Racovițan",
+      "team": "raków częstochowa",
+      "predicted": 6.7,
       "actual": null,
       "opponents": [
         "Radomiak Radom"
@@ -108,38 +140,6 @@
       "actual": null,
       "opponents": [
         "Radomiak Radom"
-      ],
-      "is_home_list": [
-        false
-      ],
-      "fixtures_count": 1,
-      "is_captain": false
-    },
-    {
-      "position": "DEF",
-      "id": 1931,
-      "name": "Steve Kapuadi",
-      "team": "widzew łódź",
-      "predicted": 6.4,
-      "actual": null,
-      "opponents": [
-        "Cracovia"
-      ],
-      "is_home_list": [
-        false
-      ],
-      "fixtures_count": 1,
-      "is_captain": false
-    },
-    {
-      "position": "FWD",
-      "id": 95,
-      "name": "Karol Świderski",
-      "team": "widzew łódź",
-      "predicted": 6.6,
-      "actual": null,
-      "opponents": [
-        "Cracovia"
       ],
       "is_home_list": [
         false
@@ -181,5 +181,5 @@
     }
   ],
   "captain": "Pablo Rodríguez",
-  "predicted_total": 102.6
+  "predicted_total": 104.0
 }
