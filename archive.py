@@ -21,6 +21,10 @@ import re
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
+# Wspólny helper z dashboardu — bez zmiany jego zachowania.
+# dashboard.py nie importuje archive.py, więc nie ma cyklu importów.
+from dashboard import json_for_script
+
 
 # ============================================================
 # KONFIGURACJA
@@ -438,10 +442,12 @@ def generate_archive_html(
             player_copy["points_per_price"] = round(pts / price, 1) if price > 0 else 0
         players_with_form.append(player_copy)
     
-    players_json = json.dumps(players_with_form, ensure_ascii=False)
-    league_teams_json = json.dumps(league_teams_detail, ensure_ascii=False)
-    league_history_json = json.dumps(league_history or {"rounds": []}, ensure_ascii=False)
-    duets_json = json.dumps(duets_data or [], ensure_ascii=False)
+    # JSON wstawiany do <script> musi mieć '<' zamienione na \u003c —
+    # inaczej nazwa z '</script>' zamyka skrypt i pozwala wstrzyknąć HTML.
+    players_json = json_for_script(players_with_form)
+    league_teams_json = json_for_script(league_teams_detail)
+    league_history_json = json_for_script(league_history or {"rounds": []})
+    duets_json = json_for_script(duets_data or [])
 
     # CSS dla archiwum - pełny zgodny z design.md i scraper.py
     # Kolory z design.md:
