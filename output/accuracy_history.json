@@ -4770,16 +4770,16 @@
   {
     "round": 16,
     "date": "2026-11-30",
-    "mae": 3.4,
+    "mae": 3.5,
     "mae_by_pos": {
-      "BR": 3.3,
-      "OBR": 3.8,
-      "POM": 2.8,
-      "NAP": 4.1
+      "BR": 3.4,
+      "OBR": 3.9,
+      "POM": 2.7,
+      "NAP": 3.7
     },
     "top10_mae": 6.4,
     "hit_rate": 0.51,
-    "sample_size": 74,
+    "sample_size": 70,
     "worst_misses": [
       {
         "name": "Jan Grzesik",
@@ -4826,6 +4826,12 @@
         "error": -0.1
       },
       {
+        "name": "Ángel Rodado",
+        "predicted": 2.1,
+        "actual": 2,
+        "error": 0.1
+      },
+      {
         "name": "Tobias Christensen",
         "predicted": 2.1,
         "actual": 2,
@@ -4836,12 +4842,6 @@
         "predicted": 1.1,
         "actual": 1,
         "error": 0.1
-      },
-      {
-        "name": "Bartosz Nowak",
-        "predicted": 6.6,
-        "actual": 7,
-        "error": -0.4
       }
     ],
     "details": [
@@ -4862,6 +4862,15 @@
         "predicted": 5.9,
         "actual": 6,
         "error": -0.1
+      },
+      {
+        "player_id": "2881",
+        "name": "Ángel Rodado",
+        "position": "NAP",
+        "team": "wisła kraków",
+        "predicted": 2.1,
+        "actual": 2,
+        "error": 0.1
       },
       {
         "player_id": "2901",
@@ -4954,15 +4963,6 @@
         "error": 0.9
       },
       {
-        "player_id": "2387",
-        "name": "José Manuel Josema",
-        "position": "OBR",
-        "team": "górnik zabrze",
-        "predicted": 2.9,
-        "actual": 2,
-        "error": 0.9
-      },
-      {
         "player_id": "2384",
         "name": "Borja Galán",
         "position": "OBR",
@@ -5017,15 +5017,6 @@
         "error": -1.4
       },
       {
-        "player_id": "2659",
-        "name": "Marcel Łubik",
-        "position": "BR",
-        "team": "wisła kraków",
-        "predicted": 4.6,
-        "actual": 3,
-        "error": 1.6
-      },
-      {
         "player_id": "2924",
         "name": "Domen Gril",
         "position": "BR",
@@ -5069,15 +5060,6 @@
         "predicted": 4.0,
         "actual": 6,
         "error": -2.0
-      },
-      {
-        "player_id": "1126",
-        "name": "Kamil Piątkowski",
-        "position": "OBR",
-        "team": "legia warszawa",
-        "predicted": 3.9,
-        "actual": 6,
-        "error": -2.1
       },
       {
         "player_id": "1299",
@@ -5296,15 +5278,6 @@
         "error": 4.1
       },
       {
-        "player_id": "2679",
-        "name": "Paul Mukairu",
-        "position": "POM",
-        "team": "pogoń szczecin",
-        "predicted": 2.7,
-        "actual": 7,
-        "error": -4.3
-      },
-      {
         "player_id": "95",
         "name": "Karol Świderski",
         "position": "NAP",
@@ -5348,15 +5321,6 @@
         "predicted": 3.4,
         "actual": 8,
         "error": -4.6
-      },
-      {
-        "player_id": "2577",
-        "name": "Josip Ćorluka",
-        "position": "OBR",
-        "team": "zagłębie lubin",
-        "predicted": 5.7,
-        "actual": 1,
-        "error": 4.7
       },
       {
         "player_id": "2917",
