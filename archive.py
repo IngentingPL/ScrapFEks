@@ -18,6 +18,7 @@ import json
 import shutil
 import glob as glob_module
 import re
+from html import escape as html_escape
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
@@ -324,10 +325,10 @@ def generate_archive_index(archive_dir: str = "docs/archive"):
     archives_html = ""
     for idx, arch in enumerate(archives, start=1):
         archives_html += f'''
-    <a class="season-item" href="{arch['filename']}">
+    <a class="season-item" href="{html_escape(arch['filename'], quote=True)}">
       <span class="si-num">{idx:02d}</span>
       <span class="si-body">
-        <span class="si-t">Sezon {arch['name']}</span>
+        <span class="si-t">Sezon {html_escape(arch['name'], quote=False)}</span>
         <span class="si-m">Zawodnicy · Liga CMF · Sezon — tylko do odczytu</span>
       </span>
       <span class="si-go">Otwórz →</span>
@@ -973,7 +974,7 @@ def generate_archive_html(
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ScrapFEks – Archiwum Sezonu {season_name}</title>
+<title>ScrapFEks – Archiwum Sezonu {html_escape(season_name, quote=False)}</title>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>{archive_css}</style>
 </head>
@@ -981,7 +982,7 @@ def generate_archive_html(
 <div class="container">
   <div class="header">
     <div class="header-left">
-      <h1>📁 Archiwum Sezonu {season_name}</h1>
+      <h1>📁 Archiwum Sezonu {html_escape(season_name, quote=False)}</h1>
       <span class="archive-badge">ARCHIWUM</span>
     </div>
     <p class="sub">ScrapFEks · {timestamp}</p>
