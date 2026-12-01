@@ -577,5 +577,198 @@
     },
     "zrodlo": "zapisany",
     "difference": -47.0
+  },
+  {
+    "round": 16,
+    "max_z_klubu": 3,
+    "formation": "4-4-2",
+    "players": [
+      {
+        "id": 765,
+        "position": "MID",
+        "name": "Jesús Imaz",
+        "team": "jagiellonia białystok",
+        "predicted": 7.2,
+        "actual": 8.0,
+        "opponents": [
+          "Radomiak Radom"
+        ],
+        "is_home_list": [
+          true
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      },
+      {
+        "id": 2123,
+        "position": "DEF",
+        "name": "Michał Gurgul",
+        "team": "lech poznań",
+        "predicted": 9.3,
+        "actual": 0.0,
+        "opponents": [
+          "Pogoń Szczecin"
+        ],
+        "is_home_list": [
+          true
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      },
+      {
+        "id": 2717,
+        "position": "MID",
+        "name": "Pablo Rodríguez",
+        "team": "lech poznań",
+        "predicted": 11.4,
+        "actual": 0.0,
+        "opponents": [
+          "Pogoń Szczecin"
+        ],
+        "is_home_list": [
+          true
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      },
+      {
+        "id": 2747,
+        "position": "MID",
+        "name": "Hugo Vallejo",
+        "team": "piast gliwice",
+        "predicted": 7.7,
+        "actual": 5.0,
+        "opponents": [
+          "Raków Częstochowa"
+        ],
+        "is_home_list": [
+          false
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      },
+      {
+        "id": 1225,
+        "position": "DEF",
+        "name": "Jan Grzesik",
+        "team": "radomiak radom",
+        "predicted": 15.0,
+        "actual": 1.0,
+        "opponents": [
+          "Jagiellonia Białystok"
+        ],
+        "is_home_list": [
+          false
+        ],
+        "fixtures_count": 1,
+        "is_captain": true
+      },
+      {
+        "id": 2325,
+        "position": "DEF",
+        "name": "Erick Otieno",
+        "team": "raków częstochowa",
+        "predicted": 9.0,
+        "actual": 1.0,
+        "opponents": [
+          "Piast Gliwice"
+        ],
+        "is_home_list": [
+          true
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      },
+      {
+        "id": 1853,
+        "position": "DEF",
+        "name": "Bogdan Racovițan",
+        "team": "raków częstochowa",
+        "predicted": 7.8,
+        "actual": 1.0,
+        "opponents": [
+          "Piast Gliwice"
+        ],
+        "is_home_list": [
+          true
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      },
+      {
+        "id": 1168,
+        "position": "FWD",
+        "name": "Patryk Makuch",
+        "team": "raków częstochowa",
+        "predicted": 7.8,
+        "actual": 2.0,
+        "opponents": [
+          "Piast Gliwice"
+        ],
+        "is_home_list": [
+          true
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      },
+      {
+        "id": 95,
+        "position": "FWD",
+        "name": "Karol Świderski",
+        "team": "widzew łódź",
+        "predicted": 7.4,
+        "actual": 3.0,
+        "opponents": [
+          "Zagłębie Lubin"
+        ],
+        "is_home_list": [
+          true
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      },
+      {
+        "id": 724,
+        "position": "GK",
+        "name": "Zlatan Alomerović",
+        "team": "zagłębie lubin",
+        "predicted": 7.5,
+        "actual": 1.0,
+        "opponents": [
+          "Widzew Łódź"
+        ],
+        "is_home_list": [
+          false
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      },
+      {
+        "id": 2477,
+        "position": "MID",
+        "name": "Marcel Reguła",
+        "team": "zagłębie lubin",
+        "predicted": 9.2,
+        "actual": 0.0,
+        "opponents": [
+          "Widzew Łódź"
+        ],
+        "is_home_list": [
+          false
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      }
+    ],
+    "captain": "Jan Grzesik",
+    "predicted_total": 114.3,
+    "actual_total": 23.0,
+    "best_cmf": {
+      "name": "Ks Blueface",
+      "slug": "ks-blueface",
+      "points": 71.0
+    },
+    "zrodlo": "zapisany",
+    "difference": -48.0
   }
 ]
