@@ -4769,13 +4769,13 @@
   },
   {
     "round": 16,
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "mae": 3.4,
     "mae_by_pos": {
-      "BR": 3.1,
+      "BR": 3.2,
       "OBR": 3.8,
-      "POM": 2.7,
-      "NAP": 3.7
+      "POM": 2.8,
+      "NAP": 3.8
     },
     "top10_mae": 6.4,
     "hit_rate": 0.51,
@@ -4790,20 +4790,20 @@
       {
         "name": "Jordi Sánchez",
         "predicted": 4.2,
-        "actual": 15,
-        "error": -10.8
+        "actual": 16,
+        "error": -11.8
       },
       {
         "name": "Pau Resta",
         "predicted": 2.3,
-        "actual": 12,
-        "error": -9.7
+        "actual": 13,
+        "error": -10.7
       },
       {
         "name": "Kacper Urbański",
         "predicted": 4.6,
-        "actual": 14,
-        "error": -9.4
+        "actual": 15,
+        "error": -10.4
       },
       {
         "name": "Michał Gurgul",
@@ -5368,15 +5368,6 @@
         "error": 4.4
       },
       {
-        "player_id": "166",
-        "name": "Rafał Janicki",
-        "position": "OBR",
-        "team": "górnik zabrze",
-        "predicted": 3.6,
-        "actual": 8,
-        "error": -4.4
-      },
-      {
         "player_id": "2919",
         "name": "Robert Deziel",
         "position": "OBR",
@@ -5384,15 +5375,6 @@
         "predicted": 1.6,
         "actual": 6,
         "error": -4.4
-      },
-      {
-        "player_id": "1925",
-        "name": "Gabriel Kobylak",
-        "position": "BR",
-        "team": "gks katowice",
-        "predicted": 3.5,
-        "actual": 8,
-        "error": -4.5
       },
       {
         "player_id": "2568",
@@ -5467,6 +5449,24 @@
         "error": 5.1
       },
       {
+        "player_id": "166",
+        "name": "Rafał Janicki",
+        "position": "OBR",
+        "team": "górnik zabrze",
+        "predicted": 3.6,
+        "actual": 9,
+        "error": -5.4
+      },
+      {
+        "player_id": "1925",
+        "name": "Gabriel Kobylak",
+        "position": "BR",
+        "team": "gks katowice",
+        "predicted": 3.5,
+        "actual": 9,
+        "error": -5.5
+      },
+      {
         "player_id": "1168",
         "name": "Patryk Makuch",
         "position": "NAP",
@@ -5503,15 +5503,6 @@
         "error": 6.5
       },
       {
-        "player_id": "2406",
-        "name": "Maksym Chłań",
-        "position": "POM",
-        "team": "górnik zabrze",
-        "predicted": 1.5,
-        "actual": 8,
-        "error": -6.5
-      },
-      {
         "player_id": "1853",
         "name": "Bogdan Racovițan",
         "position": "OBR",
@@ -5519,6 +5510,15 @@
         "predicted": 7.8,
         "actual": 1,
         "error": 6.8
+      },
+      {
+        "player_id": "2406",
+        "name": "Maksym Chłań",
+        "position": "POM",
+        "team": "górnik zabrze",
+        "predicted": 1.5,
+        "actual": 9,
+        "error": -7.5
       },
       {
         "player_id": "2325",
@@ -5544,8 +5544,8 @@
         "position": "POM",
         "team": "górnik zabrze",
         "predicted": 4.6,
-        "actual": 14,
-        "error": -9.4
+        "actual": 15,
+        "error": -10.4
       },
       {
         "player_id": "2454",
@@ -5553,8 +5553,8 @@
         "position": "OBR",
         "team": "gks katowice",
         "predicted": 2.3,
-        "actual": 12,
-        "error": -9.7
+        "actual": 13,
+        "error": -10.7
       },
       {
         "player_id": "1987",
@@ -5562,8 +5562,8 @@
         "position": "NAP",
         "team": "pogoń szczecin",
         "predicted": 4.2,
-        "actual": 15,
-        "error": -10.8
+        "actual": 16,
+        "error": -11.8
       },
       {
         "player_id": "1225",

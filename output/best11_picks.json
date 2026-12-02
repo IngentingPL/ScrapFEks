@@ -5,6 +5,22 @@
     "formation": "3-4-3",
     "players": [
       {
+        "position": "DEF",
+        "id": 2454,
+        "name": "Pau Resta",
+        "team": "gks katowice",
+        "predicted": 5.0,
+        "actual": null,
+        "opponents": [
+          "Legia Warszawa"
+        ],
+        "is_home_list": [
+          true
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      },
+      {
         "position": "MID",
         "id": 480,
         "name": "Bartosz Nowak",
@@ -25,26 +41,10 @@
         "id": 1327,
         "name": "Kacper Urbański",
         "team": "górnik zabrze",
-        "predicted": 5.6,
+        "predicted": 5.9,
         "actual": null,
         "opponents": [
           "Pogoń Szczecin"
-        ],
-        "is_home_list": [
-          false
-        ],
-        "fixtures_count": 1,
-        "is_captain": false
-      },
-      {
-        "position": "DEF",
-        "id": 2123,
-        "name": "Michał Gurgul",
-        "team": "lech poznań",
-        "predicted": 4.8,
-        "actual": null,
-        "opponents": [
-          "Motor Lublin"
         ],
         "is_home_list": [
           false
@@ -89,7 +89,7 @@
         "id": 1987,
         "name": "Jordi Sánchez",
         "team": "pogoń szczecin",
-        "predicted": 7.4,
+        "predicted": 7.7,
         "actual": null,
         "opponents": [
           "Górnik Zabrze"
@@ -182,8 +182,8 @@
       }
     ],
     "captain": "Pablo Rodríguez",
-    "predicted_total": 93.5,
-    "saved_at": "2026-12-01T09:38:39+00:00"
+    "predicted_total": 94.3,
+    "saved_at": "2026-12-02T08:45:06+00:00"
   },
   "16": {
     "round": 16,
