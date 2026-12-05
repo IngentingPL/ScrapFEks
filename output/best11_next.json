@@ -1,33 +1,17 @@
 {
-  "round": 17,
+  "round": 18,
   "max_z_klubu": 3,
-  "formation": "3-4-3",
+  "formation": "4-4-2",
   "players": [
-    {
-      "position": "DEF",
-      "id": 2454,
-      "name": "Pau Resta",
-      "team": "gks katowice",
-      "predicted": 5.0,
-      "actual": null,
-      "opponents": [
-        "Legia Warszawa"
-      ],
-      "is_home_list": [
-        true
-      ],
-      "fixtures_count": 1,
-      "is_captain": false
-    },
     {
       "position": "MID",
       "id": 480,
       "name": "Bartosz Nowak",
       "team": "gks katowice",
-      "predicted": 6.8,
+      "predicted": 8.1,
       "actual": null,
       "opponents": [
-        "Legia Warszawa"
+        "Wisła Kraków"
       ],
       "is_home_list": [
         true
@@ -40,106 +24,10 @@
       "id": 1327,
       "name": "Kacper Urbański",
       "team": "górnik zabrze",
-      "predicted": 5.9,
+      "predicted": 7.8,
       "actual": null,
       "opponents": [
-        "Pogoń Szczecin"
-      ],
-      "is_home_list": [
-        false
-      ],
-      "fixtures_count": 1,
-      "is_captain": false
-    },
-    {
-      "position": "MID",
-      "id": 2717,
-      "name": "Pablo Rodríguez",
-      "team": "lech poznań",
-      "predicted": 13.2,
-      "actual": null,
-      "opponents": [
-        "Motor Lublin"
-      ],
-      "is_home_list": [
-        false
-      ],
-      "fixtures_count": 1,
-      "is_captain": true
-    },
-    {
-      "position": "FWD",
-      "id": 2767,
-      "name": "Yannick Agnero",
-      "team": "lech poznań",
-      "predicted": 6.2,
-      "actual": null,
-      "opponents": [
-        "Motor Lublin"
-      ],
-      "is_home_list": [
-        false
-      ],
-      "fixtures_count": 1,
-      "is_captain": false
-    },
-    {
-      "position": "FWD",
-      "id": 1987,
-      "name": "Jordi Sánchez",
-      "team": "pogoń szczecin",
-      "predicted": 7.7,
-      "actual": null,
-      "opponents": [
-        "Górnik Zabrze"
-      ],
-      "is_home_list": [
-        true
-      ],
-      "fixtures_count": 1,
-      "is_captain": false
-    },
-    {
-      "position": "DEF",
-      "id": 1225,
-      "name": "Jan Grzesik",
-      "team": "radomiak radom",
-      "predicted": 10.4,
-      "actual": null,
-      "opponents": [
-        "Raków Częstochowa"
-      ],
-      "is_home_list": [
-        true
-      ],
-      "fixtures_count": 1,
-      "is_captain": false
-    },
-    {
-      "position": "DEF",
-      "id": 2325,
-      "name": "Erick Otieno",
-      "team": "raków częstochowa",
-      "predicted": 5.9,
-      "actual": null,
-      "opponents": [
-        "Radomiak Radom"
-      ],
-      "is_home_list": [
-        false
-      ],
-      "fixtures_count": 1,
-      "is_captain": false
-    },
-    {
-      "position": "FWD",
-      "id": 95,
-      "name": "Karol Świderski",
-      "team": "widzew łódź",
-      "predicted": 6.0,
-      "actual": null,
-      "opponents": [
-        "Cracovia"
+        "Śląsk Wrocław"
       ],
       "is_home_list": [
         false
@@ -149,37 +37,165 @@
     },
     {
       "position": "GK",
-      "id": 724,
-      "name": "Zlatan Alomerović",
-      "team": "zagłębie lubin",
-      "predicted": 5.8,
+      "id": 1795,
+      "name": "Sławomir Abramowicz",
+      "team": "jagiellonia białystok",
+      "predicted": 6.9,
       "actual": null,
       "opponents": [
-        "Wisła Kraków"
+        "Korona Kielce",
+        "Pogoń Szczecin"
       ],
       "is_home_list": [
+        false,
         true
       ],
-      "fixtures_count": 1,
+      "fixtures_count": 2,
+      "is_captain": false
+    },
+    {
+      "position": "DEF",
+      "id": 2815,
+      "name": "Guilherme Montóia",
+      "team": "jagiellonia białystok",
+      "predicted": 8.1,
+      "actual": null,
+      "opponents": [
+        "Korona Kielce",
+        "Pogoń Szczecin"
+      ],
+      "is_home_list": [
+        false,
+        true
+      ],
+      "fixtures_count": 2,
       "is_captain": false
     },
     {
       "position": "MID",
-      "id": 2477,
-      "name": "Marcel Reguła",
-      "team": "zagłębie lubin",
-      "predicted": 8.2,
+      "id": 765,
+      "name": "Jesús Imaz",
+      "team": "jagiellonia białystok",
+      "predicted": 10.5,
       "actual": null,
       "opponents": [
-        "Wisła Kraków"
+        "Korona Kielce",
+        "Pogoń Szczecin"
       ],
       "is_home_list": [
+        false,
         true
+      ],
+      "fixtures_count": 2,
+      "is_captain": false
+    },
+    {
+      "position": "DEF",
+      "id": 2123,
+      "name": "Michał Gurgul",
+      "team": "lech poznań",
+      "predicted": 9.6,
+      "actual": null,
+      "opponents": [
+        "Cracovia",
+        "Wisła Płock"
+      ],
+      "is_home_list": [
+        false,
+        false
+      ],
+      "fixtures_count": 2,
+      "is_captain": false
+    },
+    {
+      "position": "MID",
+      "id": 2717,
+      "name": "Pablo Rodríguez",
+      "team": "lech poznań",
+      "predicted": 23.0,
+      "actual": null,
+      "opponents": [
+        "Cracovia",
+        "Wisła Płock"
+      ],
+      "is_home_list": [
+        false,
+        false
+      ],
+      "fixtures_count": 2,
+      "is_captain": true
+    },
+    {
+      "position": "FWD",
+      "id": 2767,
+      "name": "Yannick Agnero",
+      "team": "lech poznań",
+      "predicted": 9.8,
+      "actual": null,
+      "opponents": [
+        "Cracovia",
+        "Wisła Płock"
+      ],
+      "is_home_list": [
+        false,
+        false
+      ],
+      "fixtures_count": 2,
+      "is_captain": false
+    },
+    {
+      "position": "DEF",
+      "id": 3021,
+      "name": "Alessandro Riccio",
+      "team": "pogoń szczecin",
+      "predicted": 9.0,
+      "actual": null,
+      "opponents": [
+        "Legia Warszawa",
+        "Jagiellonia Białystok"
+      ],
+      "is_home_list": [
+        false,
+        false
+      ],
+      "fixtures_count": 2,
+      "is_captain": false
+    },
+    {
+      "position": "FWD",
+      "id": 1987,
+      "name": "Jordi Sánchez",
+      "team": "pogoń szczecin",
+      "predicted": 16.9,
+      "actual": null,
+      "opponents": [
+        "Legia Warszawa",
+        "Jagiellonia Białystok"
+      ],
+      "is_home_list": [
+        false,
+        false
+      ],
+      "fixtures_count": 2,
+      "is_captain": false
+    },
+    {
+      "position": "DEF",
+      "id": 1225,
+      "name": "Jan Grzesik",
+      "team": "radomiak radom",
+      "predicted": 11.8,
+      "actual": null,
+      "opponents": [
+        "Wieczysta Kraków"
+      ],
+      "is_home_list": [
+        false
       ],
       "fixtures_count": 1,
       "is_captain": false
     }
   ],
   "captain": "Pablo Rodríguez",
-  "predicted_total": 94.3
+  "predicted_total": 144.5
 }
