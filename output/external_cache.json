@@ -1,18 +1,18 @@
 {
   "90minut_table": {
-    "timestamp": "2026-12-04T10:00:57.039106",
+    "timestamp": "2026-12-05T22:50:00.081957",
     "ttl_hours": 24,
     "data": {
       "Lech Poznań": {
-        "gf": 35,
-        "ga": 16,
-        "mp": 15,
+        "gf": 37,
+        "ga": 18,
+        "mp": 16,
         "gf_home": 22,
         "ga_home": 9,
         "mp_home": 9,
-        "gf_away": 13,
-        "ga_away": 7,
-        "mp_away": 6
+        "gf_away": 15,
+        "ga_away": 9,
+        "mp_away": 7
       },
       "Górnik Zabrze": {
         "gf": 26,
@@ -26,14 +26,25 @@
         "mp_away": 8
       },
       "Legia Warszawa": {
-        "gf": 28,
-        "ga": 15,
-        "mp": 16,
+        "gf": 29,
+        "ga": 16,
+        "mp": 17,
         "gf_home": 17,
         "ga_home": 9,
         "mp_home": 8,
-        "gf_away": 11,
-        "ga_away": 6,
+        "gf_away": 12,
+        "ga_away": 7,
+        "mp_away": 9
+      },
+      "Zagłębie Lubin": {
+        "gf": 21,
+        "ga": 19,
+        "mp": 17,
+        "gf_home": 11,
+        "ga_home": 4,
+        "mp_home": 9,
+        "gf_away": 10,
+        "ga_away": 15,
         "mp_away": 8
       },
       "Piast Gliwice": {
@@ -60,33 +71,22 @@
       },
       "Wisła Kraków": {
         "gf": 23,
-        "ga": 20,
-        "mp": 16,
+        "ga": 21,
+        "mp": 17,
         "gf_home": 15,
         "ga_home": 6,
         "mp_home": 8,
         "gf_away": 8,
-        "ga_away": 14,
-        "mp_away": 8
-      },
-      "Zagłębie Lubin": {
-        "gf": 20,
-        "ga": 19,
-        "mp": 16,
-        "gf_home": 10,
-        "ga_home": 4,
-        "mp_home": 8,
-        "gf_away": 10,
         "ga_away": 15,
-        "mp_away": 8
+        "mp_away": 9
       },
       "GKS Katowice": {
-        "gf": 28,
-        "ga": 21,
-        "mp": 16,
-        "gf_home": 16,
-        "ga_home": 8,
-        "mp_home": 7,
+        "gf": 29,
+        "ga": 22,
+        "mp": 17,
+        "gf_home": 17,
+        "ga_home": 9,
+        "mp_home": 8,
         "gf_away": 12,
         "ga_away": 13,
         "mp_away": 9
@@ -102,49 +102,49 @@
         "ga_away": 12,
         "mp_away": 7
       },
-      "Motor Lublin": {
-        "gf": 24,
-        "ga": 27,
-        "mp": 16,
-        "gf_home": 12,
-        "ga_home": 13,
-        "mp_home": 8,
-        "gf_away": 12,
-        "ga_away": 14,
-        "mp_away": 8
-      },
       "Cracovia": {
-        "gf": 20,
-        "ga": 24,
-        "mp": 16,
-        "gf_home": 13,
-        "ga_home": 11,
-        "mp_home": 8,
+        "gf": 23,
+        "ga": 25,
+        "mp": 17,
+        "gf_home": 16,
+        "ga_home": 12,
+        "mp_home": 9,
         "gf_away": 7,
         "ga_away": 13,
         "mp_away": 8
       },
-      "Korona Kielce": {
-        "gf": 14,
-        "ga": 24,
-        "mp": 16,
-        "gf_home": 7,
-        "ga_home": 10,
-        "mp_home": 8,
-        "gf_away": 7,
+      "Motor Lublin": {
+        "gf": 26,
+        "ga": 29,
+        "mp": 17,
+        "gf_home": 14,
+        "ga_home": 15,
+        "mp_home": 9,
+        "gf_away": 12,
         "ga_away": 14,
         "mp_away": 8
       },
+      "Korona Kielce": {
+        "gf": 17,
+        "ga": 26,
+        "mp": 17,
+        "gf_home": 7,
+        "ga_home": 10,
+        "mp_home": 8,
+        "gf_away": 10,
+        "ga_away": 16,
+        "mp_away": 9
+      },
       "Widzew Łódź": {
-        "gf": 23,
-        "ga": 22,
-        "mp": 16,
+        "gf": 24,
+        "ga": 25,
+        "mp": 17,
         "gf_home": 13,
         "ga_home": 10,
         "mp_home": 9,
-        "gf_away": 10,
-        "ga_away": 12,
-        "mp_away": 7
+        "gf_away": 11,
+        "ga_away": 15,
+        "mp_away": 8
       },
       "Raków Częstochowa": {
         "gf": 27,
@@ -191,12 +191,12 @@
         "mp_away": 8
       },
       "Wieczysta Kraków": {
-        "gf": 20,
-        "ga": 31,
-        "mp": 16,
-        "gf_home": 9,
-        "ga_home": 9,
-        "mp_home": 6,
+        "gf": 22,
+        "ga": 34,
+        "mp": 17,
+        "gf_home": 11,
+        "ga_home": 12,
+        "mp_home": 7,
         "gf_away": 11,
         "ga_away": 22,
         "mp_away": 10

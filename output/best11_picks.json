@@ -2,14 +2,14 @@
   "18": {
     "round": 18,
     "max_z_klubu": 3,
-    "formation": "4-4-2",
+    "formation": "4-5-1",
     "players": [
       {
         "position": "MID",
         "id": 480,
         "name": "Bartosz Nowak",
         "team": "gks katowice",
-        "predicted": 8.1,
+        "predicted": 8.3,
         "actual": null,
         "opponents": [
           "Wisła Kraków"
@@ -92,10 +92,10 @@
       },
       {
         "position": "DEF",
-        "id": 2123,
-        "name": "Michał Gurgul",
+        "id": 1712,
+        "name": "Joel Pereira",
         "team": "lech poznań",
-        "predicted": 9.6,
+        "predicted": 10.6,
         "actual": null,
         "opponents": [
           "Cracovia",
@@ -113,7 +113,7 @@
         "id": 2717,
         "name": "Pablo Rodríguez",
         "team": "lech poznań",
-        "predicted": 23.0,
+        "predicted": 22.4,
         "actual": null,
         "opponents": [
           "Cracovia",
@@ -127,11 +127,11 @@
         "is_captain": true
       },
       {
-        "position": "FWD",
-        "id": 2767,
-        "name": "Yannick Agnero",
+        "position": "MID",
+        "id": 2498,
+        "name": "Patrik Wålemark",
         "team": "lech poznań",
-        "predicted": 9.8,
+        "predicted": 13.3,
         "actual": null,
         "opponents": [
           "Cracovia",
@@ -149,7 +149,7 @@
         "id": 3021,
         "name": "Alessandro Riccio",
         "team": "pogoń szczecin",
-        "predicted": 9.0,
+        "predicted": 8.5,
         "actual": null,
         "opponents": [
           "Legia Warszawa",
@@ -198,8 +198,8 @@
       }
     ],
     "captain": "Pablo Rodríguez",
-    "predicted_total": 144.5,
-    "saved_at": "2026-12-05T03:24:54+00:00"
+    "predicted_total": 147.5,
+    "saved_at": "2026-12-05T22:50:06+00:00"
   },
   "17": {
     "round": 17,
