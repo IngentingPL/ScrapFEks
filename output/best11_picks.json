@@ -21,27 +21,11 @@
         "is_captain": false
       },
       {
-        "position": "MID",
-        "id": 1327,
-        "name": "Kacper Urbański",
-        "team": "górnik zabrze",
-        "predicted": 7.8,
-        "actual": null,
-        "opponents": [
-          "Śląsk Wrocław"
-        ],
-        "is_home_list": [
-          false
-        ],
-        "fixtures_count": 1,
-        "is_captain": false
-      },
-      {
         "position": "GK",
         "id": 1795,
         "name": "Sławomir Abramowicz",
         "team": "jagiellonia białystok",
-        "predicted": 6.9,
+        "predicted": 9.7,
         "actual": null,
         "opponents": [
           "Korona Kielce",
@@ -59,7 +43,7 @@
         "id": 2815,
         "name": "Guilherme Montóia",
         "team": "jagiellonia białystok",
-        "predicted": 8.1,
+        "predicted": 9.9,
         "actual": null,
         "opponents": [
           "Korona Kielce",
@@ -77,7 +61,7 @@
         "id": 765,
         "name": "Jesús Imaz",
         "team": "jagiellonia białystok",
-        "predicted": 10.5,
+        "predicted": 9.9,
         "actual": null,
         "opponents": [
           "Korona Kielce",
@@ -145,29 +129,11 @@
         "is_captain": false
       },
       {
-        "position": "DEF",
-        "id": 3021,
-        "name": "Alessandro Riccio",
-        "team": "pogoń szczecin",
-        "predicted": 8.5,
-        "actual": null,
-        "opponents": [
-          "Legia Warszawa",
-          "Jagiellonia Białystok"
-        ],
-        "is_home_list": [
-          false,
-          false
-        ],
-        "fixtures_count": 2,
-        "is_captain": false
-      },
-      {
         "position": "FWD",
         "id": 1987,
         "name": "Jordi Sánchez",
         "team": "pogoń szczecin",
-        "predicted": 16.9,
+        "predicted": 14.3,
         "actual": null,
         "opponents": [
           "Legia Warszawa",
@@ -185,7 +151,7 @@
         "id": 1225,
         "name": "Jan Grzesik",
         "team": "radomiak radom",
-        "predicted": 11.8,
+        "predicted": 7.9,
         "actual": null,
         "opponents": [
           "Wieczysta Kraków"
@@ -195,11 +161,43 @@
         ],
         "fixtures_count": 1,
         "is_captain": false
+      },
+      {
+        "position": "DEF",
+        "id": 2325,
+        "name": "Erick Otieno",
+        "team": "raków częstochowa",
+        "predicted": 8.0,
+        "actual": null,
+        "opponents": [
+          "Wisła Płock"
+        ],
+        "is_home_list": [
+          false
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      },
+      {
+        "position": "MID",
+        "id": 2477,
+        "name": "Marcel Reguła",
+        "team": "zagłębie lubin",
+        "predicted": 7.2,
+        "actual": null,
+        "opponents": [
+          "Piast Gliwice"
+        ],
+        "is_home_list": [
+          false
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
       }
     ],
     "captain": "Pablo Rodríguez",
-    "predicted_total": 147.5,
-    "saved_at": "2026-12-06T02:53:13+00:00"
+    "predicted_total": 143.9,
+    "saved_at": "2026-12-06T21:39:44+00:00"
   },
   "17": {
     "round": 17,
