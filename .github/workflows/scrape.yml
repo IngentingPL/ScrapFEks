@@ -34,8 +34,6 @@ on:
 
   # AUTO-SCHEDULE-START
   schedule:
-    - cron: '0 19 3 12 *'  # K17 DISCORD PRE 03.12 20:00 CET — prognoza przed kolejką
-    - cron: '7 5 4 12 *'  # K17 DISCORD PRE ZAPAS 04.12 05:07 UTC — zapas przed kolejką
     - cron: '30 17 4 12 *'  # K17 START 04.12 mecz 18:00 CET → +30min 18:30 CET
     - cron: '0 18 4 12 *'  # K17 DISCORD CAPTAINS 04.12 19:00 CET — podsumowanie kapitanów
     - cron: '30 19 4 12 *'  # K17 04.12 mecz 18:00 CET → +2.5h 20:30 CET
