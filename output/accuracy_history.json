@@ -5173,17 +5173,17 @@
   },
   {
     "round": 17,
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "mae": 2.7,
     "mae_by_pos": {
-      "BR": 1.8,
+      "BR": 2.1,
       "OBR": 2.8,
-      "POM": 3.2,
-      "NAP": 2.5
+      "POM": 2.9,
+      "NAP": 2.8
     },
-    "top10_mae": 4.3,
-    "hit_rate": 0.66,
-    "sample_size": 68,
+    "top10_mae": 4.6,
+    "hit_rate": 0.64,
+    "sample_size": 76,
     "worst_misses": [
       {
         "name": "Jan Grzesik",
@@ -5230,22 +5230,22 @@
         "error": 0.0
       },
       {
+        "name": "Robert Deziel",
+        "predicted": 2.0,
+        "actual": 2,
+        "error": 0.0
+      },
+      {
         "name": "Gašper Tratnik",
         "predicted": 2.1,
         "actual": 2,
         "error": 0.1
       },
       {
-        "name": "Ángel Rodado",
-        "predicted": 1.9,
+        "name": "Peter González",
+        "predicted": 2.1,
         "actual": 2,
-        "error": -0.1
-      },
-      {
-        "name": "Filip Luberecki",
-        "predicted": 0.9,
-        "actual": 1,
-        "error": -0.1
+        "error": 0.1
       }
     ],
     "details": [
@@ -5268,10 +5268,28 @@
         "error": 0.0
       },
       {
+        "player_id": "2919",
+        "name": "Robert Deziel",
+        "position": "OBR",
+        "team": "legia warszawa",
+        "predicted": 2.0,
+        "actual": 2,
+        "error": 0.0
+      },
+      {
         "player_id": "2531",
         "name": "Gašper Tratnik",
         "position": "BR",
         "team": "motor lublin",
+        "predicted": 2.1,
+        "actual": 2,
+        "error": 0.1
+      },
+      {
+        "player_id": "2943",
+        "name": "Peter González",
+        "position": "POM",
+        "team": "górnik zabrze",
         "predicted": 2.1,
         "actual": 2,
         "error": 0.1
@@ -5493,6 +5511,15 @@
         "error": 1.5
       },
       {
+        "player_id": "2880",
+        "name": "Marko Bozic",
+        "position": "POM",
+        "team": "wisła kraków",
+        "predicted": 2.6,
+        "actual": 1,
+        "error": 1.6
+      },
+      {
         "player_id": "2821",
         "name": "Attila Szalai",
         "position": "OBR",
@@ -5509,6 +5536,15 @@
         "predicted": 3.8,
         "actual": 2,
         "error": 1.8
+      },
+      {
+        "player_id": "1327",
+        "name": "Kacper Urbański",
+        "position": "POM",
+        "team": "górnik zabrze",
+        "predicted": 5.9,
+        "actual": 4,
+        "error": 1.9
       },
       {
         "player_id": "994",
@@ -5547,13 +5583,13 @@
         "error": 2.3
       },
       {
-        "player_id": "2801",
-        "name": "Bartłomiej Drągowski",
+        "player_id": "2659",
+        "name": "Marcel Łubik",
         "position": "BR",
-        "team": "widzew łódź",
-        "predicted": 3.3,
-        "actual": 1,
-        "error": 2.3
+        "team": "wisła kraków",
+        "predicted": 4.4,
+        "actual": 2,
+        "error": 2.4
       },
       {
         "player_id": "2902",
@@ -5691,6 +5727,15 @@
         "error": -3.2
       },
       {
+        "player_id": "2698",
+        "name": "Leo Bengtsson",
+        "position": "POM",
+        "team": "lech poznań",
+        "predicted": 3.6,
+        "actual": 7,
+        "error": -3.4
+      },
+      {
         "player_id": "2747",
         "name": "Hugo Vallejo",
         "position": "POM",
@@ -5763,6 +5808,15 @@
         "error": -4.2
       },
       {
+        "player_id": "1795",
+        "name": "Sławomir Abramowicz",
+        "position": "BR",
+        "team": "jagiellonia białystok",
+        "predicted": 2.4,
+        "actual": 7,
+        "error": -4.6
+      },
+      {
         "player_id": "480",
         "name": "Bartosz Nowak",
         "position": "POM",
@@ -5788,6 +5842,24 @@
         "predicted": 1.1,
         "actual": 6,
         "error": -4.9
+      },
+      {
+        "player_id": "1319",
+        "name": "Paweł Wszołek",
+        "position": "OBR",
+        "team": "legia warszawa",
+        "predicted": 2.9,
+        "actual": 8,
+        "error": -5.1
+      },
+      {
+        "player_id": "1168",
+        "name": "Patryk Makuch",
+        "position": "NAP",
+        "team": "raków częstochowa",
+        "predicted": 5.8,
+        "actual": 11,
+        "error": -5.2
       },
       {
         "player_id": "1987",
