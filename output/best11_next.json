@@ -1,30 +1,14 @@
 {
   "round": 18,
   "max_z_klubu": 3,
-  "formation": "4-5-1",
+  "formation": "3-5-2",
   "players": [
     {
-      "position": "MID",
-      "id": 480,
-      "name": "Bartosz Nowak",
-      "team": "gks katowice",
-      "predicted": 8.8,
-      "actual": null,
-      "opponents": [
-        "Wisła Kraków"
-      ],
-      "is_home_list": [
-        true
-      ],
-      "fixtures_count": 1,
-      "is_captain": false
-    },
-    {
       "position": "GK",
-      "id": 1795,
-      "name": "Sławomir Abramowicz",
+      "id": 2434,
+      "name": "Michał Perchel",
       "team": "jagiellonia białystok",
-      "predicted": 9.7,
+      "predicted": 12.9,
       "actual": null,
       "opponents": [
         "Korona Kielce",
@@ -60,7 +44,7 @@
       "id": 765,
       "name": "Jesús Imaz",
       "team": "jagiellonia białystok",
-      "predicted": 10.2,
+      "predicted": 13.7,
       "actual": null,
       "opponents": [
         "Korona Kielce",
@@ -69,24 +53,6 @@
       "is_home_list": [
         false,
         true
-      ],
-      "fixtures_count": 2,
-      "is_captain": false
-    },
-    {
-      "position": "DEF",
-      "id": 1712,
-      "name": "Joel Pereira",
-      "team": "lech poznań",
-      "predicted": 10.1,
-      "actual": null,
-      "opponents": [
-        "Cracovia",
-        "Wisła Płock"
-      ],
-      "is_home_list": [
-        false,
-        false
       ],
       "fixtures_count": 2,
       "is_captain": false
@@ -129,6 +95,58 @@
     },
     {
       "position": "FWD",
+      "id": 1475,
+      "name": "Mikael Ishak",
+      "team": "lech poznań",
+      "predicted": 11.4,
+      "actual": null,
+      "opponents": [
+        "Cracovia",
+        "Wisła Płock"
+      ],
+      "is_home_list": [
+        false,
+        false
+      ],
+      "fixtures_count": 2,
+      "is_captain": false
+    },
+    {
+      "position": "MID",
+      "id": 3004,
+      "name": "Rony Lopes",
+      "team": "motor lublin",
+      "predicted": 9.3,
+      "actual": null,
+      "opponents": [
+        "Widzew Łódź"
+      ],
+      "is_home_list": [
+        true
+      ],
+      "fixtures_count": 1,
+      "is_captain": false
+    },
+    {
+      "position": "DEF",
+      "id": 2002,
+      "name": "Léo Borges",
+      "team": "pogoń szczecin",
+      "predicted": 7.8,
+      "actual": null,
+      "opponents": [
+        "Legia Warszawa",
+        "Jagiellonia Białystok"
+      ],
+      "is_home_list": [
+        false,
+        false
+      ],
+      "fixtures_count": 2,
+      "is_captain": false
+    },
+    {
+      "position": "FWD",
       "id": 1987,
       "name": "Jordi Sánchez",
       "team": "pogoń szczecin",
@@ -143,22 +161,6 @@
         false
       ],
       "fixtures_count": 2,
-      "is_captain": false
-    },
-    {
-      "position": "DEF",
-      "id": 1225,
-      "name": "Jan Grzesik",
-      "team": "radomiak radom",
-      "predicted": 7.2,
-      "actual": null,
-      "opponents": [
-        "Wieczysta Kraków"
-      ],
-      "is_home_list": [
-        false
-      ],
-      "fixtures_count": 1,
       "is_captain": false
     },
     {
@@ -179,21 +181,23 @@
     },
     {
       "position": "MID",
-      "id": 2477,
-      "name": "Marcel Reguła",
-      "team": "zagłębie lubin",
-      "predicted": 7.5,
+      "id": 2686,
+      "name": "Samuel Akere",
+      "team": "wisła płock",
+      "predicted": 13.3,
       "actual": null,
       "opponents": [
-        "Piast Gliwice"
+        "Raków Częstochowa",
+        "Lech Poznań"
       ],
       "is_home_list": [
-        false
+        true,
+        true
       ],
-      "fixtures_count": 1,
+      "fixtures_count": 2,
       "is_captain": false
     }
   ],
   "captain": "Pablo Rodríguez",
-  "predicted_total": 144.3
+  "predicted_total": 159.2
 }

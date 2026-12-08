@@ -770,5 +770,198 @@
     },
     "zrodlo": "zapisany",
     "difference": -51.0
+  },
+  {
+    "round": 17,
+    "max_z_klubu": 3,
+    "formation": "3-4-3",
+    "players": [
+      {
+        "id": 2454,
+        "position": "DEF",
+        "name": "Pau Resta",
+        "team": "gks katowice",
+        "predicted": 5.0,
+        "actual": 2.0,
+        "opponents": [
+          "Legia Warszawa"
+        ],
+        "is_home_list": [
+          true
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      },
+      {
+        "id": 480,
+        "position": "MID",
+        "name": "Bartosz Nowak",
+        "team": "gks katowice",
+        "predicted": 6.8,
+        "actual": 2.0,
+        "opponents": [
+          "Legia Warszawa"
+        ],
+        "is_home_list": [
+          true
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      },
+      {
+        "id": 1327,
+        "position": "MID",
+        "name": "Kacper Urbański",
+        "team": "górnik zabrze",
+        "predicted": 5.9,
+        "actual": 4.0,
+        "opponents": [
+          "Pogoń Szczecin"
+        ],
+        "is_home_list": [
+          false
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      },
+      {
+        "id": 2717,
+        "position": "MID",
+        "name": "Pablo Rodríguez",
+        "team": "lech poznań",
+        "predicted": 13.2,
+        "actual": 0.0,
+        "opponents": [
+          "Motor Lublin"
+        ],
+        "is_home_list": [
+          false
+        ],
+        "fixtures_count": 1,
+        "is_captain": true
+      },
+      {
+        "id": 2767,
+        "position": "FWD",
+        "name": "Yannick Agnero",
+        "team": "lech poznań",
+        "predicted": 6.2,
+        "actual": 2.0,
+        "opponents": [
+          "Motor Lublin"
+        ],
+        "is_home_list": [
+          false
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      },
+      {
+        "id": 1987,
+        "position": "FWD",
+        "name": "Jordi Sánchez",
+        "team": "pogoń szczecin",
+        "predicted": 7.7,
+        "actual": 2.0,
+        "opponents": [
+          "Górnik Zabrze"
+        ],
+        "is_home_list": [
+          true
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      },
+      {
+        "id": 1225,
+        "position": "DEF",
+        "name": "Jan Grzesik",
+        "team": "radomiak radom",
+        "predicted": 10.4,
+        "actual": -2.0,
+        "opponents": [
+          "Raków Częstochowa"
+        ],
+        "is_home_list": [
+          true
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      },
+      {
+        "id": 2325,
+        "position": "DEF",
+        "name": "Erick Otieno",
+        "team": "raków częstochowa",
+        "predicted": 5.9,
+        "actual": 10.0,
+        "opponents": [
+          "Radomiak Radom"
+        ],
+        "is_home_list": [
+          false
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      },
+      {
+        "id": 95,
+        "position": "FWD",
+        "name": "Karol Świderski",
+        "team": "widzew łódź",
+        "predicted": 6.0,
+        "actual": 2.0,
+        "opponents": [
+          "Cracovia"
+        ],
+        "is_home_list": [
+          false
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      },
+      {
+        "id": 724,
+        "position": "GK",
+        "name": "Zlatan Alomerović",
+        "team": "zagłębie lubin",
+        "predicted": 5.8,
+        "actual": 7.0,
+        "opponents": [
+          "Wisła Kraków"
+        ],
+        "is_home_list": [
+          true
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      },
+      {
+        "id": 2477,
+        "position": "MID",
+        "name": "Marcel Reguła",
+        "team": "zagłębie lubin",
+        "predicted": 8.2,
+        "actual": 0.0,
+        "opponents": [
+          "Wisła Kraków"
+        ],
+        "is_home_list": [
+          true
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      }
+    ],
+    "captain": "Pablo Rodríguez",
+    "predicted_total": 94.3,
+    "actual_total": 29.0,
+    "best_cmf": {
+      "name": "Lowcy Blanczurow",
+      "slug": "lowcy-blanczurow",
+      "points": 72.0
+    },
+    "zrodlo": "zapisany",
+    "difference": -43.0
   }
 ]
