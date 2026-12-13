@@ -34,11 +34,6 @@ on:
 
   # AUTO-SCHEDULE-START
   schedule:
-    - cron: '7 5 11 12 *'  # K18 DISCORD PRE ZAPAS 11.12 05:07 UTC — zapas przed kolejką
-    - cron: '30 17 11 12 *'  # K18 START 11.12 mecz 18:00 CET → +30min 18:30 CET
-    - cron: '0 18 11 12 *'  # K18 DISCORD CAPTAINS 11.12 19:00 CET — podsumowanie kapitanów
-    - cron: '0 19 11 12 *'  # K18 DISCORD PRE 11.12 20:00 CET — prognoza przed kolejką
-    - cron: '30 19 11 12 *'  # K18 11.12 mecz 18:00 CET → +2.5h 20:30 CET
     - cron: '0 22 11 12 *'  # K18 11.12 mecz 20:30 CET → +2.5h 23:00 CET
     - cron: '7 5 12 12 *'  # K18 DISCORD PRE ZAPAS 12.12 05:07 UTC — zapas przed kolejką
     - cron: '15 16 12 12 *'  # K18 12.12 mecz 14:45 CET → +2.5h 17:15 CET
