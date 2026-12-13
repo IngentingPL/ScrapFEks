@@ -54043,12 +54043,12 @@
   },
   {
     "round": 18,
-    "timestamp": "2026-12-12T22:03:34+01:00",
+    "timestamp": "2026-12-13T07:37:15+01:00",
     "teams": [
       {
         "slug": "widzewbaluty",
         "display_name": "Widzewbaluty",
-        "total_pts": 1085,
+        "total_pts": 1090,
         "players": [
           {
             "pid": "480",
@@ -54160,7 +54160,7 @@
       {
         "slug": "lowcy-blanczurow",
         "display_name": "Lowcy Blanczurow",
-        "total_pts": 1083,
+        "total_pts": 1088,
         "players": [
           {
             "pid": "480",
@@ -54199,8 +54199,8 @@
           },
           {
             "pid": "2676",
-            "name": "Emmanuel Twumasi",
-            "pos": "Obrońca",
+            "name": "Twumasi",
+            "pos": "2",
             "C": false,
             "VC": false
           },
@@ -54272,7 +54272,7 @@
       {
         "slug": "dunder-mifflin",
         "display_name": "Dunder Mifflin",
-        "total_pts": 1070,
+        "total_pts": 1072,
         "players": [
           {
             "pid": "480",
@@ -54367,8 +54367,8 @@
           },
           {
             "pid": "2477",
-            "name": "Marcel Reguła",
-            "pos": "Pomocnik",
+            "name": "Reguła",
+            "pos": "",
             "C": false,
             "VC": false
           },
@@ -54384,7 +54384,7 @@
       {
         "slug": "makkabi-bialystok",
         "display_name": "Makkabi Bialystok",
-        "total_pts": 1062,
+        "total_pts": 1064,
         "players": [
           {
             "pid": "765",
@@ -54479,8 +54479,8 @@
           },
           {
             "pid": "2676",
-            "name": "Emmanuel Twumasi",
-            "pos": "Obrońca",
+            "name": "Twumasi",
+            "pos": "",
             "C": false,
             "VC": false
           },
@@ -54720,7 +54720,7 @@
       {
         "slug": "fc-przypal",
         "display_name": "Fc Przypal",
-        "total_pts": 1002,
+        "total_pts": 1004,
         "players": [
           {
             "pid": "166",
@@ -55054,121 +55054,9 @@
         ]
       },
       {
-        "slug": "poznan-festung",
-        "display_name": "Poznan Festung",
-        "total_pts": 967,
-        "players": [
-          {
-            "pid": "480",
-            "name": "Bartosz Nowak",
-            "pos": "Pomocnik",
-            "C": false,
-            "VC": true
-          },
-          {
-            "pid": "765",
-            "name": "Jesús Imaz",
-            "pos": "Pomocnik",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "923",
-            "name": "Rafał Augustyniak",
-            "pos": "Obrońca",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "1168",
-            "name": "Patryk Makuch",
-            "pos": "Napastnik",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "1319",
-            "name": "Paweł Wszołek",
-            "pos": "Obrońca",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "1987",
-            "name": "Jordi Sánchez",
-            "pos": "Napastnik",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "2717",
-            "name": "Pablo Rodríguez",
-            "pos": "Pomocnik",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "2747",
-            "name": "Hugo Vallejo",
-            "pos": "Pomocnik",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "2895",
-            "name": "Philipp Schulze",
-            "pos": "Bramkarz",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "1712",
-            "name": "Joel Pereira",
-            "pos": "Obrońca",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "2498",
-            "name": "Patrik Wålemark",
-            "pos": "Pomocnik",
-            "C": true,
-            "VC": false
-          },
-          {
-            "pid": "2843",
-            "name": "Wiktor Żołneczko",
-            "pos": "Bramkarz",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "1880",
-            "name": "Ilja Szkurin",
-            "pos": "Napastnik",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "2968",
-            "name": "Adrian Żulewski",
-            "pos": "Obrońca",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "2560",
-            "name": "Konrad Ciszek",
-            "pos": "Obrońca",
-            "C": false,
-            "VC": false
-          }
-        ]
-      },
-      {
         "slug": "lubliniankakonskie",
         "display_name": "Lubliniankakonskie",
-        "total_pts": 967,
+        "total_pts": 972,
         "players": [
           {
             "pid": "1168",
@@ -55278,9 +55166,121 @@
         ]
       },
       {
+        "slug": "poznan-festung",
+        "display_name": "Poznan Festung",
+        "total_pts": 970,
+        "players": [
+          {
+            "pid": "480",
+            "name": "Bartosz Nowak",
+            "pos": "Pomocnik",
+            "C": false,
+            "VC": true
+          },
+          {
+            "pid": "765",
+            "name": "Jesús Imaz",
+            "pos": "Pomocnik",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "923",
+            "name": "Rafał Augustyniak",
+            "pos": "Obrońca",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "1168",
+            "name": "Patryk Makuch",
+            "pos": "Napastnik",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "1319",
+            "name": "Paweł Wszołek",
+            "pos": "Obrońca",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "1987",
+            "name": "Jordi Sánchez",
+            "pos": "Napastnik",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "2717",
+            "name": "Pablo Rodríguez",
+            "pos": "Pomocnik",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "2747",
+            "name": "Hugo Vallejo",
+            "pos": "Pomocnik",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "2895",
+            "name": "Philipp Schulze",
+            "pos": "Bramkarz",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "1712",
+            "name": "Joel Pereira",
+            "pos": "Obrońca",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "2498",
+            "name": "Patrik Wålemark",
+            "pos": "Pomocnik",
+            "C": true,
+            "VC": false
+          },
+          {
+            "pid": "2843",
+            "name": "Wiktor Żołneczko",
+            "pos": "Bramkarz",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "1880",
+            "name": "Ilja Szkurin",
+            "pos": "Napastnik",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "2968",
+            "name": "Adrian Żulewski",
+            "pos": "Obrońca",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "2560",
+            "name": "Konrad Ciszek",
+            "pos": "Obrońca",
+            "C": false,
+            "VC": false
+          }
+        ]
+      },
+      {
         "slug": "ks-wojtkovia",
         "display_name": "Ks Wojtkovia",
-        "total_pts": 964,
+        "total_pts": 966,
         "players": [
           {
             "pid": "480",
@@ -55392,7 +55392,7 @@
       {
         "slug": "vfb-osterode",
         "display_name": "Vfb Osterode",
-        "total_pts": 949,
+        "total_pts": 953,
         "players": [
           {
             "pid": "480",
@@ -55466,8 +55466,8 @@
           },
           {
             "pid": "2719",
-            "name": "Leandro Sanca",
-            "pos": "Pomocnik",
+            "name": "Sanca",
+            "pos": "3",
             "C": false,
             "VC": false
           },
@@ -55504,7 +55504,7 @@
       {
         "slug": "gouda-team",
         "display_name": "Gouda Team",
-        "total_pts": 944,
+        "total_pts": 946,
         "players": [
           {
             "pid": "994",
@@ -55616,7 +55616,7 @@
       {
         "slug": "wszystko-czuj",
         "display_name": "Wszystko Czuj",
-        "total_pts": 923,
+        "total_pts": 928,
         "players": [
           {
             "pid": "480",
@@ -55728,7 +55728,7 @@
       {
         "slug": "mcroyal-polska",
         "display_name": "Mcroyal Polska",
-        "total_pts": 919,
+        "total_pts": 923,
         "players": [
           {
             "pid": "166",
@@ -55788,8 +55788,8 @@
           },
           {
             "pid": "979",
-            "name": "Oskar Repka",
-            "pos": "Pomocnik",
+            "name": "Repka",
+            "pos": "3",
             "C": false,
             "VC": false
           },
@@ -55840,7 +55840,7 @@
       {
         "slug": "polski-kibel",
         "display_name": "Polski Kibel",
-        "total_pts": 919,
+        "total_pts": 921,
         "players": [
           {
             "pid": "1026",
@@ -55872,8 +55872,8 @@
           },
           {
             "pid": "2100",
-            "name": "Dušan Stojinović",
-            "pos": "Obrońca",
+            "name": "Stojinović",
+            "pos": "2",
             "C": false,
             "VC": false
           },
@@ -55944,6 +55944,118 @@
             "pid": "2829",
             "name": "Maciej Urbański",
             "pos": "Obrońca",
+            "C": false,
+            "VC": false
+          }
+        ]
+      },
+      {
+        "slug": "batory-bandit",
+        "display_name": "Batory Bandit",
+        "total_pts": 894,
+        "players": [
+          {
+            "pid": "166",
+            "name": "Rafał Janicki",
+            "pos": "Obrońca",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "303",
+            "name": "Stępiński",
+            "pos": "4",
+            "C": true,
+            "VC": false
+          },
+          {
+            "pid": "480",
+            "name": "Bartosz Nowak",
+            "pos": "Pomocnik",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "951",
+            "name": "Arkadiusz Jędrych",
+            "pos": "Obrońca",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "1327",
+            "name": "Kacper Urbański",
+            "pos": "Pomocnik",
+            "C": false,
+            "VC": true
+          },
+          {
+            "pid": "2423",
+            "name": "Mbaye N'Diaye",
+            "pos": "Pomocnik",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "2431",
+            "name": "Rúben Vinagre",
+            "pos": "Obrońca",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "2719",
+            "name": "Sanca",
+            "pos": "3",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "2805",
+            "name": "Otto Hindrich",
+            "pos": "Bramkarz",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "2214",
+            "name": "Efthýmios Kouloúris",
+            "pos": "Napastnik",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "2991",
+            "name": "Antiste",
+            "pos": "4",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "2366",
+            "name": "Konrad Golonka",
+            "pos": "Bramkarz",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "2555",
+            "name": "Stachowicz",
+            "pos": "",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "1225",
+            "name": "Jan Grzesik",
+            "pos": "Obrońca",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "10",
+            "name": "Pestka",
+            "pos": "",
             "C": false,
             "VC": false
           }
@@ -56062,121 +56174,9 @@
         ]
       },
       {
-        "slug": "batory-bandit",
-        "display_name": "Batory Bandit",
-        "total_pts": 889,
-        "players": [
-          {
-            "pid": "166",
-            "name": "Rafał Janicki",
-            "pos": "Obrońca",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "303",
-            "name": "Mariusz Stępiński",
-            "pos": "Napastnik",
-            "C": true,
-            "VC": false
-          },
-          {
-            "pid": "480",
-            "name": "Bartosz Nowak",
-            "pos": "Pomocnik",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "951",
-            "name": "Arkadiusz Jędrych",
-            "pos": "Obrońca",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "1327",
-            "name": "Kacper Urbański",
-            "pos": "Pomocnik",
-            "C": false,
-            "VC": true
-          },
-          {
-            "pid": "2423",
-            "name": "Mbaye N'Diaye",
-            "pos": "Pomocnik",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "2431",
-            "name": "Rúben Vinagre",
-            "pos": "Obrońca",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "2719",
-            "name": "Leandro Sanca",
-            "pos": "Pomocnik",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "2805",
-            "name": "Otto Hindrich",
-            "pos": "Bramkarz",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "2214",
-            "name": "Efthýmios Kouloúris",
-            "pos": "Napastnik",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "2991",
-            "name": "Janis Antiste",
-            "pos": "Napastnik",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "2366",
-            "name": "Konrad Golonka",
-            "pos": "Bramkarz",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "2555",
-            "name": "Nikodem Stachowicz",
-            "pos": "Pomocnik",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "1225",
-            "name": "Jan Grzesik",
-            "pos": "Obrońca",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "10",
-            "name": "Kamil Pestka",
-            "pos": "Obrońca",
-            "C": false,
-            "VC": false
-          }
-        ]
-      },
-      {
         "slug": "fc-abw",
         "display_name": "Fc Abw",
-        "total_pts": 886,
+        "total_pts": 890,
         "players": [
           {
             "pid": "724",
@@ -56288,7 +56288,7 @@
       {
         "slug": "negative-szczecin",
         "display_name": "Negative Szczecin",
-        "total_pts": 881,
+        "total_pts": 885,
         "players": [
           {
             "pid": "166",
@@ -56400,7 +56400,7 @@
       {
         "slug": "duma-koziego-grodu",
         "display_name": "Duma Koziego Grodu",
-        "total_pts": 857,
+        "total_pts": 862,
         "players": [
           {
             "pid": "480",
@@ -56495,8 +56495,8 @@
           },
           {
             "pid": "2872",
-            "name": "Raoul Giger",
-            "pos": "Obrońca",
+            "name": "Giger",
+            "pos": "",
             "C": false,
             "VC": false
           },
@@ -56512,7 +56512,7 @@
       {
         "slug": "glks-klomnice",
         "display_name": "Glks Klomnice",
-        "total_pts": 853,
+        "total_pts": 854,
         "players": [
           {
             "pid": "480",
@@ -56622,126 +56622,14 @@
         ]
       },
       {
-        "slug": "ks-bialy-sad",
-        "display_name": "Ks Bialy Sad",
-        "total_pts": 841,
-        "players": [
-          {
-            "pid": "374",
-            "name": "Alan Uryga",
-            "pos": "Obrońca",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "480",
-            "name": "Bartosz Nowak",
-            "pos": "Pomocnik",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "1168",
-            "name": "Patryk Makuch",
-            "pos": "Napastnik",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "1327",
-            "name": "Kacper Urbański",
-            "pos": "Pomocnik",
-            "C": false,
-            "VC": true
-          },
-          {
-            "pid": "1795",
-            "name": "Sławomir Abramowicz",
-            "pos": "Bramkarz",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "1987",
-            "name": "Jordi Sánchez",
-            "pos": "Napastnik",
-            "C": true,
-            "VC": false
-          },
-          {
-            "pid": "2481",
-            "name": "Ajdin Hasić",
-            "pos": "Pomocnik",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "2733",
-            "name": "Luis Palma",
-            "pos": "Pomocnik",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "2781",
-            "name": "Žan Rogelj",
-            "pos": "Obrońca",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "1225",
-            "name": "Jan Grzesik",
-            "pos": "Obrońca",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "765",
-            "name": "Jesús Imaz",
-            "pos": "Pomocnik",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "2366",
-            "name": "Konrad Golonka",
-            "pos": "Bramkarz",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "2852",
-            "name": "Krystian Brzozowski",
-            "pos": "Obrońca",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "2925",
-            "name": "Maciek Kucharski",
-            "pos": "Napastnik",
-            "C": false,
-            "VC": false
-          },
-          {
-            "pid": "2859",
-            "name": "Nikodem Rogowski",
-            "pos": "Obrońca",
-            "C": false,
-            "VC": false
-          }
-        ]
-      },
-      {
         "slug": "ks-rozanka",
         "display_name": "Ks Rozanka",
-        "total_pts": 838,
+        "total_pts": 844,
         "players": [
           {
             "pid": "184",
-            "name": "Rafał Wolski",
-            "pos": "Pomocnik",
+            "name": "Wolski",
+            "pos": "3",
             "C": false,
             "VC": false
           },
@@ -56831,8 +56719,8 @@
           },
           {
             "pid": "2477",
-            "name": "Marcel Reguła",
-            "pos": "Pomocnik",
+            "name": "Reguła",
+            "pos": "",
             "C": false,
             "VC": false
           },
@@ -56846,9 +56734,121 @@
         ]
       },
       {
+        "slug": "ks-bialy-sad",
+        "display_name": "Ks Bialy Sad",
+        "total_pts": 843,
+        "players": [
+          {
+            "pid": "374",
+            "name": "Alan Uryga",
+            "pos": "Obrońca",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "480",
+            "name": "Bartosz Nowak",
+            "pos": "Pomocnik",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "1168",
+            "name": "Patryk Makuch",
+            "pos": "Napastnik",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "1327",
+            "name": "Kacper Urbański",
+            "pos": "Pomocnik",
+            "C": false,
+            "VC": true
+          },
+          {
+            "pid": "1795",
+            "name": "Sławomir Abramowicz",
+            "pos": "Bramkarz",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "1987",
+            "name": "Jordi Sánchez",
+            "pos": "Napastnik",
+            "C": true,
+            "VC": false
+          },
+          {
+            "pid": "2481",
+            "name": "Ajdin Hasić",
+            "pos": "Pomocnik",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "2733",
+            "name": "Luis Palma",
+            "pos": "Pomocnik",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "2781",
+            "name": "Žan Rogelj",
+            "pos": "Obrońca",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "1225",
+            "name": "Jan Grzesik",
+            "pos": "Obrońca",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "765",
+            "name": "Jesús Imaz",
+            "pos": "Pomocnik",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "2366",
+            "name": "Konrad Golonka",
+            "pos": "Bramkarz",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "2852",
+            "name": "Brzozowski",
+            "pos": "",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "2925",
+            "name": "Maciek Kucharski",
+            "pos": "Napastnik",
+            "C": false,
+            "VC": false
+          },
+          {
+            "pid": "2859",
+            "name": "Nikodem Rogowski",
+            "pos": "Obrońca",
+            "C": false,
+            "VC": false
+          }
+        ]
+      },
+      {
         "slug": "medi-top-glonovia",
         "display_name": "Medi Top Glonovia",
-        "total_pts": 835,
+        "total_pts": 838,
         "players": [
           {
             "pid": "166",
@@ -56960,7 +56960,7 @@
       {
         "slug": "misterna-porazka",
         "display_name": "Misterna Porazka",
-        "total_pts": 831,
+        "total_pts": 835,
         "players": [
           {
             "pid": "480",
@@ -56999,8 +56999,8 @@
           },
           {
             "pid": "2577",
-            "name": "Josip Ćorluka",
-            "pos": "Obrońca",
+            "name": "Ćorluka",
+            "pos": "2",
             "C": false,
             "VC": false
           },
@@ -57062,8 +57062,8 @@
           },
           {
             "pid": "2915",
-            "name": "Patryk Warczak",
-            "pos": "Obrońca",
+            "name": "Warczak",
+            "pos": "",
             "C": false,
             "VC": false
           }
@@ -57072,7 +57072,7 @@
       {
         "slug": "ks-blueface",
         "display_name": "Ks Blueface",
-        "total_pts": 797,
+        "total_pts": 799,
         "players": [
           {
             "pid": "480",
@@ -57104,8 +57104,8 @@
           },
           {
             "pid": "2406",
-            "name": "Maksym Chłań",
-            "pos": "Pomocnik",
+            "name": "Chłań",
+            "pos": "3",
             "C": false,
             "VC": false
           },
@@ -57160,8 +57160,8 @@
           },
           {
             "pid": "2058",
-            "name": "Filip Kocaba",
-            "pos": "Pomocnik",
+            "name": "Kocaba",
+            "pos": "",
             "C": false,
             "VC": false
           },
@@ -57188,15 +57188,15 @@
         "players": [
           {
             "pid": "184",
-            "name": "Rafał Wolski",
-            "pos": "Pomocnik",
+            "name": "Wolski",
+            "pos": "3",
             "C": false,
             "VC": false
           },
           {
             "pid": "195",
-            "name": "Bartosz Bereszyński",
-            "pos": "Obrońca",
+            "name": "Bereszyński",
+            "pos": "2",
             "C": false,
             "VC": false
           },
@@ -57216,8 +57216,8 @@
           },
           {
             "pid": "774",
-            "name": "Sebastian Bergier",
-            "pos": "Napastnik",
+            "name": "Bergier",
+            "pos": "4",
             "C": false,
             "VC": false
           },
@@ -57230,8 +57230,8 @@
           },
           {
             "pid": "1192",
-            "name": "Erik Janža",
-            "pos": "Obrońca",
+            "name": "Janža",
+            "pos": "2",
             "C": false,
             "VC": false
           },
@@ -57265,22 +57265,22 @@
           },
           {
             "pid": "2316",
-            "name": "Mateusz Pruchniewski",
-            "pos": "Bramkarz",
+            "name": "Pruchniewski",
+            "pos": "",
             "C": false,
             "VC": false
           },
           {
             "pid": "2867",
-            "name": "Mariusz Kutwa",
-            "pos": "Obrońca",
+            "name": "Kutwa",
+            "pos": "",
             "C": false,
             "VC": false
           },
           {
             "pid": "2798",
-            "name": "Samuel Kováčik",
-            "pos": "Pomocnik",
+            "name": "Kováčik",
+            "pos": "",
             "C": false,
             "VC": false
           },
@@ -57296,7 +57296,7 @@
       {
         "slug": "mauroball",
         "display_name": "Mauroball",
-        "total_pts": 762,
+        "total_pts": 771,
         "players": [
           {
             "pid": "480",
@@ -57370,8 +57370,8 @@
           },
           {
             "pid": "147",
-            "name": "Kamil Jóźwiak",
-            "pos": "Pomocnik",
+            "name": "Jóźwiak",
+            "pos": "3",
             "C": false,
             "VC": false
           },

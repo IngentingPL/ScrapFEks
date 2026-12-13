@@ -2,7 +2,7 @@
   {
     "slug": "widzewbaluty",
     "rank": 1,
-    "pts": 1085,
+    "pts": 1090,
     "players": [
       {
         "pid": "480",
@@ -526,7 +526,7 @@
         "pid": "2968",
         "name": "Adrian Żulewski",
         "pos": "Obrońca",
-        "pts": 3,
+        "pts": 4,
         "price": 0.7,
         "C": false,
         "VC": false,
@@ -554,18 +554,18 @@
           },
           {
             "r": 18,
-            "pts": 0,
-            "p": false
+            "pts": 1,
+            "p": true
           }
         ]
       }
     ],
-    "autumn_pts": 1085,
+    "autumn_pts": 1090,
     "best_gw_autumn": 129,
     "spring_pts": 0,
     "best_gw_spring": 0,
     "display_name": "Widzewbaluty",
-    "total_pts": 1085,
+    "total_pts": 1090,
     "autumn_only": false,
     "spring_only": false,
     "rank_change": 0,
@@ -574,7 +574,7 @@
   {
     "slug": "lowcy-blanczurow",
     "rank": 2,
-    "pts": 1083,
+    "pts": 1088,
     "players": [
       {
         "pid": "480",
@@ -763,40 +763,14 @@
       },
       {
         "pid": "2676",
-        "name": "Emmanuel Twumasi",
-        "pos": "Obrońca",
-        "pts": 55,
+        "name": "Twumasi",
+        "pos": "2",
+        "pts": 0,
         "price": 1.8,
         "C": false,
         "VC": false,
         "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 4,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 6,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 3,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
+        "form": []
       },
       {
         "pid": "2686",
@@ -1132,12 +1106,12 @@
         ]
       }
     ],
-    "autumn_pts": 1083,
+    "autumn_pts": 1088,
     "best_gw_autumn": 102,
     "spring_pts": 0,
     "best_gw_spring": 0,
     "display_name": "Lowcy Blanczurow",
-    "total_pts": 1083,
+    "total_pts": 1088,
     "autumn_only": false,
     "spring_only": false,
     "rank_change": 0,
@@ -1146,7 +1120,7 @@
   {
     "slug": "dunder-mifflin",
     "rank": 3,
-    "pts": 1070,
+    "pts": 1072,
     "players": [
       {
         "pid": "480",
@@ -1631,40 +1605,14 @@
       },
       {
         "pid": "2477",
-        "name": "Marcel Reguła",
-        "pos": "Pomocnik",
-        "pts": 66,
+        "name": "Reguła",
+        "pos": "",
+        "pts": 0,
         "price": 2.2,
         "C": false,
         "VC": false,
         "R": true,
-        "form": [
-          {
-            "r": 14,
-            "pts": 13,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 17,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
+        "form": []
       },
       {
         "pid": "2899",
@@ -1704,12 +1652,12 @@
         ]
       }
     ],
-    "autumn_pts": 1070,
+    "autumn_pts": 1072,
     "best_gw_autumn": 105,
     "spring_pts": 0,
     "best_gw_spring": 0,
     "display_name": "Dunder Mifflin",
-    "total_pts": 1070,
+    "total_pts": 1072,
     "autumn_only": false,
     "spring_only": false,
     "rank_change": 0,
@@ -1718,7 +1666,7 @@
   {
     "slug": "makkabi-bialystok",
     "rank": 4,
-    "pts": 1062,
+    "pts": 1064,
     "players": [
       {
         "pid": "765",
@@ -2203,40 +2151,14 @@
       },
       {
         "pid": "2676",
-        "name": "Emmanuel Twumasi",
-        "pos": "Obrońca",
-        "pts": 55,
+        "name": "Twumasi",
+        "pos": "",
+        "pts": 0,
         "price": 1.8,
         "C": false,
         "VC": false,
         "R": true,
-        "form": [
-          {
-            "r": 14,
-            "pts": 4,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 6,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 3,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
+        "form": []
       },
       {
         "pid": "1319",
@@ -2276,12 +2198,12 @@
         ]
       }
     ],
-    "autumn_pts": 1062,
+    "autumn_pts": 1064,
     "best_gw_autumn": 114,
     "spring_pts": 0,
     "best_gw_spring": 0,
     "display_name": "Makkabi Bialystok",
-    "total_pts": 1062,
+    "total_pts": 1064,
     "autumn_only": false,
     "spring_only": false,
     "rank_change": 0,
@@ -2814,7 +2736,7 @@
         "pid": "2968",
         "name": "Adrian Żulewski",
         "pos": "Obrońca",
-        "pts": 3,
+        "pts": 4,
         "price": 0.7,
         "C": false,
         "VC": false,
@@ -2842,8 +2764,8 @@
           },
           {
             "r": 18,
-            "pts": 0,
-            "p": false
+            "pts": 1,
+            "p": true
           }
         ]
       }
@@ -3434,7 +3356,7 @@
   {
     "slug": "fc-przypal",
     "rank": 7,
-    "pts": 1002,
+    "pts": 1004,
     "players": [
       {
         "pid": "166",
@@ -3992,12 +3914,12 @@
         ]
       }
     ],
-    "autumn_pts": 1002,
+    "autumn_pts": 1004,
     "best_gw_autumn": 105,
     "spring_pts": 0,
     "best_gw_spring": 0,
     "display_name": "Fc Przypal",
-    "total_pts": 1002,
+    "total_pts": 1004,
     "autumn_only": false,
     "spring_only": false,
     "rank_change": 0,
@@ -4530,7 +4452,7 @@
         "pid": "2968",
         "name": "Adrian Żulewski",
         "pos": "Obrońca",
-        "pts": 3,
+        "pts": 4,
         "price": 0.7,
         "C": false,
         "VC": false,
@@ -4558,8 +4480,8 @@
           },
           {
             "r": 18,
-            "pts": 0,
-            "p": false
+            "pts": 1,
+            "p": true
           }
         ]
       }
@@ -5148,581 +5070,9 @@
     "hockey_pos": 9
   },
   {
-    "slug": "poznan-festung",
-    "rank": 10,
-    "pts": 967,
-    "players": [
-      {
-        "pid": "480",
-        "name": "Bartosz Nowak",
-        "pos": "Pomocnik",
-        "pts": 107,
-        "price": 3.5,
-        "C": false,
-        "VC": true,
-        "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 7,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "765",
-        "name": "Jesús Imaz",
-        "pos": "Pomocnik",
-        "pts": 71,
-        "price": 3.5,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 15,
-            "pts": 5,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 8,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 4,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "923",
-        "name": "Rafał Augustyniak",
-        "pos": "Obrońca",
-        "pts": 91,
-        "price": 2.2,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": -1,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 6,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 6,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 1,
-            "p": true
-          }
-        ]
-      },
-      {
-        "pid": "1168",
-        "name": "Patryk Makuch",
-        "pos": "Napastnik",
-        "pts": 99,
-        "price": 2.3,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 8,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 9,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 12,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 3,
-            "p": true
-          }
-        ]
-      },
-      {
-        "pid": "1319",
-        "name": "Paweł Wszołek",
-        "pos": "Obrońca",
-        "pts": 95,
-        "price": 2.3,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 0,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 6,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 6,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 8,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 2,
-            "p": true
-          }
-        ]
-      },
-      {
-        "pid": "1987",
-        "name": "Jordi Sánchez",
-        "pos": "Napastnik",
-        "pts": 106,
-        "price": 2.4,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 15,
-            "pts": 6,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 16,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 4,
-            "p": true
-          }
-        ]
-      },
-      {
-        "pid": "2717",
-        "name": "Pablo Rodríguez",
-        "pos": "Pomocnik",
-        "pts": 86,
-        "price": 2.4,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 15,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 17,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "2747",
-        "name": "Hugo Vallejo",
-        "pos": "Pomocnik",
-        "pts": 81,
-        "price": 2.1,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 1,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 7,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 5,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "2895",
-        "name": "Philipp Schulze",
-        "pos": "Bramkarz",
-        "pts": 65,
-        "price": 1.8,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 4,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 7,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 3,
-            "p": true
-          }
-        ]
-      },
-      {
-        "pid": "1712",
-        "name": "Joel Pereira",
-        "pos": "Obrońca",
-        "pts": 70,
-        "price": 2.2,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 15,
-            "pts": 6,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 10,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "2498",
-        "name": "Patrik Wålemark",
-        "pos": "Pomocnik",
-        "pts": 85,
-        "price": 2.5,
-        "C": true,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 15,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 17,
-            "pts": 1,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "2843",
-        "name": "Wiktor Żołneczko",
-        "pos": "Bramkarz",
-        "pts": 1,
-        "price": 0.7,
-        "C": false,
-        "VC": false,
-        "R": true,
-        "form": [
-          {
-            "r": 14,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 15,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 17,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "1880",
-        "name": "Ilja Szkurin",
-        "pos": "Napastnik",
-        "pts": 82,
-        "price": 2.3,
-        "C": false,
-        "VC": false,
-        "R": true,
-        "form": [
-          {
-            "r": 14,
-            "pts": -1,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "2968",
-        "name": "Adrian Żulewski",
-        "pos": "Obrońca",
-        "pts": 3,
-        "price": 0.7,
-        "C": false,
-        "VC": false,
-        "R": true,
-        "form": [
-          {
-            "r": 14,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 15,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 17,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "2560",
-        "name": "Konrad Ciszek",
-        "pos": "Obrońca",
-        "pts": 5,
-        "price": 0.9,
-        "C": false,
-        "VC": false,
-        "R": true,
-        "form": [
-          {
-            "r": 14,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 15,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 17,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      }
-    ],
-    "autumn_pts": 967,
-    "best_gw_autumn": 131,
-    "spring_pts": 0,
-    "best_gw_spring": 0,
-    "display_name": "Poznan Festung",
-    "total_pts": 967,
-    "autumn_only": false,
-    "spring_only": false,
-    "rank_change": 1,
-    "hockey_pos": 10
-  },
-  {
     "slug": "lubliniankakonskie",
-    "rank": 11,
-    "pts": 967,
+    "rank": 10,
+    "pts": 972,
     "players": [
       {
         "pid": "1168",
@@ -6280,21 +5630,593 @@
         ]
       }
     ],
-    "autumn_pts": 967,
+    "autumn_pts": 972,
     "best_gw_autumn": 114,
     "spring_pts": 0,
     "best_gw_spring": 0,
     "display_name": "Lubliniankakonskie",
-    "total_pts": 967,
+    "total_pts": 972,
     "autumn_only": false,
     "spring_only": false,
-    "rank_change": -1,
+    "rank_change": 0,
+    "hockey_pos": 10
+  },
+  {
+    "slug": "poznan-festung",
+    "rank": 11,
+    "pts": 970,
+    "players": [
+      {
+        "pid": "480",
+        "name": "Bartosz Nowak",
+        "pos": "Pomocnik",
+        "pts": 107,
+        "price": 3.5,
+        "C": false,
+        "VC": true,
+        "R": false,
+        "form": [
+          {
+            "r": 14,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 15,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 7,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          }
+        ]
+      },
+      {
+        "pid": "765",
+        "name": "Jesús Imaz",
+        "pos": "Pomocnik",
+        "pts": 71,
+        "price": 3.5,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 15,
+            "pts": 5,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 8,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 4,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          }
+        ]
+      },
+      {
+        "pid": "923",
+        "name": "Rafał Augustyniak",
+        "pos": "Obrońca",
+        "pts": 91,
+        "price": 2.2,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 14,
+            "pts": -1,
+            "p": true
+          },
+          {
+            "r": 15,
+            "pts": 6,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 6,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 1,
+            "p": true
+          }
+        ]
+      },
+      {
+        "pid": "1168",
+        "name": "Patryk Makuch",
+        "pos": "Napastnik",
+        "pts": 99,
+        "price": 2.3,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 14,
+            "pts": 8,
+            "p": true
+          },
+          {
+            "r": 15,
+            "pts": 9,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 12,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 3,
+            "p": true
+          }
+        ]
+      },
+      {
+        "pid": "1319",
+        "name": "Paweł Wszołek",
+        "pos": "Obrońca",
+        "pts": 95,
+        "price": 2.3,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 14,
+            "pts": 0,
+            "p": true
+          },
+          {
+            "r": 15,
+            "pts": 6,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 6,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 8,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 2,
+            "p": true
+          }
+        ]
+      },
+      {
+        "pid": "1987",
+        "name": "Jordi Sánchez",
+        "pos": "Napastnik",
+        "pts": 106,
+        "price": 2.4,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 15,
+            "pts": 6,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 16,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 18,
+            "pts": 4,
+            "p": true
+          }
+        ]
+      },
+      {
+        "pid": "2717",
+        "name": "Pablo Rodríguez",
+        "pos": "Pomocnik",
+        "pts": 86,
+        "price": 2.4,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 15,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 16,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 17,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          }
+        ]
+      },
+      {
+        "pid": "2747",
+        "name": "Hugo Vallejo",
+        "pos": "Pomocnik",
+        "pts": 81,
+        "price": 2.1,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 14,
+            "pts": 1,
+            "p": true
+          },
+          {
+            "r": 15,
+            "pts": 7,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 5,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          }
+        ]
+      },
+      {
+        "pid": "2895",
+        "name": "Philipp Schulze",
+        "pos": "Bramkarz",
+        "pts": 65,
+        "price": 1.8,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 14,
+            "pts": 4,
+            "p": true
+          },
+          {
+            "r": 15,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 7,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 3,
+            "p": true
+          }
+        ]
+      },
+      {
+        "pid": "1712",
+        "name": "Joel Pereira",
+        "pos": "Obrońca",
+        "pts": 70,
+        "price": 2.2,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 15,
+            "pts": 6,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 0,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 10,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          }
+        ]
+      },
+      {
+        "pid": "2498",
+        "name": "Patrik Wålemark",
+        "pos": "Pomocnik",
+        "pts": 85,
+        "price": 2.5,
+        "C": true,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 15,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 16,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 17,
+            "pts": 1,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          }
+        ]
+      },
+      {
+        "pid": "2843",
+        "name": "Wiktor Żołneczko",
+        "pos": "Bramkarz",
+        "pts": 1,
+        "price": 0.7,
+        "C": false,
+        "VC": false,
+        "R": true,
+        "form": [
+          {
+            "r": 14,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 15,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 16,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 17,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          }
+        ]
+      },
+      {
+        "pid": "1880",
+        "name": "Ilja Szkurin",
+        "pos": "Napastnik",
+        "pts": 82,
+        "price": 2.3,
+        "C": false,
+        "VC": false,
+        "R": true,
+        "form": [
+          {
+            "r": 14,
+            "pts": -1,
+            "p": true
+          },
+          {
+            "r": 15,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          }
+        ]
+      },
+      {
+        "pid": "2968",
+        "name": "Adrian Żulewski",
+        "pos": "Obrońca",
+        "pts": 4,
+        "price": 0.7,
+        "C": false,
+        "VC": false,
+        "R": true,
+        "form": [
+          {
+            "r": 14,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 15,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 16,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 17,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 18,
+            "pts": 1,
+            "p": true
+          }
+        ]
+      },
+      {
+        "pid": "2560",
+        "name": "Konrad Ciszek",
+        "pos": "Obrońca",
+        "pts": 5,
+        "price": 0.9,
+        "C": false,
+        "VC": false,
+        "R": true,
+        "form": [
+          {
+            "r": 14,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 15,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 16,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 17,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          }
+        ]
+      }
+    ],
+    "autumn_pts": 970,
+    "best_gw_autumn": 131,
+    "spring_pts": 0,
+    "best_gw_spring": 0,
+    "display_name": "Poznan Festung",
+    "total_pts": 970,
+    "autumn_only": false,
+    "spring_only": false,
+    "rank_change": 0,
     "hockey_pos": 11
   },
   {
     "slug": "ks-wojtkovia",
     "rank": 12,
-    "pts": 964,
+    "pts": 966,
     "players": [
       {
         "pid": "480",
@@ -6852,12 +6774,12 @@
         ]
       }
     ],
-    "autumn_pts": 964,
+    "autumn_pts": 966,
     "best_gw_autumn": 100,
     "spring_pts": 0,
     "best_gw_spring": 0,
     "display_name": "Ks Wojtkovia",
-    "total_pts": 964,
+    "total_pts": 966,
     "autumn_only": false,
     "spring_only": false,
     "rank_change": 0,
@@ -6866,7 +6788,7 @@
   {
     "slug": "vfb-osterode",
     "rank": 13,
-    "pts": 949,
+    "pts": 953,
     "players": [
       {
         "pid": "480",
@@ -7240,40 +7162,14 @@
       },
       {
         "pid": "2719",
-        "name": "Leandro Sanca",
-        "pos": "Pomocnik",
-        "pts": 71,
+        "name": "Sanca",
+        "pos": "3",
+        "pts": 0,
         "price": 1.9,
         "C": false,
         "VC": false,
         "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 3,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 4,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 9,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
+        "form": []
       },
       {
         "pid": "2659",
@@ -7424,12 +7320,12 @@
         ]
       }
     ],
-    "autumn_pts": 949,
+    "autumn_pts": 953,
     "best_gw_autumn": 110,
     "spring_pts": 0,
     "best_gw_spring": 0,
     "display_name": "Vfb Osterode",
-    "total_pts": 949,
+    "total_pts": 953,
     "autumn_only": false,
     "spring_only": false,
     "rank_change": 0,
@@ -7438,7 +7334,7 @@
   {
     "slug": "gouda-team",
     "rank": 14,
-    "pts": 944,
+    "pts": 946,
     "players": [
       {
         "pid": "994",
@@ -7996,12 +7892,12 @@
         ]
       }
     ],
-    "autumn_pts": 944,
+    "autumn_pts": 946,
     "best_gw_autumn": 123,
     "spring_pts": 0,
     "best_gw_spring": 0,
     "display_name": "Gouda Team",
-    "total_pts": 944,
+    "total_pts": 946,
     "autumn_only": false,
     "spring_only": false,
     "rank_change": 0,
@@ -8010,7 +7906,7 @@
   {
     "slug": "wszystko-czuj",
     "rank": 15,
-    "pts": 923,
+    "pts": 928,
     "players": [
       {
         "pid": "480",
@@ -8568,12 +8464,12 @@
         ]
       }
     ],
-    "autumn_pts": 923,
+    "autumn_pts": 928,
     "best_gw_autumn": 121,
     "spring_pts": 0,
     "best_gw_spring": 0,
     "display_name": "Wszystko Czuj",
-    "total_pts": 923,
+    "total_pts": 928,
     "autumn_only": false,
     "spring_only": false,
     "rank_change": 0,
@@ -8582,7 +8478,7 @@
   {
     "slug": "mcroyal-polska",
     "rank": 16,
-    "pts": 919,
+    "pts": 923,
     "players": [
       {
         "pid": "166",
@@ -8882,40 +8778,14 @@
       },
       {
         "pid": "979",
-        "name": "Oskar Repka",
-        "pos": "Pomocnik",
-        "pts": 48,
+        "name": "Repka",
+        "pos": "3",
+        "pts": 0,
         "price": 1.9,
         "C": false,
         "VC": false,
         "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 3,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 8,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 4,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 3,
-            "p": true
-          }
-        ]
+        "form": []
       },
       {
         "pid": "1327",
@@ -9140,12 +9010,12 @@
         ]
       }
     ],
-    "autumn_pts": 919,
+    "autumn_pts": 923,
     "best_gw_autumn": 102,
     "spring_pts": 0,
     "best_gw_spring": 0,
     "display_name": "Mcroyal Polska",
-    "total_pts": 919,
+    "total_pts": 923,
     "autumn_only": false,
     "spring_only": false,
     "rank_change": 0,
@@ -9154,7 +9024,7 @@
   {
     "slug": "polski-kibel",
     "rank": 17,
-    "pts": 919,
+    "pts": 921,
     "players": [
       {
         "pid": "1026",
@@ -9306,40 +9176,14 @@
       },
       {
         "pid": "2100",
-        "name": "Dušan Stojinović",
-        "pos": "Obrońca",
-        "pts": 14,
+        "name": "Stojinović",
+        "pos": "2",
+        "pts": 0,
         "price": 1.7,
         "C": false,
         "VC": false,
         "R": false,
-        "form": [
-          {
-            "r": 15,
-            "pts": 0,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 3,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
+        "form": []
       },
       {
         "pid": "2123",
@@ -9712,20 +9556,462 @@
         ]
       }
     ],
-    "autumn_pts": 919,
+    "autumn_pts": 921,
     "best_gw_autumn": 79,
     "spring_pts": 0,
     "best_gw_spring": 0,
     "display_name": "Polski Kibel",
-    "total_pts": 919,
+    "total_pts": 921,
     "autumn_only": false,
     "spring_only": false,
     "rank_change": 0,
     "hockey_pos": 17
   },
   {
-    "slug": "wynalazcy-wslizgu",
+    "slug": "batory-bandit",
     "rank": 18,
+    "pts": 894,
+    "players": [
+      {
+        "pid": "166",
+        "name": "Rafał Janicki",
+        "pos": "Obrońca",
+        "pts": 76,
+        "price": 2.1,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 14,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 15,
+            "pts": -2,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 9,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 6,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          }
+        ]
+      },
+      {
+        "pid": "303",
+        "name": "Stępiński",
+        "pos": "4",
+        "pts": 0,
+        "price": 2.1,
+        "C": true,
+        "VC": false,
+        "R": false,
+        "form": []
+      },
+      {
+        "pid": "480",
+        "name": "Bartosz Nowak",
+        "pos": "Pomocnik",
+        "pts": 107,
+        "price": 3.5,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 14,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 15,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 7,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          }
+        ]
+      },
+      {
+        "pid": "951",
+        "name": "Arkadiusz Jędrych",
+        "pos": "Obrońca",
+        "pts": 54,
+        "price": 2.2,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 14,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 15,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 16,
+            "pts": 12,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 8,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          }
+        ]
+      },
+      {
+        "pid": "1327",
+        "name": "Kacper Urbański",
+        "pos": "Pomocnik",
+        "pts": 93,
+        "price": 2.1,
+        "C": false,
+        "VC": true,
+        "R": false,
+        "form": [
+          {
+            "r": 14,
+            "pts": 3,
+            "p": true
+          },
+          {
+            "r": 15,
+            "pts": 1,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 15,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 4,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 2,
+            "p": true
+          }
+        ]
+      },
+      {
+        "pid": "2423",
+        "name": "Mbaye N'Diaye",
+        "pos": "Pomocnik",
+        "pts": 74,
+        "price": 2.5,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 14,
+            "pts": 7,
+            "p": true
+          },
+          {
+            "r": 15,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 1,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 18,
+            "pts": 3,
+            "p": true
+          }
+        ]
+      },
+      {
+        "pid": "2431",
+        "name": "Rúben Vinagre",
+        "pos": "Obrońca",
+        "pts": 72,
+        "price": 2.0,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 14,
+            "pts": 1,
+            "p": true
+          },
+          {
+            "r": 15,
+            "pts": 10,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 6,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 6,
+            "p": true
+          }
+        ]
+      },
+      {
+        "pid": "2719",
+        "name": "Sanca",
+        "pos": "3",
+        "pts": 0,
+        "price": 1.9,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": []
+      },
+      {
+        "pid": "2805",
+        "name": "Otto Hindrich",
+        "pos": "Bramkarz",
+        "pts": 67,
+        "price": 1.9,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 14,
+            "pts": 0,
+            "p": true
+          },
+          {
+            "r": 15,
+            "pts": 6,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 6,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 2,
+            "p": true
+          }
+        ]
+      },
+      {
+        "pid": "2214",
+        "name": "Efthýmios Kouloúris",
+        "pos": "Napastnik",
+        "pts": 43,
+        "price": 2.4,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 14,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 15,
+            "pts": 6,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 11,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 3,
+            "p": true
+          }
+        ]
+      },
+      {
+        "pid": "2991",
+        "name": "Antiste",
+        "pos": "4",
+        "pts": 0,
+        "price": 1.8,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": []
+      },
+      {
+        "pid": "2366",
+        "name": "Konrad Golonka",
+        "pos": "Bramkarz",
+        "pts": 0,
+        "price": 0.7,
+        "C": false,
+        "VC": false,
+        "R": true,
+        "form": [
+          {
+            "r": 14,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 15,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 16,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 17,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          }
+        ]
+      },
+      {
+        "pid": "2555",
+        "name": "Stachowicz",
+        "pos": "",
+        "pts": 0,
+        "price": 0.7,
+        "C": false,
+        "VC": false,
+        "R": true,
+        "form": []
+      },
+      {
+        "pid": "1225",
+        "name": "Jan Grzesik",
+        "pos": "Obrońca",
+        "pts": 75,
+        "price": 2.1,
+        "C": false,
+        "VC": false,
+        "R": true,
+        "form": [
+          {
+            "r": 14,
+            "pts": 17,
+            "p": true
+          },
+          {
+            "r": 15,
+            "pts": 5,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 1,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": -2,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 1,
+            "p": true
+          }
+        ]
+      },
+      {
+        "pid": "10",
+        "name": "Pestka",
+        "pos": "",
+        "pts": 0,
+        "price": 1.7,
+        "C": false,
+        "VC": false,
+        "R": true,
+        "form": []
+      }
+    ],
+    "autumn_pts": 894,
+    "best_gw_autumn": 83,
+    "spring_pts": 0,
+    "best_gw_spring": 0,
+    "display_name": "Batory Bandit",
+    "total_pts": 894,
+    "autumn_only": false,
+    "spring_only": false,
+    "rank_change": 0,
+    "hockey_pos": 18
+  },
+  {
+    "slug": "wynalazcy-wslizgu",
+    "rank": 19,
     "pts": 891,
     "players": [
       {
@@ -10250,7 +10536,7 @@
         "pid": "2968",
         "name": "Adrian Żulewski",
         "pos": "Obrońca",
-        "pts": 3,
+        "pts": 4,
         "price": 0.7,
         "C": false,
         "VC": false,
@@ -10278,8 +10564,8 @@
           },
           {
             "r": 18,
-            "pts": 0,
-            "p": false
+            "pts": 1,
+            "p": true
           }
         ]
       }
@@ -10292,585 +10578,13 @@
     "total_pts": 891,
     "autumn_only": false,
     "spring_only": false,
-    "rank_change": 3,
-    "hockey_pos": 18
-  },
-  {
-    "slug": "batory-bandit",
-    "rank": 19,
-    "pts": 889,
-    "players": [
-      {
-        "pid": "166",
-        "name": "Rafał Janicki",
-        "pos": "Obrońca",
-        "pts": 76,
-        "price": 2.1,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 15,
-            "pts": -2,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 9,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 6,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "303",
-        "name": "Mariusz Stępiński",
-        "pos": "Napastnik",
-        "pts": 62,
-        "price": 2.1,
-        "C": true,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 1,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "480",
-        "name": "Bartosz Nowak",
-        "pos": "Pomocnik",
-        "pts": 107,
-        "price": 3.5,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 7,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "951",
-        "name": "Arkadiusz Jędrych",
-        "pos": "Obrońca",
-        "pts": 54,
-        "price": 2.2,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 15,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 16,
-            "pts": 12,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 8,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "1327",
-        "name": "Kacper Urbański",
-        "pos": "Pomocnik",
-        "pts": 93,
-        "price": 2.1,
-        "C": false,
-        "VC": true,
-        "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 3,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 1,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 15,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 4,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 2,
-            "p": true
-          }
-        ]
-      },
-      {
-        "pid": "2423",
-        "name": "Mbaye N'Diaye",
-        "pos": "Pomocnik",
-        "pts": 74,
-        "price": 2.5,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 7,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 1,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 3,
-            "p": true
-          }
-        ]
-      },
-      {
-        "pid": "2431",
-        "name": "Rúben Vinagre",
-        "pos": "Obrońca",
-        "pts": 72,
-        "price": 2.0,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 1,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 10,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 6,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 6,
-            "p": true
-          }
-        ]
-      },
-      {
-        "pid": "2719",
-        "name": "Leandro Sanca",
-        "pos": "Pomocnik",
-        "pts": 71,
-        "price": 1.9,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 3,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 4,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 9,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "2805",
-        "name": "Otto Hindrich",
-        "pos": "Bramkarz",
-        "pts": 67,
-        "price": 1.9,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 0,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 6,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 6,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 2,
-            "p": true
-          }
-        ]
-      },
-      {
-        "pid": "2214",
-        "name": "Efthýmios Kouloúris",
-        "pos": "Napastnik",
-        "pts": 43,
-        "price": 2.4,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 6,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 11,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 3,
-            "p": true
-          }
-        ]
-      },
-      {
-        "pid": "2991",
-        "name": "Janis Antiste",
-        "pos": "Napastnik",
-        "pts": 23,
-        "price": 1.8,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 1,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 1,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 2,
-            "p": true
-          }
-        ]
-      },
-      {
-        "pid": "2366",
-        "name": "Konrad Golonka",
-        "pos": "Bramkarz",
-        "pts": 0,
-        "price": 0.7,
-        "C": false,
-        "VC": false,
-        "R": true,
-        "form": [
-          {
-            "r": 14,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 15,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 17,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "2555",
-        "name": "Nikodem Stachowicz",
-        "pos": "Pomocnik",
-        "pts": 0,
-        "price": 0.7,
-        "C": false,
-        "VC": false,
-        "R": true,
-        "form": [
-          {
-            "r": 14,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 15,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 17,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "1225",
-        "name": "Jan Grzesik",
-        "pos": "Obrońca",
-        "pts": 75,
-        "price": 2.1,
-        "C": false,
-        "VC": false,
-        "R": true,
-        "form": [
-          {
-            "r": 14,
-            "pts": 17,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 5,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 1,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": -2,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 1,
-            "p": true
-          }
-        ]
-      },
-      {
-        "pid": "10",
-        "name": "Kamil Pestka",
-        "pos": "Obrońca",
-        "pts": 26,
-        "price": 1.7,
-        "C": false,
-        "VC": false,
-        "R": true,
-        "form": [
-          {
-            "r": 14,
-            "pts": 0,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 17,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 3,
-            "p": true
-          }
-        ]
-      }
-    ],
-    "autumn_pts": 889,
-    "best_gw_autumn": 83,
-    "spring_pts": 0,
-    "best_gw_spring": 0,
-    "display_name": "Batory Bandit",
-    "total_pts": 889,
-    "autumn_only": false,
-    "spring_only": false,
-    "rank_change": -1,
+    "rank_change": 2,
     "hockey_pos": 19
   },
   {
     "slug": "fc-abw",
     "rank": 20,
-    "pts": 886,
+    "pts": 890,
     "players": [
       {
         "pid": "724",
@@ -11428,12 +11142,12 @@
         ]
       }
     ],
-    "autumn_pts": 886,
+    "autumn_pts": 890,
     "best_gw_autumn": 74,
     "spring_pts": 0,
     "best_gw_spring": 0,
     "display_name": "Fc Abw",
-    "total_pts": 886,
+    "total_pts": 890,
     "autumn_only": false,
     "spring_only": false,
     "rank_change": 0,
@@ -11442,7 +11156,7 @@
   {
     "slug": "negative-szczecin",
     "rank": 21,
-    "pts": 881,
+    "pts": 885,
     "players": [
       {
         "pid": "166",
@@ -12000,12 +11714,12 @@
         ]
       }
     ],
-    "autumn_pts": 881,
+    "autumn_pts": 885,
     "best_gw_autumn": 78,
     "spring_pts": 0,
     "best_gw_spring": 0,
     "display_name": "Negative Szczecin",
-    "total_pts": 881,
+    "total_pts": 885,
     "autumn_only": false,
     "spring_only": false,
     "rank_change": -2,
@@ -12014,7 +11728,7 @@
   {
     "slug": "duma-koziego-grodu",
     "rank": 22,
-    "pts": 857,
+    "pts": 862,
     "players": [
       {
         "pid": "480",
@@ -12499,40 +12213,14 @@
       },
       {
         "pid": "2872",
-        "name": "Raoul Giger",
-        "pos": "Obrońca",
-        "pts": 46,
+        "name": "Giger",
+        "pos": "",
+        "pts": 0,
         "price": 1.6,
         "C": false,
         "VC": false,
         "R": true,
-        "form": [
-          {
-            "r": 14,
-            "pts": 3,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 5,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 1,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
+        "form": []
       },
       {
         "pid": "2829",
@@ -12572,12 +12260,12 @@
         ]
       }
     ],
-    "autumn_pts": 857,
+    "autumn_pts": 862,
     "best_gw_autumn": 109,
     "spring_pts": 0,
     "best_gw_spring": 0,
     "display_name": "Duma Koziego Grodu",
-    "total_pts": 857,
+    "total_pts": 862,
     "autumn_only": false,
     "spring_only": false,
     "rank_change": 0,
@@ -12586,7 +12274,7 @@
   {
     "slug": "glks-klomnice",
     "rank": 23,
-    "pts": 853,
+    "pts": 854,
     "players": [
       {
         "pid": "480",
@@ -13144,630 +12832,32 @@
         ]
       }
     ],
-    "autumn_pts": 853,
+    "autumn_pts": 854,
     "best_gw_autumn": 85,
     "spring_pts": 0,
     "best_gw_spring": 0,
     "display_name": "Glks Klomnice",
-    "total_pts": 853,
+    "total_pts": 854,
     "autumn_only": false,
     "spring_only": false,
     "rank_change": 3,
     "hockey_pos": 23
   },
   {
-    "slug": "ks-bialy-sad",
-    "rank": 24,
-    "pts": 841,
-    "players": [
-      {
-        "pid": "374",
-        "name": "Alan Uryga",
-        "pos": "Obrońca",
-        "pts": 62,
-        "price": 1.8,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 3,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 5,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": -1,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "480",
-        "name": "Bartosz Nowak",
-        "pos": "Pomocnik",
-        "pts": 107,
-        "price": 3.5,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 7,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "1168",
-        "name": "Patryk Makuch",
-        "pos": "Napastnik",
-        "pts": 99,
-        "price": 2.3,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 8,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 9,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 12,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 3,
-            "p": true
-          }
-        ]
-      },
-      {
-        "pid": "1327",
-        "name": "Kacper Urbański",
-        "pos": "Pomocnik",
-        "pts": 93,
-        "price": 2.1,
-        "C": false,
-        "VC": true,
-        "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 3,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 1,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 15,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 4,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 2,
-            "p": true
-          }
-        ]
-      },
-      {
-        "pid": "1795",
-        "name": "Sławomir Abramowicz",
-        "pos": "Bramkarz",
-        "pts": 40,
-        "price": 1.9,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 15,
-            "pts": 1,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 17,
-            "pts": 6,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "1987",
-        "name": "Jordi Sánchez",
-        "pos": "Napastnik",
-        "pts": 106,
-        "price": 2.4,
-        "C": true,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 15,
-            "pts": 6,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 16,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 4,
-            "p": true
-          }
-        ]
-      },
-      {
-        "pid": "2481",
-        "name": "Ajdin Hasić",
-        "pos": "Pomocnik",
-        "pts": 85,
-        "price": 2.4,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 4,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 6,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 4,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 7,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "2733",
-        "name": "Luis Palma",
-        "pos": "Pomocnik",
-        "pts": 52,
-        "price": 3.4,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 15,
-            "pts": 4,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "2781",
-        "name": "Žan Rogelj",
-        "pos": "Obrońca",
-        "pts": 53,
-        "price": 1.7,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 15,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 1,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 6,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 2,
-            "p": true
-          }
-        ]
-      },
-      {
-        "pid": "1225",
-        "name": "Jan Grzesik",
-        "pos": "Obrońca",
-        "pts": 75,
-        "price": 2.1,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 17,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 5,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 1,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": -2,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 1,
-            "p": true
-          }
-        ]
-      },
-      {
-        "pid": "765",
-        "name": "Jesús Imaz",
-        "pos": "Pomocnik",
-        "pts": 71,
-        "price": 3.5,
-        "C": false,
-        "VC": false,
-        "R": false,
-        "form": [
-          {
-            "r": 15,
-            "pts": 5,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 8,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 4,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "2366",
-        "name": "Konrad Golonka",
-        "pos": "Bramkarz",
-        "pts": 0,
-        "price": 0.7,
-        "C": false,
-        "VC": false,
-        "R": true,
-        "form": [
-          {
-            "r": 14,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 15,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 17,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "2852",
-        "name": "Krystian Brzozowski",
-        "pos": "Obrońca",
-        "pts": 0,
-        "price": 0.7,
-        "C": false,
-        "VC": false,
-        "R": true,
-        "form": [
-          {
-            "r": 14,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 15,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 17,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "2925",
-        "name": "Maciek Kucharski",
-        "pos": "Napastnik",
-        "pts": 8,
-        "price": 0.7,
-        "C": false,
-        "VC": false,
-        "R": true,
-        "form": [
-          {
-            "r": 14,
-            "pts": 1,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 17,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      },
-      {
-        "pid": "2859",
-        "name": "Nikodem Rogowski",
-        "pos": "Obrońca",
-        "pts": 0,
-        "price": 0.7,
-        "C": false,
-        "VC": false,
-        "R": true,
-        "form": [
-          {
-            "r": 15,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 17,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
-      }
-    ],
-    "autumn_pts": 841,
-    "best_gw_autumn": 94,
-    "spring_pts": 0,
-    "best_gw_spring": 0,
-    "display_name": "Ks Bialy Sad",
-    "total_pts": 841,
-    "autumn_only": false,
-    "spring_only": false,
-    "rank_change": 0,
-    "hockey_pos": 24
-  },
-  {
     "slug": "ks-rozanka",
-    "rank": 25,
-    "pts": 838,
+    "rank": 24,
+    "pts": 844,
     "players": [
       {
         "pid": "184",
-        "name": "Rafał Wolski",
-        "pos": "Pomocnik",
-        "pts": 50,
+        "name": "Wolski",
+        "pos": "3",
+        "pts": 0,
         "price": 2.0,
         "C": false,
         "VC": false,
         "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 15,
-            "pts": 1,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 17,
-            "pts": 1,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 4,
-            "p": true
-          }
-        ]
+        "form": []
       },
       {
         "pid": "374",
@@ -14215,40 +13305,14 @@
       },
       {
         "pid": "2477",
-        "name": "Marcel Reguła",
-        "pos": "Pomocnik",
-        "pts": 66,
+        "name": "Reguła",
+        "pos": "",
+        "pts": 0,
         "price": 2.2,
         "C": false,
         "VC": false,
         "R": true,
-        "form": [
-          {
-            "r": 14,
-            "pts": 13,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 17,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
+        "form": []
       },
       {
         "pid": "2643",
@@ -14288,21 +13352,567 @@
         ]
       }
     ],
-    "autumn_pts": 838,
+    "autumn_pts": 844,
     "best_gw_autumn": 61,
     "spring_pts": 0,
     "best_gw_spring": 0,
     "display_name": "Ks Rozanka",
-    "total_pts": 838,
+    "total_pts": 844,
     "autumn_only": false,
     "spring_only": false,
-    "rank_change": 2,
+    "rank_change": 3,
+    "hockey_pos": 24
+  },
+  {
+    "slug": "ks-bialy-sad",
+    "rank": 25,
+    "pts": 843,
+    "players": [
+      {
+        "pid": "374",
+        "name": "Alan Uryga",
+        "pos": "Obrońca",
+        "pts": 62,
+        "price": 1.8,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 14,
+            "pts": 3,
+            "p": true
+          },
+          {
+            "r": 15,
+            "pts": 5,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": -1,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          }
+        ]
+      },
+      {
+        "pid": "480",
+        "name": "Bartosz Nowak",
+        "pos": "Pomocnik",
+        "pts": 107,
+        "price": 3.5,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 14,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 15,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 7,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          }
+        ]
+      },
+      {
+        "pid": "1168",
+        "name": "Patryk Makuch",
+        "pos": "Napastnik",
+        "pts": 99,
+        "price": 2.3,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 14,
+            "pts": 8,
+            "p": true
+          },
+          {
+            "r": 15,
+            "pts": 9,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 12,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 3,
+            "p": true
+          }
+        ]
+      },
+      {
+        "pid": "1327",
+        "name": "Kacper Urbański",
+        "pos": "Pomocnik",
+        "pts": 93,
+        "price": 2.1,
+        "C": false,
+        "VC": true,
+        "R": false,
+        "form": [
+          {
+            "r": 14,
+            "pts": 3,
+            "p": true
+          },
+          {
+            "r": 15,
+            "pts": 1,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 15,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 4,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 2,
+            "p": true
+          }
+        ]
+      },
+      {
+        "pid": "1795",
+        "name": "Sławomir Abramowicz",
+        "pos": "Bramkarz",
+        "pts": 40,
+        "price": 1.9,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 15,
+            "pts": 1,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 17,
+            "pts": 6,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          }
+        ]
+      },
+      {
+        "pid": "1987",
+        "name": "Jordi Sánchez",
+        "pos": "Napastnik",
+        "pts": 106,
+        "price": 2.4,
+        "C": true,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 15,
+            "pts": 6,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 16,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 18,
+            "pts": 4,
+            "p": true
+          }
+        ]
+      },
+      {
+        "pid": "2481",
+        "name": "Ajdin Hasić",
+        "pos": "Pomocnik",
+        "pts": 85,
+        "price": 2.4,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 14,
+            "pts": 4,
+            "p": true
+          },
+          {
+            "r": 15,
+            "pts": 6,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 4,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 7,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          }
+        ]
+      },
+      {
+        "pid": "2733",
+        "name": "Luis Palma",
+        "pos": "Pomocnik",
+        "pts": 52,
+        "price": 3.4,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 15,
+            "pts": 4,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          }
+        ]
+      },
+      {
+        "pid": "2781",
+        "name": "Žan Rogelj",
+        "pos": "Obrońca",
+        "pts": 53,
+        "price": 1.7,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 15,
+            "pts": 2,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 1,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 6,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 18,
+            "pts": 2,
+            "p": true
+          }
+        ]
+      },
+      {
+        "pid": "1225",
+        "name": "Jan Grzesik",
+        "pos": "Obrońca",
+        "pts": 75,
+        "price": 2.1,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 14,
+            "pts": 17,
+            "p": true
+          },
+          {
+            "r": 15,
+            "pts": 5,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 1,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": -2,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 1,
+            "p": true
+          }
+        ]
+      },
+      {
+        "pid": "765",
+        "name": "Jesús Imaz",
+        "pos": "Pomocnik",
+        "pts": 71,
+        "price": 3.5,
+        "C": false,
+        "VC": false,
+        "R": false,
+        "form": [
+          {
+            "r": 15,
+            "pts": 5,
+            "p": true
+          },
+          {
+            "r": 16,
+            "pts": 8,
+            "p": true
+          },
+          {
+            "r": 17,
+            "pts": 4,
+            "p": true
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          }
+        ]
+      },
+      {
+        "pid": "2366",
+        "name": "Konrad Golonka",
+        "pos": "Bramkarz",
+        "pts": 0,
+        "price": 0.7,
+        "C": false,
+        "VC": false,
+        "R": true,
+        "form": [
+          {
+            "r": 14,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 15,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 16,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 17,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          }
+        ]
+      },
+      {
+        "pid": "2852",
+        "name": "Brzozowski",
+        "pos": "",
+        "pts": 0,
+        "price": 0.7,
+        "C": false,
+        "VC": false,
+        "R": true,
+        "form": []
+      },
+      {
+        "pid": "2925",
+        "name": "Maciek Kucharski",
+        "pos": "Napastnik",
+        "pts": 8,
+        "price": 0.7,
+        "C": false,
+        "VC": false,
+        "R": true,
+        "form": [
+          {
+            "r": 14,
+            "pts": 1,
+            "p": true
+          },
+          {
+            "r": 15,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 16,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 17,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          }
+        ]
+      },
+      {
+        "pid": "2859",
+        "name": "Nikodem Rogowski",
+        "pos": "Obrońca",
+        "pts": 0,
+        "price": 0.7,
+        "C": false,
+        "VC": false,
+        "R": true,
+        "form": [
+          {
+            "r": 15,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 16,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 17,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          },
+          {
+            "r": 18,
+            "pts": 0,
+            "p": false
+          }
+        ]
+      }
+    ],
+    "autumn_pts": 843,
+    "best_gw_autumn": 94,
+    "spring_pts": 0,
+    "best_gw_spring": 0,
+    "display_name": "Ks Bialy Sad",
+    "total_pts": 843,
+    "autumn_only": false,
+    "spring_only": false,
+    "rank_change": -1,
     "hockey_pos": 25
   },
   {
     "slug": "medi-top-glonovia",
     "rank": 26,
-    "pts": 835,
+    "pts": 838,
     "players": [
       {
         "pid": "166",
@@ -14860,12 +14470,12 @@
         ]
       }
     ],
-    "autumn_pts": 835,
+    "autumn_pts": 838,
     "best_gw_autumn": 85,
     "spring_pts": 0,
     "best_gw_spring": 0,
     "display_name": "Medi Top Glonovia",
-    "total_pts": 835,
+    "total_pts": 838,
     "autumn_only": false,
     "spring_only": false,
     "rank_change": -3,
@@ -14874,7 +14484,7 @@
   {
     "slug": "misterna-porazka",
     "rank": 27,
-    "pts": 831,
+    "pts": 835,
     "players": [
       {
         "pid": "480",
@@ -15063,40 +14673,14 @@
       },
       {
         "pid": "2577",
-        "name": "Josip Ćorluka",
-        "pos": "Obrońca",
-        "pts": 56,
+        "name": "Ćorluka",
+        "pos": "2",
+        "pts": 0,
         "price": 1.8,
         "C": false,
         "VC": false,
         "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 1,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 6,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 1,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 6,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
+        "form": []
       },
       {
         "pid": "2821",
@@ -15396,48 +14980,22 @@
       },
       {
         "pid": "2915",
-        "name": "Patryk Warczak",
-        "pos": "Obrońca",
-        "pts": 17,
+        "name": "Warczak",
+        "pos": "",
+        "pts": 0,
         "price": 1.5,
         "C": false,
         "VC": false,
         "R": true,
-        "form": [
-          {
-            "r": 14,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 15,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 17,
-            "pts": 10,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 2,
-            "p": true
-          }
-        ]
+        "form": []
       }
     ],
-    "autumn_pts": 831,
+    "autumn_pts": 835,
     "best_gw_autumn": 108,
     "spring_pts": 0,
     "best_gw_spring": 0,
     "display_name": "Misterna Porazka",
-    "total_pts": 831,
+    "total_pts": 835,
     "autumn_only": false,
     "spring_only": false,
     "rank_change": -2,
@@ -15446,7 +15004,7 @@
   {
     "slug": "ks-blueface",
     "rank": 28,
-    "pts": 797,
+    "pts": 799,
     "players": [
       {
         "pid": "480",
@@ -15598,40 +15156,14 @@
       },
       {
         "pid": "2406",
-        "name": "Maksym Chłań",
-        "pos": "Pomocnik",
-        "pts": 58,
+        "name": "Chłań",
+        "pos": "3",
+        "pts": 0,
         "price": 2.4,
         "C": false,
         "VC": false,
         "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 6,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": -1,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 9,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 3,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 2,
-            "p": true
-          }
-        ]
+        "form": []
       },
       {
         "pid": "2505",
@@ -15894,40 +15426,14 @@
       },
       {
         "pid": "2058",
-        "name": "Filip Kocaba",
-        "pos": "Pomocnik",
-        "pts": 50,
+        "name": "Kocaba",
+        "pos": "",
+        "pts": 0,
         "price": 1.7,
         "C": false,
         "VC": false,
         "R": true,
-        "form": [
-          {
-            "r": 14,
-            "pts": 0,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 4,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 4,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
+        "form": []
       },
       {
         "pid": "1455",
@@ -16004,12 +15510,12 @@
         ]
       }
     ],
-    "autumn_pts": 797,
+    "autumn_pts": 799,
     "best_gw_autumn": 74,
     "spring_pts": 0,
     "best_gw_spring": 0,
     "display_name": "Ks Blueface",
-    "total_pts": 797,
+    "total_pts": 799,
     "autumn_only": false,
     "spring_only": false,
     "rank_change": 0,
@@ -16022,77 +15528,25 @@
     "players": [
       {
         "pid": "184",
-        "name": "Rafał Wolski",
-        "pos": "Pomocnik",
-        "pts": 50,
+        "name": "Wolski",
+        "pos": "3",
+        "pts": 0,
         "price": 2.0,
         "C": false,
         "VC": false,
         "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 15,
-            "pts": 1,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 17,
-            "pts": 1,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 4,
-            "p": true
-          }
-        ]
+        "form": []
       },
       {
         "pid": "195",
-        "name": "Bartosz Bereszyński",
-        "pos": "Obrońca",
-        "pts": 33,
+        "name": "Bereszyński",
+        "pos": "2",
+        "pts": 0,
         "price": 1.8,
         "C": false,
         "VC": false,
         "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 9,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 1,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 17,
-            "pts": 1,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": true
-          }
-        ]
+        "form": []
       },
       {
         "pid": "480",
@@ -16170,40 +15624,14 @@
       },
       {
         "pid": "774",
-        "name": "Sebastian Bergier",
-        "pos": "Napastnik",
-        "pts": 35,
+        "name": "Bergier",
+        "pos": "4",
+        "pts": 0,
         "price": 2.1,
         "C": false,
         "VC": false,
         "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 3,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 2,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 17,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 6,
-            "p": true
-          }
-        ]
+        "form": []
       },
       {
         "pid": "1168",
@@ -16244,40 +15672,14 @@
       },
       {
         "pid": "1192",
-        "name": "Erik Janža",
-        "pos": "Obrońca",
-        "pts": 55,
+        "name": "Janža",
+        "pos": "2",
+        "pts": 0,
         "price": 2.2,
         "C": false,
         "VC": false,
         "R": false,
-        "form": [
-          {
-            "r": 14,
-            "pts": 8,
-            "p": true
-          },
-          {
-            "r": 15,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 17,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
+        "form": []
       },
       {
         "pid": "1225",
@@ -16429,114 +15831,36 @@
       },
       {
         "pid": "2316",
-        "name": "Mateusz Pruchniewski",
-        "pos": "Bramkarz",
+        "name": "Pruchniewski",
+        "pos": "",
         "pts": 0,
         "price": 0.7,
         "C": false,
         "VC": false,
         "R": true,
-        "form": [
-          {
-            "r": 15,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 17,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
+        "form": []
       },
       {
         "pid": "2867",
-        "name": "Mariusz Kutwa",
-        "pos": "Obrońca",
+        "name": "Kutwa",
+        "pos": "",
         "pts": 0,
         "price": 1.5,
         "C": false,
         "VC": false,
         "R": true,
-        "form": [
-          {
-            "r": 14,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 15,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 17,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
+        "form": []
       },
       {
         "pid": "2798",
-        "name": "Samuel Kováčik",
-        "pos": "Pomocnik",
+        "name": "Kováčik",
+        "pos": "",
         "pts": 0,
         "price": 1.3,
         "C": false,
         "VC": false,
         "R": true,
-        "form": [
-          {
-            "r": 14,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 15,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 16,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 17,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
+        "form": []
       },
       {
         "pid": "2560",
@@ -16590,7 +15914,7 @@
   {
     "slug": "mauroball",
     "rank": 30,
-    "pts": 762,
+    "pts": 771,
     "players": [
       {
         "pid": "480",
@@ -16964,40 +16288,14 @@
       },
       {
         "pid": "147",
-        "name": "Kamil Jóźwiak",
-        "pos": "Pomocnik",
-        "pts": 22,
+        "name": "Jóźwiak",
+        "pos": "3",
+        "pts": 0,
         "price": 1.9,
         "C": false,
         "VC": false,
         "R": false,
-        "form": [
-          {
-            "r": 15,
-            "pts": 1,
-            "p": true
-          },
-          {
-            "r": 16,
-            "pts": 3,
-            "p": true
-          },
-          {
-            "r": 17,
-            "pts": 4,
-            "p": true
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          },
-          {
-            "r": 18,
-            "pts": 0,
-            "p": false
-          }
-        ]
+        "form": []
       },
       {
         "pid": "2950",
@@ -17040,7 +16338,7 @@
         "pid": "2968",
         "name": "Adrian Żulewski",
         "pos": "Obrońca",
-        "pts": 3,
+        "pts": 4,
         "price": 0.7,
         "C": false,
         "VC": false,
@@ -17068,8 +16366,8 @@
           },
           {
             "r": 18,
-            "pts": 0,
-            "p": false
+            "pts": 1,
+            "p": true
           }
         ]
       },
@@ -17148,12 +16446,12 @@
         ]
       }
     ],
-    "autumn_pts": 762,
+    "autumn_pts": 771,
     "best_gw_autumn": 66,
     "spring_pts": 0,
     "best_gw_spring": 0,
     "display_name": "Mauroball",
-    "total_pts": 762,
+    "total_pts": 771,
     "autumn_only": false,
     "spring_only": false,
     "rank_change": 0,
