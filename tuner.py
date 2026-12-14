@@ -29,12 +29,15 @@ Im więcej danych historycznych, tym bardziej wiarygodne są wyniki.
 Używa TYLKO standardowej biblioteki Pythona (csv, json, os, datetime, itertools).
 """
 
+import contextlib
 import csv
+import io
 import json
 import os
 from datetime import datetime
 from itertools import product
-from predictor import weighted_average
+from predictor import predict_all_players, weighted_average
+from snapshot import PREDICTION_INPUTS_PATH, load_prediction_inputs
 
 # ============================================================
 # STAŁE — minimalne wymagania i wartości domyślne
@@ -359,6 +362,185 @@ def compute_mae_for_params(dataset, decay, fdr_strength, home_away_bonus):
 
 
 # ============================================================
+# PEŁNY PIPELINE (wejścia prognozy zapisane przez scraper)
+# ============================================================
+
+
+def build_full_optimization_dataset(accuracy_history_path,
+                                    inputs_path=PREDICTION_INPUTS_PATH):
+    """Łączy rzeczywiste punkty z zapisanymi wejściami prognozy.
+
+    📖 LEKCJA: Stary dataset miał tylko gotowe mnożniki z CSV, więc nie dało
+    się przetestować modyfikatorów formy. Teraz mamy surowe wejścia i możemy
+    wywołać prawdziwy predict_points dla dowolnej kombinacji parametrów.
+    """
+    history = _load_accuracy_history(accuracy_history_path)
+    inputs = load_prediction_inputs(inputs_path)
+    dataset = []
+
+    for entry in history:
+        round_no = str(entry.get("round", ""))
+        saved = inputs.get(round_no)
+        if not saved:
+            continue
+        players = saved.get("players", {})
+        fdr = saved.get("fdr", {})
+        fixtures = saved.get("fixtures", {})
+        for detail in entry.get("details", []):
+            pid = str(detail.get("player_id", ""))
+            actual = detail.get("actual")
+            if pid not in players or actual is None:
+                continue
+            try:
+                actual = float(actual)
+            except (ValueError, TypeError):
+                continue
+            dataset.append({
+                "player": players[pid],
+                "fdr": fdr,
+                "fixtures": fixtures,
+                "actual": actual,
+                "round": round_no,
+            })
+    return dataset
+
+
+def compute_mae_full(dataset, params):
+    """MAE z prawdziwego predict_points dla zadanej kombinacji parametrów."""
+    if not dataset:
+        return float("inf")
+    errors = []
+    for item in dataset:
+        # predict_all_players loguje pominięcia — w grid searchu byłby to szum
+        with contextlib.redirect_stdout(io.StringIO()):
+            preds = predict_all_players(
+                [item["player"]], item["fdr"], item["fixtures"], params=params
+            )
+        if not preds or preds[0].get("predicted_points") is None:
+            continue
+        errors.append(abs(float(preds[0]["predicted_points"]) - item["actual"]))
+    return sum(errors) / len(errors) if errors else float("inf")
+
+
+# ============================================================
+# TUNING PEŁNEGO PIPELINE'U
+# ============================================================
+
+# Minimalna liczba obserwacji z zapisanymi wejściami, żeby tuning był wiarygodny
+MIN_FULL_SAMPLES = 30
+
+# Mniejsze siatki niż w trybie uproszczonym — pełny pipeline jest droższy
+FULL_DECAY_VARIANTS = [0.60, 0.75, 0.85, 0.95, 1.00]
+FULL_FDR_STRENGTH_VARIANTS = [0.5, 0.7, 1.0, 1.2]
+FULL_HOME_AWAY_VARIANTS = [0.0, 0.05, 0.15]
+
+DEFAULT_PARAMS = {
+    "decay": DEFAULT_DECAY,
+    "fdr_strength": DEFAULT_FDR_STRENGTH,
+    "home_away_bonus": DEFAULT_HOME_AWAY_BONUS,
+    "trend_threshold": DEFAULT_TREND_THRESHOLD,
+    "trend_bonus": DEFAULT_TREND_BONUS,
+    "stability_bonus": DEFAULT_STABILITY_BONUS,
+    "stability_penalty": DEFAULT_STABILITY_PENALTY,
+    "opponent_form_bonus": DEFAULT_OPPONENT_FORM_BONUS,
+}
+
+
+def _write_tuning_result(result, output_path):
+    """Zapisz wynik tuningu do pliku i wypisz podsumowanie w logach."""
+    os.makedirs(os.path.dirname(os.path.abspath(output_path)), exist_ok=True)
+    with open(output_path, "w", encoding="utf-8") as f:
+        json.dump(result, f, ensure_ascii=False, indent=2)
+
+    accepted = result["accepted"]
+    print(
+        f"  {'✅' if accepted else '⚠️'} Parametry zapisane: decay={result['decay']}, "
+        f"fdr_strength={result['fdr_strength']}, "
+        f"home_away_bonus={result['home_away_bonus']}"
+    )
+    print(
+        f"     MAE: {result['mae_before']:.1f} → {result['mae_after']:.1f} "
+        f"({'↓' if result['improvement_pct'] > 0 else '↑'}{abs(result['improvement_pct']):.1f}%)"
+    )
+    return result
+
+
+def _run_full_tuning(dataset, output_dir, output_path, rounds_count):
+    """Grid search na prawdziwym predict_points z zapisanymi wejściami kolejek."""
+    print(f"  Pełny zbiór: {len(dataset)} wpisów z zapisanymi wejściami")
+
+    baseline_mae = compute_mae_full(dataset, DEFAULT_PARAMS)
+    best_params = dict(DEFAULT_PARAMS)
+    best_mae = baseline_mae
+
+    # Faza 1: trzy parametry bazowe
+    for decay, fdr_strength, home_away_bonus in product(
+        FULL_DECAY_VARIANTS, FULL_FDR_STRENGTH_VARIANTS, FULL_HOME_AWAY_VARIANTS
+    ):
+        candidate = dict(DEFAULT_PARAMS)
+        candidate.update(decay=decay, fdr_strength=fdr_strength,
+                         home_away_bonus=home_away_bonus)
+        mae = compute_mae_full(dataset, candidate)
+        if mae < best_mae:
+            best_mae, best_params = mae, candidate
+
+    # Faza 2a: trend (osobno, żeby nie eksplodowała liczba kombinacji)
+    for threshold, bonus in product(TREND_THRESHOLD_VARIANTS, TREND_BONUS_VARIANTS):
+        candidate = dict(best_params)
+        candidate.update(trend_threshold=threshold, trend_bonus=bonus)
+        mae = compute_mae_full(dataset, candidate)
+        if mae < best_mae:
+            best_mae, best_params = mae, candidate
+
+    # Faza 2b: stabilność
+    for stab_bonus, stab_penalty in product(
+        STABILITY_BONUS_VARIANTS, STABILITY_PENALTY_VARIANTS
+    ):
+        candidate = dict(best_params)
+        candidate.update(stability_bonus=stab_bonus, stability_penalty=stab_penalty)
+        mae = compute_mae_full(dataset, candidate)
+        if mae < best_mae:
+            best_mae, best_params = mae, candidate
+
+    accepted = best_mae < baseline_mae
+    if not accepted:
+        best_params = dict(DEFAULT_PARAMS)
+        print(
+            f"  ⚠️ Auto-tuning: najlepszy pełny MAE {best_mae:.1f} nie poprawia "
+            f"baseline {baseline_mae:.1f} — parametry odrzucone"
+        )
+    improvement_pct = (
+        round((baseline_mae - best_mae) / baseline_mae * 100, 1)
+        if baseline_mae > 0 and baseline_mae != float("inf") else 0.0
+    )
+
+    result = {
+        "last_tuned": datetime.now().strftime("%Y-%m-%d"),
+        "rounds_used": rounds_count,
+        "accepted": accepted,
+        "mode": "full_pipeline",
+        "full_samples": len(dataset),
+        "full_mae_before": round(baseline_mae, 1),
+        "full_mae_after": round(best_mae, 1),
+        "decay": best_params["decay"],
+        "fdr_strength": best_params["fdr_strength"],
+        "home_away_bonus": best_params["home_away_bonus"],
+        "trend_threshold": best_params["trend_threshold"],
+        "trend_bonus": best_params["trend_bonus"],
+        "stability_bonus": best_params["stability_bonus"],
+        "stability_penalty": best_params["stability_penalty"],
+        "opponent_form_bonus": best_params["opponent_form_bonus"],
+        "lookback_threshold_high": DEFAULT_LOOKBACK_THRESHOLD_HIGH,
+        "lookback_max": DEFAULT_LOOKBACK_MAX,
+        # Pola zgodne z trybem uproszczonym (dla dashboardu i guardu predictora)
+        "mae_before": round(baseline_mae, 1),
+        "mae_after": round(best_mae, 1),
+        "improvement_pct": improvement_pct,
+    }
+    return _write_tuning_result(result, output_path)
+
+
+# ============================================================
 # GŁÓWNA FUNKCJA TUNINGU
 # ============================================================
 
@@ -404,7 +586,21 @@ def run_tuning(
             "(ryzyko overfittingu)"
         )
 
-    # --- Krok 2: Zbuduj zestaw danych do optymalizacji ---
+    # --- Krok 2a: Sprawdź zapisane wejścia prognoz ---
+    # Jeśli jest ich dość, stroimy na prawdziwym pipeline'u — wtedy parametry
+    # formy są naprawdę oceniane. Ten tryb nie potrzebuje starych CSV.
+    full_dataset = build_full_optimization_dataset(
+        accuracy_history_path, os.path.join(output_dir, "prediction_inputs.json")
+    )
+    if len(full_dataset) >= MIN_FULL_SAMPLES:
+        print("  🔬 Tryb pełnego pipeline'u (zapisane wejścia prognoz)")
+        return _run_full_tuning(full_dataset, output_dir, output_path, rounds_count)
+
+    # --- Krok 2b: Fallback — zestaw z gotowych mnożników z CSV ---
+    print(
+        f"  ℹ️  Tryb uproszczony — brak wejść prognoz "
+        f"({len(full_dataset)}/{MIN_FULL_SAMPLES} wpisów); parametry formy nie są strojone"
+    )
     dataset = build_optimization_dataset(accuracy_history_path, output_dir)
 
     if not dataset:
@@ -445,6 +641,20 @@ def run_tuning(
     else:
         improvement_pct = 0.0
 
+    # --- Krok 5a: Guard MAE ---
+    # 📖 LEKCJA: Grid search zawsze znajdzie "najlepszy" wynik — ale może nim
+    # być wynik gorszy niż domyślny. Wtedy nie zapisujemy parametrów, żeby
+    # predictor nie zaczął prognozować gorzej niż przed strojeniem.
+    accepted = best_mae < baseline_mae and improvement_pct > 0
+    if not accepted:
+        print(
+            f"  ⚠️ Auto-tuning: najlepszy MAE {best_mae:.1f} nie poprawia "
+            f"baseline {baseline_mae:.1f} — parametry odrzucone"
+        )
+    out_decay = best_decay if accepted else DEFAULT_DECAY
+    out_fdr_strength = best_fdr_strength if accepted else DEFAULT_FDR_STRENGTH
+    out_home_away_bonus = best_home_away_bonus if accepted else DEFAULT_HOME_AWAY_BONUS
+
     # --- Krok 5b: Grid search nowych parametrów (faza 2) ---
     # 📖 LEKCJA: Tunujemy nowe parametry osobno, żeby uniknąć eksplozji kombinacji.
     # Przy pełnym grid search 10×6×6×5×4×3×3×3×3×3 = miliony kombinacji.
@@ -480,9 +690,11 @@ def run_tuning(
     result = {
         "last_tuned": datetime.now().strftime("%Y-%m-%d"),
         "rounds_used": rounds_count,
-        "decay": best_decay,
-        "fdr_strength": best_fdr_strength,
-        "home_away_bonus": best_home_away_bonus,
+        # Guard: przy braku poprawy zapisujemy wartości domyślne
+        "accepted": accepted,
+        "decay": out_decay,
+        "fdr_strength": out_fdr_strength,
+        "home_away_bonus": out_home_away_bonus,
         "trend_threshold": best_trend_threshold,
         "trend_bonus": best_trend_bonus,
         "stability_bonus": best_stability_bonus,
@@ -495,21 +707,11 @@ def run_tuning(
         "improvement_pct": improvement_pct,
     }
 
-    os.makedirs(os.path.dirname(os.path.abspath(output_path)), exist_ok=True)
-    with open(output_path, "w", encoding="utf-8") as f:
-        json.dump(result, f, ensure_ascii=False, indent=2)
-
-    print(
-        f"  ✅ Najlepsze: decay={best_decay}, "
-        f"fdr_strength={best_fdr_strength}, "
-        f"home_away_bonus={best_home_away_bonus}"
-    )
-    print(
-        f"     MAE: {baseline_mae:.1f} → {best_mae:.1f} "
-        f"({'↓' if improvement_pct > 0 else '↑'}{abs(improvement_pct):.1f}%)"
-    )
-
-    return result
+    # Tryb uproszczony — zaznacz to w pliku, żeby dashboard nie mylił go
+    # z pełnym tuningiem
+    result["mode"] = "simplified"
+    result["full_samples"] = len(full_dataset)
+    return _write_tuning_result(result, output_path)
 
 
 # ============================================================

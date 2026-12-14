@@ -257,7 +257,7 @@ Przed wygenerowaniem HTML scraper zapisuje wszystkie dane wejściowe dashboardu 
 | `build_dashboard.py` | Buduje HTML ze snapshotu bez scrapowania, sieci i logowania: `python build_dashboard.py` (domyślnie `/tmp/dashboard_from_snapshot.html`) |
 | `karpinski_client.py` | Statystyki xG, xA, strzały, chances_created, clean_sheet, goals_conceded, goals_prevented i percentyle z API Karpińskiego (ekstraklasa-scouting), cache 24h |
 | `predictor.py` | Logika prognoz punktowych zawodników |
-| `tuner.py` | Auto-tuning parametrów predykcji — **obecnie wyłączony** (predictor używa stałego decay=0.85; patrz CLAUDE.md) |
+| `tuner.py` | Auto-tuning parametrów predykcji — **włączony** (predictor wczytuje tuned_params.json z guardem MAE; patrz CLAUDE.md) |
 | `accuracy.py` | Śledzenie trafności prognoz kolejka po kolejce |
 | `best11.py` | "Najlepsza Jedenastka": idealny skład z prognoz predictora + historia trafności dream teamu (`output/best11_*.json`) — pod-widok zakładki Prognoza |
 | `analytics.py` | Wspólne funkcje analityczne (hidden gem, disappointment, kapitanowie) |

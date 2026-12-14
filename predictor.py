@@ -14,6 +14,76 @@ Kluczowe koncepty użyte tutaj:
 4. FUNKCJA (def) — nazwany blok kodu, który przyjmuje dane i zwraca wynik
 """
 
+import json
+import os
+from statistics import stdev
+
+# ============================================================
+# WCZYTYWANIE WYTUNOWANYCH PARAMETRÓW (auto-tuning)
+# ============================================================
+# 📖 LEKCJA: Parametry wczytujemy RAZ przy imporcie modułu — nie czytajemy
+# pliku przy każdej prognozie. Jeśli pliku nie ma (albo tuner odrzucił
+# wyniki brakiem poprawy MAE), używamy wbudowanych wartości domyślnych.
+
+
+def _load_tuned_params():
+    """Wczytuje output/tuned_params.json, ale tylko gdy tuner potwierdził poprawę MAE."""
+    path = os.path.join("output", "tuned_params.json")
+    if not os.path.exists(path):
+        return None
+    try:
+        with open(path, encoding="utf-8") as f:
+            params = json.load(f)
+    except (json.JSONDecodeError, IOError, OSError):
+        return None
+
+    # Guard MAE: tuner zapisuje accepted=false, gdy najlepszy wynik nie poprawił
+    # baseline'u. Starsze pliki (bez pola accepted) akceptujemy tylko przy
+    # dodatnim improvement_pct — dzięki temu nie wchodzą parametry, które
+    # realnie pogarszają prognozę.
+    if params.get("accepted", True) is False or params.get("improvement_pct", 0) <= 0:
+        print("  ⚠️ Predictor: tuned_params.json odrzucony (brak poprawy MAE) — używam domyślnych")
+        return None
+    return params
+
+
+_TUNED = _load_tuned_params()
+
+# Parametry do użycia (wytunowane jeśli dostępne, w przeciwnym razie domyślne)
+# decay=0.85: współczynnik zaniku dla średniej ważonej
+# fdr_strength=1.0: siła wpływu FDR (mnożnik efektu)
+# home_away_bonus=0.05: bonus za grę u siebie (home_factor = 1.0 + bonus)
+_DEFAULT_DECAY = _TUNED.get("decay", 0.85) if _TUNED else 0.85
+_DEFAULT_FDR_STRENGTH = _TUNED.get("fdr_strength", 1.0) if _TUNED else 1.0
+_DEFAULT_HOME_AWAY_BONUS = _TUNED.get("home_away_bonus", 0.05) if _TUNED else 0.05
+
+# Modyfikatory formy — także wytunowane (lub domyślne)
+_DEFAULT_TREND_THRESHOLD = _TUNED.get("trend_threshold", 2.0) if _TUNED else 2.0
+_DEFAULT_TREND_BONUS = _TUNED.get("trend_bonus", 0.05) if _TUNED else 0.05
+_DEFAULT_STABILITY_BONUS = _TUNED.get("stability_bonus", 0.03) if _TUNED else 0.03
+_DEFAULT_STABILITY_PENALTY = _TUNED.get("stability_penalty", 0.03) if _TUNED else 0.03
+_DEFAULT_OPPONENT_FORM_BONUS = _TUNED.get("opponent_form_bonus", 0.05) if _TUNED else 0.05
+
+if _TUNED:
+    print(
+        f"  🔧 Predictor: wczytano wytunowane parametry "
+        f"(decay={_DEFAULT_DECAY}, fdr_strength={_DEFAULT_FDR_STRENGTH}, "
+        f"home_away_bonus={_DEFAULT_HOME_AWAY_BONUS})"
+    )
+
+
+def _param(params, key, default):
+    """Zwraca wartość z jawno przekazanego słownika lub domyślną.
+
+    📖 LEKCJA: Tuner przekazuje parametry explicite zamiast modyfikować
+    globalne zmienne modułu — dzięki temu równoległe obliczenia nie
+    nadpisują się nawzajem, a testy są powtarzalne.
+    """
+    if params and key in params:
+        return params[key]
+    return default
+
+
 # ============================================================
 # STAŁE — wartości, które nie zmieniają się w trakcie działania
 # ============================================================
@@ -43,7 +113,7 @@ FDR_NEUTRAL = 3
 # FUNKCJE POMOCNICZE
 # ============================================================
 
-def weighted_average(values, decay=0.85):
+def weighted_average(values, decay=None):
     """
     Średnia ważona z malejącymi wagami (nowsze = ważniejsze).
 
@@ -53,11 +123,15 @@ def weighted_average(values, decay=0.85):
 
     Parametry:
         values: lista punktów z kolejek [najnowsza, ..., najstarsza]
-        decay: współczynnik zaniku (0.0-1.0), mniejszy = nowsze ważniejsze
+        decay: współczynnik zaniku (0.0-1.0), mniejszy = nowsze ważniejsze.
+               None = użyj wartości wytunowanej (lub 0.85 domyślnie).
 
     Zwraca:
         float — średnia ważona
     """
+    if decay is None:
+        decay = _DEFAULT_DECAY  # Wytunowany lub domyślny (0.85)
+
     if not values:
         return 0.0
 
@@ -102,7 +176,7 @@ def captain_differential_score(pred):
     return pts * (1.0 - own / 100.0)
 
 
-def get_fdr_modifier(fdr_atk, fdr_def, position):
+def get_fdr_modifier(fdr_atk, fdr_def, position, params=None):
     """
     Oblicza modyfikator prognozy na podstawie FDR rywala i pozycji gracza.
 
@@ -140,9 +214,12 @@ def get_fdr_modifier(fdr_atk, fdr_def, position):
     # Dlatego ODWRACAMY skalę: FDR 5 → 0.80 (trudno), FDR 1 → 1.20 (łatwo)
 
     # Konwersja: FDR → modyfikator (skala odwrócona)
-    # FDR 1→1.20, 2→1.10, 3→1.00, 4→0.90, 5→0.80
+    # FDR 1→1.20, 2→1.10, 3→1.00, 4→0.90, 5→0.80 (przy fdr_strength=1.0)
+    # fdr_strength z tuned_params.json pozwala osłabić/wzmocnić ten efekt.
+    _fdr_coeff = 0.10 * _param(params, "fdr_strength", _DEFAULT_FDR_STRENGTH)
+
     def fdr_to_modifier(fdr_value):
-        return 1.0 + (FDR_NEUTRAL - fdr_value) * 0.10
+        return 1.0 + (FDR_NEUTRAL - fdr_value) * _fdr_coeff
 
     # Dla napastnika/pomocnika: interesuje nas FDR DEF rywala (im słabsza obrona, tym lepiej)
     mod_from_def = fdr_to_modifier(fdr_def)
@@ -182,7 +259,7 @@ def get_minutes_factor(avg_minutes):
         return 0.0        # Nie gra
 
 
-def get_home_away_factor(is_home):
+def get_home_away_factor(is_home, params=None):
     """
     Drobny bonus za grę u siebie.
 
@@ -193,16 +270,132 @@ def get_home_away_factor(is_home):
         is_home: True jeśli mecz u siebie, False jeśli wyjazd
 
     Zwraca:
-        float — modyfikator (1.05 dom, 0.97 wyjazd)
+        float — modyfikator (domyślnie: 1.05 dom, 0.97 wyjazd)
     """
-    return 1.05 if is_home else 0.97
+    # home_away_bonus z tuned_params.json; kara wyjazdowa = 60% bonusu
+    bonus = _param(params, "home_away_bonus", _DEFAULT_HOME_AWAY_BONUS)
+    return (1.0 + bonus) if is_home else (1.0 - bonus * 0.6)
+
+
+# ============================================================
+# MODYFIKATORY FORMY (trend, stabilność, clean sheet, kartki)
+# ============================================================
+# 📖 LEKCJA: Średnia mówi "ile zawodnik zwykle daje", a trend mówi
+# "w którą stronę idzie". Te modyfikatory łapią zmianę formy, której
+# sama ważona średnia nie widzi.
+
+
+def get_trend_modifier(recent_points, params=None):
+    """Bonus za trend rosnący / kara za spadkowy (średnia 2 nowych vs 2 starych)."""
+    if len(recent_points) < 4:
+        return 1.0
+
+    chronological = list(reversed(recent_points))
+    old_avg = (chronological[0] + chronological[1]) / 2
+    new_avg = (chronological[-1] + chronological[-2]) / 2
+    diff = new_avg - old_avg
+
+    threshold = _param(params, "trend_threshold", _DEFAULT_TREND_THRESHOLD)
+    bonus = _param(params, "trend_bonus", _DEFAULT_TREND_BONUS)
+    if diff > threshold:
+        return 1.0 + bonus
+    if diff < -threshold:
+        return 1.0 - bonus
+    return 1.0
+
+
+def get_stability_modifier(recent_points, params=None):
+    """Drobny bonus za stabilność / kara za dużą zmienność (współczynnik zmienności)."""
+    if len(recent_points) < 2:
+        return 1.0
+
+    avg = sum(recent_points) / len(recent_points)
+    if avg <= 0:
+        return 1.0
+
+    try:
+        cv = stdev(recent_points) / avg
+    except Exception:
+        return 1.0
+
+    if cv < 0.3:
+        return 1.0 + _param(params, "stability_bonus", _DEFAULT_STABILITY_BONUS)
+    if cv > 0.8:
+        return 1.0 - _param(params, "stability_penalty", _DEFAULT_STABILITY_PENALTY)
+    return 1.0
+
+
+def get_clean_sheet_modifier(player, fdr_atk_opponent):
+    """Proxy clean sheet dla OBR/BR: słaby atak rywala = większa szansa na CS."""
+    if player.get("position", "POM") not in ("OBR", "BR"):
+        return 1.0
+    # Brak pola clean_sheet w danych kolejek — FDR ATK rywala służy jako proxy.
+    if fdr_atk_opponent <= 2:
+        return 1.05
+    if fdr_atk_opponent >= 4:
+        return 0.97
+    return 1.0
+
+
+def get_opponent_form_modifier(opponent_team, team_form_data, params=None):
+    """Forma rywala z ostatnich meczów; bez danych zwraca 1.0 (neutralnie)."""
+    if not team_form_data:
+        return 1.0
+    form = team_form_data.get(opponent_team)
+    if not form:
+        return 1.0
+    recent = form.get("recent_results", [])[:5]
+    if not recent:
+        return 1.0
+    win_rate = sum(1 for r in recent if r == "W") / len(recent)
+    bonus = _param(params, "opponent_form_bonus", _DEFAULT_OPPONENT_FORM_BONUS)
+    if win_rate > 0.6:
+        return 1.0 - bonus
+    if win_rate < 0.3:
+        return 1.0 + bonus
+    return 1.0
+
+
+def get_card_risk_modifier(recent_rounds):
+    """Kara za ryzyko pauzy: czerwona w ostatnim meczu = 0.0, żółte = 0.92/0.96."""
+    if not recent_rounds:
+        return 1.0
+    if recent_rounds[0].get("red_cards", 0) > 0:
+        return 0.0
+    yellow_count = sum(r.get("yellow_cards", 0) for r in recent_rounds[:5])
+    if yellow_count >= 3:
+        return 0.92
+    if yellow_count >= 2:
+        return 0.96
+    return 1.0
+
+
+def build_prediction_detail(base_avg, fdr_mod, min_factor, is_home, ha_factor, predicted,
+                            trend_mod=1.0, stability_mod=1.0, cs_mod=1.0,
+                            opp_form_mod=1.0, card_mod=1.0):
+    """Czynytelniony opis prognozy — pokazuje tylko modyfikatory ≠ 1.0."""
+    parts = [
+        f"Śr. {round(base_avg, 1)}",
+        f"× FDR {round(fdr_mod, 2)}",
+        f"× min {round(min_factor, 2)}",
+        f"× {'dom' if is_home else 'wyjazd'} {round(ha_factor, 2)}",
+    ]
+    for label, mod in (
+        ("trend", trend_mod), ("stab", stability_mod), ("CS", cs_mod),
+        ("forma_ryw", opp_form_mod), ("kartki", card_mod),
+    ):
+        if mod != 1.0:
+            parts.append(f"× {label} {round(mod, 2)}")
+    parts.append(f"= {predicted}")
+    return " ".join(parts)
 
 
 # ============================================================
 # GŁÓWNA FUNKCJA PREDYKCJI
 # ============================================================
 
-def predict_points(player, fdr_data, next_fixture, lookback=DEFAULT_LOOKBACK, decay=0.85):
+def predict_points(player, fdr_data, next_fixture, lookback=DEFAULT_LOOKBACK,
+                   decay=None, params=None):
     """
     Prognozuje punkty zawodnika na następną kolejkę.
 
@@ -219,7 +412,8 @@ def predict_points(player, fdr_data, next_fixture, lookback=DEFAULT_LOOKBACK, de
         next_fixture: dict z informacją o następnym meczu
             Format: {"opponent": "Legia", "is_home": True}
         lookback: ile ostatnich kolejek brać pod uwagę
-        decay: współczynnik zaniku dla średniej ważonej
+        decay: współczynnik zaniku (None = wytunowany lub 0.85)
+        params: opcjonalny słownik nadpisujący parametry (używa tuner)
 
     Zwraca:
         dict z prognozą:
@@ -272,7 +466,9 @@ def predict_points(player, fdr_data, next_fixture, lookback=DEFAULT_LOOKBACK, de
 
     # --- Krok 2: Średnia ważona punktów ---
     recent_points = [r.get("points", 0) for r in recent_rounds]
-    base_avg = weighted_average(recent_points, decay=decay)
+    # decay jawnie przekazany > params > wartość z tuned_params.json
+    eff_decay = decay if decay is not None else _param(params, "decay", _DEFAULT_DECAY)
+    base_avg = weighted_average(recent_points, decay=eff_decay)
 
     # --- Krok 2.5: Modyfikatory xA i xG (expected assists/goals) z conceptuallyfootball ---
     # Zawodnik z wysokim xa_per_90 ma bonus do prognozy (tworzy więcej szans)
@@ -311,7 +507,8 @@ def predict_points(player, fdr_data, next_fixture, lookback=DEFAULT_LOOKBACK, de
     fdr_mod = get_fdr_modifier(
         fdr_atk=opponent_fdr["atk"],
         fdr_def=opponent_fdr["def"],
-        position=position
+        position=position,
+        params=params,
     )
 
     # --- Krok 4: Modyfikator minut ---
@@ -321,10 +518,21 @@ def predict_points(player, fdr_data, next_fixture, lookback=DEFAULT_LOOKBACK, de
 
     # --- Krok 5: Modyfikator dom/wyjazd ---
     is_home = next_fixture.get("is_home", False)
-    ha_factor = get_home_away_factor(is_home)
+    ha_factor = get_home_away_factor(is_home, params=params)
 
-    # --- Krok 6: Końcowa prognoza ---
+    # --- Krok 6: Końcowa prognoza (bazowy pipeline) ---
     predicted = base_avg * fdr_mod * min_factor * ha_factor
+
+    # --- Krok 7: Modyfikatory formy z tuned_params.json ---
+    # Trend i stabilność bazują na punktach; CS na FDR rywala; kartki na
+    # historii kolejek. Forma rywala jest neutralna (brak danych w projekcie).
+    trend_mod = get_trend_modifier(recent_points, params=params)
+    stability_mod = get_stability_modifier(recent_points, params=params)
+    cs_mod = get_clean_sheet_modifier(player, opponent_fdr["atk"])
+    opp_form_mod = get_opponent_form_modifier(opponent, None, params=params)
+    card_mod = get_card_risk_modifier(recent_rounds)
+
+    predicted = predicted * trend_mod * stability_mod * cs_mod * opp_form_mod * card_mod
 
     # Zaokrąglij do 1 miejsca po przecinku
     predicted = round(predicted, 1)
@@ -382,6 +590,12 @@ def predict_points(player, fdr_data, next_fixture, lookback=DEFAULT_LOOKBACK, de
         "fdr_def_opponent": opponent_fdr["def"],
         "minutes_factor": round(min_factor, 2),
         "home_away_factor": round(ha_factor, 2),
+        # Modyfikatory formy — pokazujemy je w detail tylko gdy ≠ 1.0
+        "trend_modifier": round(trend_mod, 2),
+        "stability_modifier": round(stability_mod, 2),
+        "cs_modifier": round(cs_mod, 2),
+        "opponent_form_modifier": round(opp_form_mod, 2),
+        "card_risk_modifier": round(card_mod, 2),
         "avg_minutes": round(avg_minutes, 0),
         "rounds_used": n_rounds,
         "used_fdr_value": used_fdr_value,
@@ -389,15 +603,14 @@ def predict_points(player, fdr_data, next_fixture, lookback=DEFAULT_LOOKBACK, de
         # confidence_rank — numeryczna ranga do sortowania (string confidence bez zmian do wyświetlania)
         "confidence_rank": {"high": 3, "medium": 2, "low": 1, "insufficient_data": 0, "unavailable": -1}.get(confidence, -1),
         "confidence": confidence,
-        "detail": (
-            f"Śr. {round(base_avg, 1)} × FDR {round(fdr_mod, 2)} "
-            f"× min {round(min_factor, 2)} × {'dom' if is_home else 'wyjazd'} "
-            f"{round(ha_factor, 2)} = {predicted}"
+        "detail": build_prediction_detail(
+            base_avg, fdr_mod, min_factor, is_home, ha_factor, predicted,
+            trend_mod, stability_mod, cs_mod, opp_form_mod, card_mod,
         ),
     }
 
 
-def predict_all_players(players, fdr_data, fixtures, lookback=DEFAULT_LOOKBACK):
+def predict_all_players(players, fdr_data, fixtures, lookback=DEFAULT_LOOKBACK, params=None):
     """
     Prognozuje punkty dla WSZYSTKICH zawodników.
 
@@ -453,7 +666,8 @@ def predict_all_players(players, fdr_data, fixtures, lookback=DEFAULT_LOOKBACK):
             else:
                 opponent_fdr = {"atk": 3, "def": 3}
 
-            pred = predict_points(player, {opponent: opponent_fdr}, fix, lookback=lookback)
+            pred = predict_points(player, {opponent: opponent_fdr}, fix,
+                                  lookback=lookback, params=params)
             individual_preds.append(pred)
             opponents.append(opponent)
             is_home_list.append(fix.get("is_home", False))

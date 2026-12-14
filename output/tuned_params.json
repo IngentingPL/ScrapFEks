@@ -1,8 +1,9 @@
 {
-  "last_tuned": "2026-11-15",
-  "rounds_used": 12,
-  "decay": 0.75,
-  "fdr_strength": 0.5,
+  "last_tuned": "2026-12-14",
+  "rounds_used": 14,
+  "accepted": true,
+  "decay": 1.0,
+  "fdr_strength": 0.7,
   "home_away_bonus": 0.0,
   "trend_threshold": 2.0,
   "trend_bonus": 0.05,
@@ -12,6 +13,8 @@
   "lookback_threshold_high": 10,
   "lookback_max": 7,
   "mae_before": 2.7,
-  "mae_after": 2.6,
-  "improvement_pct": 3.9
+  "mae_after": 2.7,
+  "improvement_pct": 1.3,
+  "mode": "simplified",
+  "full_samples": 0
 }

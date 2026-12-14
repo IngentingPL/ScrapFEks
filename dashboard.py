@@ -277,10 +277,9 @@ def generate_dashboard_html(
             btns += f"<button class='seg-btn scope-btn{active_cls}' data-scope='{key}'>{label}</button>"
         scope_toggle_html = f"<div class='seg' role='group' aria-label='Zakres'><span class='seg-label'>Zakres</span>{btns}</div>"
 
-    # Sekcja "strojenia" (dawniej "Auto-tuning") w zakładce Trafność jest wyłączona:
-    # predictor.py od 2026-04 używa stałego decay=0.85 i nie wczytuje parametrów
-    # z tuned_params.json — tuner nie jest stosowany. Pole tuned_params zostaje
-    # w snapshotie, ale nie jest renderowane w HTML.
+    # Sekcja "Auto-tuning" w zakładce Trafność jest z powrotem renderowana:
+    # tuner.py stroi parametry, predictor.py wczytuje je z output/tuned_params.json.
+    # Pole tuned_params w snapshotie jest teraz wyświetlane wraz z MAE przed/po.
     html = f'''<!DOCTYPE html>
 <html lang="pl">
 <head>
@@ -2606,6 +2605,81 @@ function renderAccuracy() {{
 
     h += '</tbody></table></div></div>';
   }}
+
+  // === AUTO-TUNING — sekcja w zakładce Trafność (przywrócona wraz z tunerem) ===
+  h += '<div class="sec" style="margin-top:32px"><h2>Auto-tuning</h2><span class="rule"></span></div>';
+  h += '<div class="panel" style="padding:20px;">';
+
+  if (!TUNED_PARAMS) {{
+    const totalRounds = ACCURACY_HISTORY ? ACCURACY_HISTORY.length : 0;
+    h += '<div style="text-align:center;padding:16px 0;">';
+    h += '<div style="font-size:32px;margin-bottom:8px;">⏳</div>';
+    h += '<div style="color:var(--text-muted);font-size:14px;">Zbiera dane (' + totalRounds + '/4 kolejek)</div>';
+    h += '<div style="color:var(--text-dim);font-size:12px;margin-top:4px;">Auto-tuning uruchomi się automatycznie po zebraniu min. 4 kolejek historii trafności</div>';
+    h += '</div>';
+  }} else {{
+    const tp = TUNED_PARAMS;
+    const accepted = tp.accepted !== false && (tp.improvement_pct == null || tp.improvement_pct > 0);
+    const statusText = accepted ? '✅ Aktywny' : '⚠️ Odrzucony — brak poprawy MAE';
+    const statusColor = accepted ? 'var(--up)' : 'var(--down)';
+
+    h += '<div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;flex-wrap:wrap;">';
+    h += '<span style="background:' + statusColor + ';color:var(--text-inverse);padding:4px 12px;border-radius:12px;font-size:12px;font-weight:700;">' + statusText + '</span>';
+    h += '<span style="color:var(--text-muted);font-size:13px;">' + tp.rounds_used + ' kolejek · ostatni tuning: ' + (tp.last_tuned || '—') + '</span>';
+    // Tryb tuningu: pełny pipeline (z wejściami prognoz) vs uproszczony (same CSV)
+    if (tp.mode === 'full_pipeline') {{
+      h += '<span style="color:var(--text-dim);font-size:12px;">pełny pipeline · ' + (tp.full_samples || 0) + ' obserwacji</span>';
+    }} else {{
+      h += '<span style="color:var(--text-dim);font-size:12px;">tryb uproszczony · parametry formy nie strojone</span>';
+    }}
+    h += '</div>';
+
+    // Tabela porównawcza: wartość domyślna vs wytunowana
+    const defaults = {{ decay: 0.85, fdr_strength: 1.0, home_away_bonus: 0.05 }};
+    h += '<table class="dt"><thead><tr>';
+    h += '<th class="text-left">PARAMETR</th><th class="text-right">DOMYŚLNA</th>';
+    h += '<th class="text-right">WYTUNOWANA</th><th class="text-right">ZMIANA</th>';
+    h += '</tr></thead><tbody>';
+    const f2 = v => (Math.round(v * 100) / 100).toFixed(2);
+    function tuneRow(label, key) {{
+      const defVal = defaults[key];
+      const tunedVal = tp[key];
+      if (tunedVal === undefined || tunedVal === null) return '';
+      const diff = tunedVal - defVal;
+      const diffStr = Math.abs(diff) > 0.001 ? (diff > 0 ? '+' : '') + f2(diff) : '—';
+      const diffColor = Math.abs(diff) > 0.001 ? 'var(--gold)' : 'var(--text-dim)';
+      return '<tr>'
+        + '<td class="text-left">' + label + '</td>'
+        + '<td class="text-right c-dim">' + f2(defVal) + '</td>'
+        + '<td class="text-right fw-700">' + f2(tunedVal) + '</td>'
+        + '<td class="text-right" style="color:' + diffColor + '">' + diffStr + '</td>'
+        + '</tr>';
+    }}
+    h += tuneRow('Decay (zanik wag)', 'decay');
+    h += tuneRow('FDR Strength (siła FDR)', 'fdr_strength');
+    h += tuneRow('Home/Away Bonus', 'home_away_bonus');
+    h += '</tbody></table>';
+
+    // Poprawa MAE — ta sama liczba, której guardian tunera używa do akceptacji
+    if (tp.mae_before != null && tp.mae_after != null) {{
+      const improved = tp.mae_after < tp.mae_before;
+      const arrow = improved ? '↓' : '↑';
+      const color = improved ? 'var(--up)' : 'var(--down)';
+      const pct = tp.improvement_pct != null ? tp.improvement_pct : 0;
+      h += '<div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:14px;">';
+      h += '<div style="background:var(--surface-inset);border-radius:8px;padding:12px 20px;">';
+      h += '<div style="color:var(--text-dim);font-size:11px;font-weight:600;margin-bottom:4px;">MAE PRZED → PO</div>';
+      h += '<div style="font-size:18px;font-weight:700;">';
+      h += '<span style="color:var(--text-muted);">' + f2(tp.mae_before) + '</span>';
+      h += ' <span style="color:var(--text-dim);font-size:14px;">→</span> ';
+      h += '<span style="color:var(--text);">' + f2(tp.mae_after) + '</span>';
+      h += ' <span style="color:' + color + ';font-size:14px;">(' + arrow + Math.abs(pct).toFixed(1) + '%)</span>';
+      h += '</div></div></div>';
+    }}
+    h += '<div style="color:var(--text-dim);font-size:12px;margin-top:12px;">Parametry wchodzą w życie przy kolejnym uruchomieniu scrapera (tuning działa po prognozie).</div>';
+  }}
+
+  h += '</div>'; // koniec panelu auto-tuningu
 
   return h;
 }}

@@ -179,13 +179,19 @@ Jeśli dane wydają się nieaktualne po meczu – to oczekiwane, cache odśwież
 
 ## Trafność prognoz (accuracy.py)
 
-`accuracy_history.json` śledzi trafność prognoz kolejka po kolejce. (Auto-tuning parametrów jest wyłączony — patrz niżej.)
+`accuracy_history.json` śledzi trafność prognoz kolejka po kolejce.
 
 Zawiera guard: jeśli plik prognoz (`fantasy_predictions_*.csv`) dotyczy innej kolejki niż ta którą sprawdzamy, porównanie jest pomijane z jasnym komunikatem w logach – zamiast cichego "0 dopasowań".
 
-## Auto-tuning — WYŁĄCZONY (tuner.py)
+## Auto-tuning — WŁĄCZONY (tuner.py)
 
-Tuner (tuner.py) i jego plik `output/tuned_params.json` **zostają w repo, ale strojenie jest wyłączone**: scraper nie uruchamia `run_tuning()`, a predictor.py od commita `297a87e` używa **stałego `decay=0.85`** i nie wczytuje parametrów z pliku. Sekcja "Auto-tuning" w zakładce Trafność nie jest renderowana. Przywrócenie strojenia = odkomentowanie bloku 8.8c w scraper.py (i sekcji w dashboard.py).
+Scraper uruchamia `run_tuning()` (blok 8.8c) i zapisuje wyniki do `output/tuned_params.json`. Predictor wczytuje ten plik przy imporcie i używa wytunowanych wartości `decay`, `fdr_strength`, `home_away_bonus` oraz modyfikatorów formy (trend, stabilność, clean sheet, kartki). Domyślny `decay=0.85` obowiązuje tylko wtedy, gdy pliku nie ma albo tuner odrzucił wyniki.
+
+**Guard MAE:** tuner zapisuje `accepted=false` i wartości domyślne, gdy najlepszy MAE nie poprawia baseline'u — wtedy predictor nie stosuje strojenia. Status i liczby (MAE przed/po) są widoczne w zakładce **Trafność**.
+
+**Tryby tuningu:** jeśli `output/prediction_inputs.json` ma co najmniej `MIN_FULL_SAMPLES=30` obserwacji, tuner działa w trybie **pełnego pipeline'u** — wywołuje prawdziwy `predict_points` i stroi też parametry formy (trend, stabilność). Scraper zapisuje wejścia prognozy do tego pliku dla każdej kolejki (`snapshot.py`). Dopóki danych nie ma, tuner działa w trybie uproszczonym (3 parametry z CSV) i parametry formy pozostają domyślne — tryb jest widoczny w zakładce Trafność.
+
+Tuning działa **po** prognozie w kolejności kroków scrapera — nowe parametry wchodzą w życie dopiero przy następnym uruchomieniu. Forma rywala i clean sheet nadal nie mają historycznych danych (brak FDR atk i wyników meczów w zapisie), więc ich parametry nie są strojone.
 
 ---
 

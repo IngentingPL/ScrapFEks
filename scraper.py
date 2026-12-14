@@ -53,7 +53,7 @@ def _migrate_best11_picks(output_dir, current_round, finder, picks_path=None, ne
         raw = _prognozy_z_csv(matching_csv, round_number) if matching_csv else []
         if raw:
             zapisz_nastepny_sklad(raw, round_number, path=next_path, picks_path=picks_path)
-# from tuner import run_tuning  # B-01: strojenie wyłączone — przywróć razem z wywołaniem w 8.8c
+from tuner import run_tuning  # Auto-tuning włączony — wywołanie w 8.8c
 from utils import normalize_team_name, _normalize_team, _normalize_name
 from players import fetch_all_players
 from external_stats import fetch_ekstraklasa_table, fetch_extra_player_stats
@@ -82,7 +82,7 @@ from squads import (
 
 from transfers import compute_league_transfers, compute_player_stats_per90
 from schedule import parse_terminarz, cleanup_old_output_files, has_archive_season
-from snapshot import save_dashboard_snapshot
+from snapshot import save_dashboard_snapshot, save_prediction_inputs
 
 
 def get_player_ids_by_scanning(session: requests.Session, max_id: int = 3000) -> list[int]:
@@ -658,6 +658,20 @@ def main():
             pred["round_number"] = next_gw  # kolejka której dotyczy prognoza
         prediction_round = next_gw if predictions_data else 0  # zapisz dla dashboard
 
+        # Zapisz wejścia prognozy — tuner potrzebuje ich do przeliczenia
+        # pełnego pipeline'u na danych historycznych (nie tylko starych CSV).
+        if predictions_data:
+            try:
+                save_prediction_inputs(
+                    prediction_round,
+                    players_for_pred,
+                    pred_fdr,
+                    pred_fixtures,
+                    player_ids=[p.get("player_id") for p in predictions_data],
+                )
+            except Exception as e:
+                print(f"  ⚠️  Nie zapisano wejść prognozy dla tunera: {e}")
+
         # Zapisz CSV z prognozami
         if predictions_data:
             pred_csv = os.path.join(OUTPUT_DIR, f"fantasy_predictions_{timestamp}.csv")
@@ -767,16 +781,17 @@ def main():
     except Exception as e:
         print(f"  ⚠️  Best11: nie udało się wczytać historii — {e}")
 
-    # 8.8c Auto-tuning parametrów predictora — WYŁĄCZONY (decyzja B-01).
-    # Tuner zapisuje parametry, których predictor.py od commita 297a87e
-    # nie wczytuje; sekcja "Auto-tuning" w zakładce Trafność też jest
-    # wyłączona. tuner.py i historyczny output/tuned_params.json zostają
-    # w repo — można przywrócić strojenie odkomentowując poniższe.
-    # run_tuning(
-    #     accuracy_history_path=os.path.join(OUTPUT_DIR, "accuracy_history.json"),
-    #     output_dir=OUTPUT_DIR,
-    #     output_path=os.path.join(OUTPUT_DIR, "tuned_params.json"),
-    # )
+    # 8.8c Auto-tuning parametrów predictora — WŁĄCZONY (decyzja z grilla).
+    # Tuner stroi 3 parametry (decay, FDR, dom/wyjazd) i zapisuje je do
+    # output/tuned_params.json. Predictor wczytuje je przy imporcie modułu —
+    # UWAGA: import predictor.py następuje przed tym wywołaniem, więc
+    # parametry z tego runu wejdą w życie dopiero przy kolejnym uruchomieniu.
+    # Tuner ma guard MAE: przy braku poprawy zapisuje wartości domyślne.
+    run_tuning(
+        accuracy_history_path=os.path.join(OUTPUT_DIR, "accuracy_history.json"),
+        output_dir=OUTPUT_DIR,
+        output_path=os.path.join(OUTPUT_DIR, "tuned_params.json"),
+    )
 
     # 8.9 Oblicz transfery w lidze prywatnej
     transfers_data: dict = {}
