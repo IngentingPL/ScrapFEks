@@ -8,7 +8,7 @@
       "id": 1922,
       "name": "Dominik Piła",
       "team": "cracovia",
-      "predicted": 7.9,
+      "predicted": 8.3,
       "actual": null,
       "opponents": [
         "Lech Poznań"
@@ -20,11 +20,27 @@
       "is_captain": false
     },
     {
-      "position": "DEF",
-      "id": 2685,
-      "name": "Apóstolos Konstantópoulos",
+      "position": "MID",
+      "id": 480,
+      "name": "Bartosz Nowak",
+      "team": "gks katowice",
+      "predicted": 9.1,
+      "actual": null,
+      "opponents": [
+        "Wisła Kraków"
+      ],
+      "is_home_list": [
+        true
+      ],
+      "fixtures_count": 1,
+      "is_captain": false
+    },
+    {
+      "position": "GK",
+      "id": 1795,
+      "name": "Sławomir Abramowicz",
       "team": "jagiellonia białystok",
-      "predicted": 12.7,
+      "predicted": 8.5,
       "actual": null,
       "opponents": [
         "Korona Kielce",
@@ -39,10 +55,10 @@
     },
     {
       "position": "DEF",
-      "id": 2662,
-      "name": "Yūki Kobayashi",
+      "id": 2685,
+      "name": "Apóstolos Konstantópoulos",
       "team": "jagiellonia białystok",
-      "predicted": 12.5,
+      "predicted": 9.4,
       "actual": null,
       "opponents": [
         "Korona Kielce",
@@ -60,7 +76,7 @@
       "id": 765,
       "name": "Jesús Imaz",
       "team": "jagiellonia białystok",
-      "predicted": 14.0,
+      "predicted": 13.8,
       "actual": null,
       "opponents": [
         "Korona Kielce",
@@ -75,10 +91,10 @@
     },
     {
       "position": "DEF",
-      "id": 1712,
-      "name": "Joel Pereira",
+      "id": 2123,
+      "name": "Michał Gurgul",
       "team": "lech poznań",
-      "predicted": 9.7,
+      "predicted": 10.1,
       "actual": null,
       "opponents": [
         "Cracovia",
@@ -96,7 +112,7 @@
       "id": 2717,
       "name": "Pablo Rodríguez",
       "team": "lech poznań",
-      "predicted": 22.6,
+      "predicted": 20.1,
       "actual": null,
       "opponents": [
         "Cracovia",
@@ -114,7 +130,7 @@
       "id": 2498,
       "name": "Patrik Wålemark",
       "team": "lech poznań",
-      "predicted": 13.4,
+      "predicted": 12.6,
       "actual": null,
       "opponents": [
         "Cracovia",
@@ -125,22 +141,6 @@
         false
       ],
       "fixtures_count": 2,
-      "is_captain": false
-    },
-    {
-      "position": "GK",
-      "id": 2924,
-      "name": "Domen Gril",
-      "team": "piast gliwice",
-      "predicted": 6.6,
-      "actual": null,
-      "opponents": [
-        "Zagłębie Lubin"
-      ],
-      "is_home_list": [
-        true
-      ],
-      "fixtures_count": 1,
       "is_captain": false
     },
     {
@@ -162,14 +162,14 @@
       "is_captain": false
     },
     {
-      "position": "MID",
-      "id": 2225,
-      "name": "Fran Álvarez",
-      "team": "widzew łódź",
-      "predicted": 9.1,
+      "position": "DEF",
+      "id": 1853,
+      "name": "Bogdan Racovițan",
+      "team": "raków częstochowa",
+      "predicted": 7.8,
       "actual": null,
       "opponents": [
-        "Motor Lublin"
+        "Wisła Płock"
       ],
       "is_home_list": [
         false
@@ -197,5 +197,5 @@
     }
   ],
   "captain": "Pablo Rodríguez",
-  "predicted_total": 157.5
+  "predicted_total": 146.2
 }
