@@ -708,7 +708,7 @@
     "name": "Bartosz Nowak",
     "team": "GKS Katowice",
     "position": "Pomocnik",
-    "total_points": 119,
+    "total_points": 120,
     "price": 3.5,
     "popularity_pct": "46%",
     "popularity": 46.0,
@@ -929,7 +929,7 @@
         "assist_lotto": 0,
         "yellow_cards": 0,
         "red_cards": 0,
-        "points": 12,
+        "points": 13,
         "played": true
       }
     ],
@@ -1648,7 +1648,7 @@
     "name": "Zlatan Alomerović",
     "team": "Zagłębie Lubin",
     "position": "Bramkarz",
-    "total_points": 71,
+    "total_points": 70,
     "price": 1.9,
     "popularity_pct": "3%",
     "popularity": 3.0,
@@ -1863,14 +1863,14 @@
       {
         "round": 18,
         "opponent": "PIA (W)",
-        "minutes": 0,
+        "minutes": 90,
         "goals": 0,
         "assists": 0,
-        "assist_lotto": 0,
-        "yellow_cards": 0,
+        "assist_lotto": 6,
+        "yellow_cards": 1,
         "red_cards": 0,
-        "points": 0,
-        "played": false
+        "points": -1,
+        "played": true
       }
     ],
     "price_history": [],
@@ -2823,7 +2823,7 @@
     "name": "Mateusz Lis",
     "team": "Lech Poznań",
     "position": "Bramkarz",
-    "total_points": 62,
+    "total_points": 63,
     "price": 1.8,
     "popularity_pct": "20%",
     "popularity": 20.0,
@@ -3044,7 +3044,7 @@
         "assist_lotto": 9,
         "yellow_cards": 0,
         "red_cards": 0,
-        "points": 6,
+        "points": 7,
         "played": true
       }
     ],
@@ -5622,14 +5622,14 @@
       {
         "round": 18,
         "opponent": "PIA (W)",
-        "minutes": 0,
+        "minutes": 90,
         "goals": 0,
         "assists": 0,
         "assist_lotto": 0,
         "yellow_cards": 0,
         "red_cards": 0,
         "points": 0,
-        "played": false
+        "played": true
       }
     ],
     "price_history": [],
@@ -9178,7 +9178,7 @@
     "name": "Jakub Lewicki",
     "team": "Piast Gliwice",
     "position": "Obrońca",
-    "total_points": 46,
+    "total_points": 49,
     "price": 1.8,
     "popularity_pct": "1%",
     "popularity": 1.0,
@@ -9393,14 +9393,14 @@
       {
         "round": 18,
         "opponent": "ZAG (D)",
-        "minutes": 0,
+        "minutes": 90,
         "goals": 0,
         "assists": 0,
         "assist_lotto": 0,
         "yellow_cards": 0,
         "red_cards": 0,
-        "points": 0,
-        "played": false
+        "points": 3,
+        "played": true
       }
     ],
     "price_history": [],
@@ -14474,7 +14474,7 @@
     "name": "Andréas Katsantónis",
     "team": "Piast Gliwice",
     "position": "Napastnik",
-    "total_points": 51,
+    "total_points": 67,
     "price": 1.7,
     "popularity_pct": "1%",
     "popularity": 1.0,
@@ -14689,14 +14689,14 @@
       {
         "round": 18,
         "opponent": "ZAG (D)",
-        "minutes": 0,
-        "goals": 0,
+        "minutes": 86,
+        "goals": 3,
         "assists": 0,
         "assist_lotto": 0,
         "yellow_cards": 0,
         "red_cards": 0,
-        "points": 0,
-        "played": false
+        "points": 16,
+        "played": true
       }
     ],
     "price_history": [],
@@ -19184,7 +19184,7 @@
     "name": "Juande Rivas",
     "team": "Piast Gliwice",
     "position": "Obrońca",
-    "total_points": 64,
+    "total_points": 68,
     "price": 1.9,
     "popularity_pct": "6%",
     "popularity": 6.0,
@@ -19399,14 +19399,14 @@
       {
         "round": 18,
         "opponent": "ZAG (D)",
-        "minutes": 0,
+        "minutes": 90,
         "goals": 0,
         "assists": 0,
         "assist_lotto": 0,
-        "yellow_cards": 0,
+        "yellow_cards": 1,
         "red_cards": 0,
-        "points": 0,
-        "played": false
+        "points": 4,
+        "played": true
       }
     ],
     "price_history": [],
@@ -19888,7 +19888,7 @@
     "name": "Hugo Vallejo",
     "team": "Piast Gliwice",
     "position": "Pomocnik",
-    "total_points": 81,
+    "total_points": 84,
     "price": 2.1,
     "popularity_pct": "12%",
     "popularity": 12.0,
@@ -20103,14 +20103,14 @@
       {
         "round": 18,
         "opponent": "ZAG (D)",
-        "minutes": 0,
+        "minutes": 90,
         "goals": 0,
         "assists": 0,
         "assist_lotto": 0,
         "yellow_cards": 0,
         "red_cards": 0,
-        "points": 0,
-        "played": false
+        "points": 3,
+        "played": true
       }
     ],
     "price_history": [],
@@ -24118,7 +24118,7 @@
     "name": "Ángel Rodado",
     "team": "Wisła Kraków",
     "position": "Napastnik",
-    "total_points": 60,
+    "total_points": 61,
     "price": 1.8,
     "popularity_pct": "20%",
     "popularity": 20.0,
@@ -24339,7 +24339,7 @@
         "assist_lotto": 0,
         "yellow_cards": 0,
         "red_cards": 0,
-        "points": 10,
+        "points": 11,
         "played": true
       }
     ],
@@ -25762,7 +25762,7 @@
     "name": "Robert Deziel",
     "team": "Legia Warszawa",
     "position": "Obrońca",
-    "total_points": 56,
+    "total_points": 57,
     "price": 1.7,
     "popularity_pct": "2%",
     "popularity": 2.0,
@@ -25983,7 +25983,7 @@
         "assist_lotto": 0,
         "yellow_cards": 0,
         "red_cards": 0,
-        "points": 8,
+        "points": 9,
         "played": true
       }
     ],
@@ -25997,7 +25997,7 @@
     "name": "Domen Gril",
     "team": "Piast Gliwice",
     "position": "Bramkarz",
-    "total_points": 71,
+    "total_points": 74,
     "price": 1.9,
     "popularity_pct": "4%",
     "popularity": 4.0,
@@ -26212,14 +26212,14 @@
       {
         "round": 18,
         "opponent": "ZAG (D)",
-        "minutes": 0,
+        "minutes": 90,
         "goals": 0,
         "assists": 0,
-        "assist_lotto": 0,
+        "assist_lotto": 1,
         "yellow_cards": 0,
         "red_cards": 0,
-        "points": 0,
-        "played": false
+        "points": 3,
+        "played": true
       }
     ],
     "price_history": [],
@@ -26232,7 +26232,7 @@
     "name": "Maciek Kucharski",
     "team": "Piast Gliwice",
     "position": "Napastnik",
-    "total_points": 8,
+    "total_points": 10,
     "price": 0.7,
     "popularity_pct": "2%",
     "popularity": 2.0,
@@ -26447,14 +26447,14 @@
       {
         "round": 18,
         "opponent": "ZAG (D)",
-        "minutes": 0,
+        "minutes": 1,
         "goals": 0,
         "assists": 0,
         "assist_lotto": 0,
         "yellow_cards": 0,
         "red_cards": 0,
-        "points": 0,
-        "played": false
+        "points": 2,
+        "played": true
       }
     ],
     "price_history": [],
@@ -28340,6 +28340,240 @@
     "stats_url": "https://fantasy.ekstraklasa.org/player/2958",
     "player_id": 2958,
     "source_url": "https://fantasy.ekstraklasa.org/stats-player/2958"
+  },
+  {
+    "name": "Nikodem Całko",
+    "team": "Raków Częstochowa",
+    "position": "Obrońca",
+    "total_points": 0,
+    "price": 0.7,
+    "popularity_pct": "1%",
+    "popularity": 1.0,
+    "country": "Polska",
+    "previous_club": "Raków II Częstochowa",
+    "rounds": [
+      {
+        "round": 1,
+        "opponent": "WPŁ (D)",
+        "minutes": 0,
+        "goals": 0,
+        "assists": 0,
+        "assist_lotto": 0,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "points": 0,
+        "played": false
+      },
+      {
+        "round": 2,
+        "opponent": "ŚLA (W)",
+        "minutes": 0,
+        "goals": 0,
+        "assists": 0,
+        "assist_lotto": 0,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "points": 0,
+        "played": false
+      },
+      {
+        "round": 4,
+        "opponent": "CRA (W)",
+        "minutes": 0,
+        "goals": 0,
+        "assists": 0,
+        "assist_lotto": 0,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "points": 0,
+        "played": false
+      },
+      {
+        "round": 6,
+        "opponent": "GÓR (D)",
+        "minutes": 0,
+        "goals": 0,
+        "assists": 0,
+        "assist_lotto": 0,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "points": 0,
+        "played": false
+      },
+      {
+        "round": 6,
+        "opponent": "JAG (D)",
+        "minutes": 0,
+        "goals": 0,
+        "assists": 0,
+        "assist_lotto": 0,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "points": 0,
+        "played": false
+      },
+      {
+        "round": 7,
+        "opponent": "LPO (W)",
+        "minutes": 0,
+        "goals": 0,
+        "assists": 0,
+        "assist_lotto": 0,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "points": 0,
+        "played": false
+      },
+      {
+        "round": 8,
+        "opponent": "ZAG (D)",
+        "minutes": 0,
+        "goals": 0,
+        "assists": 0,
+        "assist_lotto": 0,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "points": 0,
+        "played": false
+      },
+      {
+        "round": 8,
+        "opponent": "MOT (D)",
+        "minutes": 0,
+        "goals": 0,
+        "assists": 0,
+        "assist_lotto": 0,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "points": 0,
+        "played": false
+      },
+      {
+        "round": 9,
+        "opponent": "KOR (W)",
+        "minutes": 0,
+        "goals": 0,
+        "assists": 0,
+        "assist_lotto": 0,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "points": 0,
+        "played": false
+      },
+      {
+        "round": 10,
+        "opponent": "GKS (D)",
+        "minutes": 0,
+        "goals": 0,
+        "assists": 0,
+        "assist_lotto": 0,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "points": 0,
+        "played": false
+      },
+      {
+        "round": 11,
+        "opponent": "WIE (W)",
+        "minutes": 0,
+        "goals": 0,
+        "assists": 0,
+        "assist_lotto": 0,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "points": 0,
+        "played": false
+      },
+      {
+        "round": 12,
+        "opponent": "WIS (W)",
+        "minutes": 0,
+        "goals": 0,
+        "assists": 0,
+        "assist_lotto": 0,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "points": 0,
+        "played": false
+      },
+      {
+        "round": 13,
+        "opponent": "POG (D)",
+        "minutes": 0,
+        "goals": 0,
+        "assists": 0,
+        "assist_lotto": 0,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "points": 0,
+        "played": false
+      },
+      {
+        "round": 14,
+        "opponent": "LEG (W)",
+        "minutes": 0,
+        "goals": 0,
+        "assists": 0,
+        "assist_lotto": 0,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "points": 0,
+        "played": false
+      },
+      {
+        "round": 15,
+        "opponent": "WID (D)",
+        "minutes": 0,
+        "goals": 0,
+        "assists": 0,
+        "assist_lotto": 0,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "points": 0,
+        "played": false
+      },
+      {
+        "round": 16,
+        "opponent": "PIA (D)",
+        "minutes": 0,
+        "goals": 0,
+        "assists": 0,
+        "assist_lotto": 0,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "points": 0,
+        "played": false
+      },
+      {
+        "round": 17,
+        "opponent": "RAD (W)",
+        "minutes": 0,
+        "goals": 0,
+        "assists": 0,
+        "assist_lotto": 0,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "points": 0,
+        "played": false
+      },
+      {
+        "round": 18,
+        "opponent": "WPŁ (W)",
+        "minutes": 0,
+        "goals": 0,
+        "assists": 0,
+        "assist_lotto": 0,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "points": 0,
+        "played": false
+      }
+    ],
+    "price_history": [],
+    "stats_page_id": "2961",
+    "stats_url": "https://fantasy.ekstraklasa.org/player/2961",
+    "player_id": 2961,
+    "source_url": "https://fantasy.ekstraklasa.org/stats-player/2961"
   },
   {
     "name": "Adrian Żulewski",

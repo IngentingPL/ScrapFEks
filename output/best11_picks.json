@@ -2,7 +2,7 @@
   "18": {
     "round": 18,
     "max_z_klubu": 3,
-    "formation": "4-5-1",
+    "formation": "4-4-2",
     "players": [
       {
         "position": "DEF",
@@ -21,27 +21,11 @@
         "is_captain": false
       },
       {
-        "position": "MID",
-        "id": 480,
-        "name": "Bartosz Nowak",
-        "team": "gks katowice",
-        "predicted": 9.1,
-        "actual": null,
-        "opponents": [
-          "Wisła Kraków"
-        ],
-        "is_home_list": [
-          true
-        ],
-        "fixtures_count": 1,
-        "is_captain": false
-      },
-      {
         "position": "GK",
         "id": 1795,
         "name": "Sławomir Abramowicz",
         "team": "jagiellonia białystok",
-        "predicted": 8.5,
+        "predicted": 8.6,
         "actual": null,
         "opponents": [
           "Korona Kielce",
@@ -59,7 +43,7 @@
         "id": 2685,
         "name": "Apóstolos Konstantópoulos",
         "team": "jagiellonia białystok",
-        "predicted": 9.4,
+        "predicted": 9.0,
         "actual": null,
         "opponents": [
           "Korona Kielce",
@@ -77,7 +61,7 @@
         "id": 765,
         "name": "Jesús Imaz",
         "team": "jagiellonia białystok",
-        "predicted": 13.8,
+        "predicted": 13.1,
         "actual": null,
         "opponents": [
           "Korona Kielce",
@@ -95,7 +79,7 @@
         "id": 2123,
         "name": "Michał Gurgul",
         "team": "lech poznań",
-        "predicted": 10.1,
+        "predicted": 10.7,
         "actual": null,
         "opponents": [
           "Cracovia",
@@ -113,7 +97,7 @@
         "id": 2717,
         "name": "Pablo Rodríguez",
         "team": "lech poznań",
-        "predicted": 20.1,
+        "predicted": 19.9,
         "actual": null,
         "opponents": [
           "Cracovia",
@@ -131,7 +115,7 @@
         "id": 2498,
         "name": "Patrik Wålemark",
         "team": "lech poznań",
-        "predicted": 12.6,
+        "predicted": 12.3,
         "actual": null,
         "opponents": [
           "Cracovia",
@@ -146,10 +130,26 @@
       },
       {
         "position": "FWD",
+        "id": 2502,
+        "name": "Andréas Katsantónis",
+        "team": "piast gliwice",
+        "predicted": 10.0,
+        "actual": null,
+        "opponents": [
+          "Zagłębie Lubin"
+        ],
+        "is_home_list": [
+          true
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      },
+      {
+        "position": "FWD",
         "id": 1987,
         "name": "Jordi Sánchez",
         "team": "pogoń szczecin",
-        "predicted": 14.4,
+        "predicted": 14.9,
         "actual": null,
         "opponents": [
           "Legia Warszawa",
@@ -167,7 +167,7 @@
         "id": 1853,
         "name": "Bogdan Racovițan",
         "team": "raków częstochowa",
-        "predicted": 7.8,
+        "predicted": 8.1,
         "actual": null,
         "opponents": [
           "Wisła Płock"
@@ -183,7 +183,7 @@
         "id": 2686,
         "name": "Samuel Akere",
         "team": "wisła płock",
-        "predicted": 12.0,
+        "predicted": 12.3,
         "actual": null,
         "opponents": [
           "Raków Częstochowa",
@@ -198,8 +198,8 @@
       }
     ],
     "captain": "Pablo Rodríguez",
-    "predicted_total": 146.2,
-    "saved_at": "2026-12-14T08:43:30+00:00"
+    "predicted_total": 147.1,
+    "saved_at": "2026-12-15T15:11:01+00:00"
   },
   "17": {
     "round": 17,

@@ -5581,17 +5581,17 @@
   },
   {
     "round": 18,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "mae": 3.3,
     "mae_by_pos": {
-      "BR": 2.4,
+      "BR": 2.9,
       "OBR": 3.0,
       "POM": 3.9,
-      "NAP": 3.4
+      "NAP": 3.7
     },
-    "top10_mae": 8.0,
-    "hit_rate": 0.5,
-    "sample_size": 82,
+    "top10_mae": 8.1,
+    "hit_rate": 0.48,
+    "sample_size": 90,
     "worst_misses": [
       {
         "name": "Pablo Rodríguez",
@@ -5612,16 +5612,16 @@
         "error": 10.0
       },
       {
+        "name": "Andréas Katsantónis",
+        "predicted": 7.5,
+        "actual": 16,
+        "error": -8.5
+      },
+      {
         "name": "Apóstolos Konstantópoulos",
         "predicted": 9.4,
         "actual": 1,
         "error": 8.4
-      },
-      {
-        "name": "Patrik Wålemark",
-        "predicted": 12.6,
-        "actual": 5,
-        "error": 7.6
       }
     ],
     "best_hits": [
@@ -5712,15 +5712,6 @@
         "error": -0.4
       },
       {
-        "player_id": "1026",
-        "name": "Mateusz Lis",
-        "position": "BR",
-        "team": "lech poznań",
-        "predicted": 5.5,
-        "actual": 6,
-        "error": -0.5
-      },
-      {
         "player_id": "2968",
         "name": "Adrian Żulewski",
         "position": "OBR",
@@ -5736,6 +5727,15 @@
         "team": "lech poznań",
         "predicted": 7.6,
         "actual": 7,
+        "error": 0.6
+      },
+      {
+        "player_id": "2016",
+        "name": "Jakub Lewicki",
+        "position": "OBR",
+        "team": "piast gliwice",
+        "predicted": 3.6,
+        "actual": 3,
         "error": 0.6
       },
       {
@@ -5793,6 +5793,15 @@
         "error": 0.9
       },
       {
+        "player_id": "2925",
+        "name": "Maciek Kucharski",
+        "position": "NAP",
+        "team": "piast gliwice",
+        "predicted": 1.1,
+        "actual": 2,
+        "error": -0.9
+      },
+      {
         "player_id": "1092",
         "name": "Piotr Samiec-Talar",
         "position": "POM",
@@ -5800,6 +5809,15 @@
         "predicted": 3.0,
         "actual": 2,
         "error": 1.0
+      },
+      {
+        "player_id": "2728",
+        "name": "Juande Rivas",
+        "position": "OBR",
+        "team": "piast gliwice",
+        "predicted": 5.1,
+        "actual": 4,
+        "error": 1.1
       },
       {
         "player_id": "1507",
@@ -5863,6 +5881,15 @@
         "predicted": 0.6,
         "actual": 2,
         "error": -1.4
+      },
+      {
+        "player_id": "1026",
+        "name": "Mateusz Lis",
+        "position": "BR",
+        "team": "lech poznań",
+        "predicted": 5.5,
+        "actual": 7,
+        "error": -1.5
       },
       {
         "player_id": "2895",
@@ -6009,15 +6036,6 @@
         "error": 2.8
       },
       {
-        "player_id": "480",
-        "name": "Bartosz Nowak",
-        "position": "POM",
-        "team": "gks katowice",
-        "predicted": 9.1,
-        "actual": 12,
-        "error": -2.9
-      },
-      {
         "player_id": "2848",
         "name": "Ondřej Zmrzlý",
         "position": "OBR",
@@ -6025,6 +6043,15 @@
         "predicted": 4.9,
         "actual": 2,
         "error": 2.9
+      },
+      {
+        "player_id": "2747",
+        "name": "Hugo Vallejo",
+        "position": "POM",
+        "team": "piast gliwice",
+        "predicted": 6.0,
+        "actual": 3,
+        "error": 3.0
       },
       {
         "player_id": "2295",
@@ -6126,6 +6153,15 @@
         "error": 3.4
       },
       {
+        "player_id": "2924",
+        "name": "Domen Gril",
+        "position": "BR",
+        "team": "piast gliwice",
+        "predicted": 6.6,
+        "actual": 3,
+        "error": 3.6
+      },
+      {
         "player_id": "3021",
         "name": "Alessandro Riccio",
         "position": "OBR",
@@ -6171,12 +6207,12 @@
         "error": 3.8
       },
       {
-        "player_id": "2919",
-        "name": "Robert Deziel",
-        "position": "OBR",
-        "team": "legia warszawa",
-        "predicted": 4.1,
-        "actual": 8,
+        "player_id": "480",
+        "name": "Bartosz Nowak",
+        "position": "POM",
+        "team": "gks katowice",
+        "predicted": 9.1,
+        "actual": 13,
         "error": -3.9
       },
       {
@@ -6234,21 +6270,21 @@
         "error": 4.5
       },
       {
-        "player_id": "2881",
-        "name": "Ángel Rodado",
-        "position": "NAP",
-        "team": "wisła kraków",
-        "predicted": 5.5,
-        "actual": 10,
-        "error": -4.5
-      },
-      {
         "player_id": "2679",
         "name": "Paul Mukairu",
         "position": "POM",
         "team": "pogoń szczecin",
         "predicted": 6.6,
         "actual": 2,
+        "error": 4.6
+      },
+      {
+        "player_id": "1455",
+        "name": "Aleks Ławniczak",
+        "position": "OBR",
+        "team": "zagłębie lubin",
+        "predicted": 4.6,
+        "actual": 0,
         "error": 4.6
       },
       {
@@ -6270,6 +6306,15 @@
         "error": 4.9
       },
       {
+        "player_id": "2919",
+        "name": "Robert Deziel",
+        "position": "OBR",
+        "team": "legia warszawa",
+        "predicted": 4.1,
+        "actual": 9,
+        "error": -4.9
+      },
+      {
         "player_id": "1464",
         "name": "Kajetan Szmyt",
         "position": "POM",
@@ -6286,6 +6331,15 @@
         "predicted": 7.4,
         "actual": 2,
         "error": 5.4
+      },
+      {
+        "player_id": "2881",
+        "name": "Ángel Rodado",
+        "position": "NAP",
+        "team": "wisła kraków",
+        "predicted": 5.5,
+        "actual": 11,
+        "error": -5.5
       },
       {
         "player_id": "2989",
@@ -6313,6 +6367,15 @@
         "predicted": 9.1,
         "actual": 3,
         "error": 6.1
+      },
+      {
+        "player_id": "724",
+        "name": "Zlatan Alomerović",
+        "position": "BR",
+        "team": "zagłębie lubin",
+        "predicted": 5.2,
+        "actual": -1,
+        "error": 6.2
       },
       {
         "player_id": "1712",
@@ -6367,6 +6430,15 @@
         "predicted": 9.4,
         "actual": 1,
         "error": 8.4
+      },
+      {
+        "player_id": "2502",
+        "name": "Andréas Katsantónis",
+        "position": "NAP",
+        "team": "piast gliwice",
+        "predicted": 7.5,
+        "actual": 16,
+        "error": -8.5
       },
       {
         "player_id": "2686",
