@@ -34,10 +34,6 @@ on:
 
   # AUTO-SCHEDULE-START
   schedule:
-    - cron: '45 13 13 12 *'  # K18 13.12 mecz 12:15 CET → +2.5h 14:45 CET
-    - cron: '15 16 13 12 *'  # K18 13.12 mecz 14:45 CET → +2.5h 17:15 CET
-    - cron: '0 19 13 12 *'  # K18 13.12 mecz 17:30 CET → +2.5h 20:00 CET
-    - cron: '30 20 14 12 *'  # K18 14.12 mecz 19:00 CET → +2.5h 21:30 CET
     - cron: '0 19 16 12 *'  # K18 16.12 mecz 17:30 CET → +2.5h 20:00 CET
     - cron: '30 21 16 12 *'  # K18 16.12 mecz 20:00 CET → +2.5h 22:30 CET
     - cron: '30 21 17 12 *'  # K18 17.12 mecz 20:00 CET → +2.5h 22:30 CET
