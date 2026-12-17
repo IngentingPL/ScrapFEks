@@ -1,17 +1,113 @@
 {
-  "round": 18,
+  "round": 13,
   "max_z_klubu": 3,
-  "formation": "4-4-2",
+  "formation": "3-4-3",
   "players": [
     {
       "position": "DEF",
       "id": 1922,
       "name": "Dominik Piła",
       "team": "cracovia",
-      "predicted": 8.3,
+      "predicted": 9.5,
       "actual": null,
       "opponents": [
-        "Lech Poznań"
+        "Motor Lublin"
+      ],
+      "is_home_list": [
+        true
+      ],
+      "fixtures_count": 1,
+      "is_captain": false
+    },
+    {
+      "position": "MID",
+      "id": 480,
+      "name": "Bartosz Nowak",
+      "team": "gks katowice",
+      "predicted": 10.7,
+      "actual": null,
+      "opponents": [
+        "Widzew Łódź"
+      ],
+      "is_home_list": [
+        true
+      ],
+      "fixtures_count": 1,
+      "is_captain": true
+    },
+    {
+      "position": "DEF",
+      "id": 166,
+      "name": "Rafał Janicki",
+      "team": "górnik zabrze",
+      "predicted": 6.8,
+      "actual": null,
+      "opponents": [
+        "Legia Warszawa"
+      ],
+      "is_home_list": [
+        true
+      ],
+      "fixtures_count": 1,
+      "is_captain": false
+    },
+    {
+      "position": "MID",
+      "id": 2110,
+      "name": "Camilo Mena",
+      "team": "korona kielce",
+      "predicted": 8.5,
+      "actual": null,
+      "opponents": [
+        "Zagłębie Lubin"
+      ],
+      "is_home_list": [
+        false
+      ],
+      "fixtures_count": 1,
+      "is_captain": false
+    },
+    {
+      "position": "MID",
+      "id": 2717,
+      "name": "Pablo Rodríguez",
+      "team": "lech poznań",
+      "predicted": 8.7,
+      "actual": null,
+      "opponents": [
+        "Wisła Kraków"
+      ],
+      "is_home_list": [
+        true
+      ],
+      "fixtures_count": 1,
+      "is_captain": false
+    },
+    {
+      "position": "MID",
+      "id": 2498,
+      "name": "Patrik Wålemark",
+      "team": "lech poznań",
+      "predicted": 6.9,
+      "actual": null,
+      "opponents": [
+        "Wisła Kraków"
+      ],
+      "is_home_list": [
+        true
+      ],
+      "fixtures_count": 1,
+      "is_captain": false
+    },
+    {
+      "position": "FWD",
+      "id": 1475,
+      "name": "Mikael Ishak",
+      "team": "lech poznań",
+      "predicted": 10.6,
+      "actual": null,
+      "opponents": [
+        "Wisła Kraków"
       ],
       "is_home_list": [
         true
@@ -21,110 +117,18 @@
     },
     {
       "position": "GK",
-      "id": 1795,
-      "name": "Sławomir Abramowicz",
-      "team": "jagiellonia białystok",
-      "predicted": 8.6,
+      "id": 2924,
+      "name": "Domen Gril",
+      "team": "piast gliwice",
+      "predicted": 5.2,
       "actual": null,
       "opponents": [
-        "Korona Kielce",
-        "Pogoń Szczecin"
-      ],
-      "is_home_list": [
-        false,
-        true
-      ],
-      "fixtures_count": 2,
-      "is_captain": false
-    },
-    {
-      "position": "DEF",
-      "id": 2685,
-      "name": "Apóstolos Konstantópoulos",
-      "team": "jagiellonia białystok",
-      "predicted": 9.0,
-      "actual": null,
-      "opponents": [
-        "Korona Kielce",
-        "Pogoń Szczecin"
-      ],
-      "is_home_list": [
-        false,
-        true
-      ],
-      "fixtures_count": 2,
-      "is_captain": false
-    },
-    {
-      "position": "MID",
-      "id": 765,
-      "name": "Jesús Imaz",
-      "team": "jagiellonia białystok",
-      "predicted": 13.1,
-      "actual": null,
-      "opponents": [
-        "Korona Kielce",
-        "Pogoń Szczecin"
-      ],
-      "is_home_list": [
-        false,
-        true
-      ],
-      "fixtures_count": 2,
-      "is_captain": false
-    },
-    {
-      "position": "DEF",
-      "id": 2123,
-      "name": "Michał Gurgul",
-      "team": "lech poznań",
-      "predicted": 10.7,
-      "actual": null,
-      "opponents": [
-        "Cracovia",
         "Wisła Płock"
       ],
       "is_home_list": [
-        false,
         false
       ],
-      "fixtures_count": 2,
-      "is_captain": false
-    },
-    {
-      "position": "MID",
-      "id": 2717,
-      "name": "Pablo Rodríguez",
-      "team": "lech poznań",
-      "predicted": 19.9,
-      "actual": null,
-      "opponents": [
-        "Cracovia",
-        "Wisła Płock"
-      ],
-      "is_home_list": [
-        false,
-        false
-      ],
-      "fixtures_count": 2,
-      "is_captain": true
-    },
-    {
-      "position": "MID",
-      "id": 2498,
-      "name": "Patrik Wålemark",
-      "team": "lech poznań",
-      "predicted": 12.3,
-      "actual": null,
-      "opponents": [
-        "Cracovia",
-        "Wisła Płock"
-      ],
-      "is_home_list": [
-        false,
-        false
-      ],
-      "fixtures_count": 2,
+      "fixtures_count": 1,
       "is_captain": false
     },
     {
@@ -132,13 +136,13 @@
       "id": 2502,
       "name": "Andréas Katsantónis",
       "team": "piast gliwice",
-      "predicted": 10.0,
+      "predicted": 8.3,
       "actual": null,
       "opponents": [
-        "Zagłębie Lubin"
+        "Wisła Płock"
       ],
       "is_home_list": [
-        true
+        false
       ],
       "fixtures_count": 1,
       "is_captain": false
@@ -148,28 +152,10 @@
       "id": 1987,
       "name": "Jordi Sánchez",
       "team": "pogoń szczecin",
-      "predicted": 14.9,
+      "predicted": 8.5,
       "actual": null,
       "opponents": [
-        "Legia Warszawa",
-        "Jagiellonia Białystok"
-      ],
-      "is_home_list": [
-        false,
-        false
-      ],
-      "fixtures_count": 2,
-      "is_captain": false
-    },
-    {
-      "position": "DEF",
-      "id": 1853,
-      "name": "Bogdan Racovițan",
-      "team": "raków częstochowa",
-      "predicted": 8.1,
-      "actual": null,
-      "opponents": [
-        "Wisła Płock"
+        "Raków Częstochowa"
       ],
       "is_home_list": [
         false
@@ -178,24 +164,22 @@
       "is_captain": false
     },
     {
-      "position": "MID",
-      "id": 2686,
-      "name": "Samuel Akere",
-      "team": "wisła płock",
-      "predicted": 12.3,
+      "position": "DEF",
+      "id": 1853,
+      "name": "Bogdan Racovițan",
+      "team": "raków częstochowa",
+      "predicted": 7.1,
       "actual": null,
       "opponents": [
-        "Raków Częstochowa",
-        "Lech Poznań"
+        "Pogoń Szczecin"
       ],
       "is_home_list": [
-        true,
         true
       ],
-      "fixtures_count": 2,
+      "fixtures_count": 1,
       "is_captain": false
     }
   ],
-  "captain": "Pablo Rodríguez",
-  "predicted_total": 147.1
+  "captain": "Bartosz Nowak",
+  "predicted_total": 101.5
 }

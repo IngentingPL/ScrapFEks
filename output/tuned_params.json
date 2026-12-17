@@ -1,14 +1,14 @@
 {
-  "last_tuned": "2026-12-15",
+  "last_tuned": "2026-12-17",
   "rounds_used": 16,
   "accepted": true,
   "mode": "full_pipeline",
-  "full_samples": 90,
-  "full_mae_before": 3.1,
-  "full_mae_after": 2.6,
+  "full_samples": 154,
+  "full_mae_before": 2.6,
+  "full_mae_after": 2.4,
   "decay": 0.6,
   "fdr_strength": 1.2,
-  "home_away_bonus": 0.0,
+  "home_away_bonus": 0.05,
   "trend_threshold": 3.0,
   "trend_bonus": 0.1,
   "stability_bonus": 0.02,
@@ -16,7 +16,7 @@
   "opponent_form_bonus": 0.05,
   "lookback_threshold_high": 10,
   "lookback_max": 7,
-  "mae_before": 3.1,
-  "mae_after": 2.6,
-  "improvement_pct": 15.2
+  "mae_before": 2.6,
+  "mae_after": 2.4,
+  "improvement_pct": 8.7
 }

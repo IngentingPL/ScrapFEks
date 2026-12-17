@@ -948,14 +948,78 @@
   "13": {
     "round": 13,
     "max_z_klubu": 3,
-    "formation": "4-5-1",
+    "formation": "3-4-3",
     "players": [
       {
         "position": "DEF",
-        "id": "1712",
-        "name": "Joel Pereira",
+        "id": 1922,
+        "name": "Dominik Piła",
+        "team": "cracovia",
+        "predicted": 9.5,
+        "actual": null,
+        "opponents": [
+          "Motor Lublin"
+        ],
+        "is_home_list": [
+          true
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      },
+      {
+        "position": "MID",
+        "id": 480,
+        "name": "Bartosz Nowak",
+        "team": "gks katowice",
+        "predicted": 10.7,
+        "actual": null,
+        "opponents": [
+          "Widzew Łódź"
+        ],
+        "is_home_list": [
+          true
+        ],
+        "fixtures_count": 1,
+        "is_captain": true
+      },
+      {
+        "position": "DEF",
+        "id": 166,
+        "name": "Rafał Janicki",
+        "team": "górnik zabrze",
+        "predicted": 6.8,
+        "actual": null,
+        "opponents": [
+          "Legia Warszawa"
+        ],
+        "is_home_list": [
+          true
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      },
+      {
+        "position": "MID",
+        "id": 2110,
+        "name": "Camilo Mena",
+        "team": "korona kielce",
+        "predicted": 8.5,
+        "actual": null,
+        "opponents": [
+          "Zagłębie Lubin"
+        ],
+        "is_home_list": [
+          false
+        ],
+        "fixtures_count": 1,
+        "is_captain": false
+      },
+      {
+        "position": "MID",
+        "id": 2717,
+        "name": "Pablo Rodríguez",
         "team": "lech poznań",
-        "predicted": 5.9,
+        "predicted": 8.7,
         "actual": null,
         "opponents": [
           "Wisła Kraków"
@@ -968,10 +1032,10 @@
       },
       {
         "position": "MID",
-        "id": "2717",
-        "name": "Pablo Rodríguez",
+        "id": 2498,
+        "name": "Patrik Wålemark",
         "team": "lech poznań",
-        "predicted": 13.0,
+        "predicted": 6.9,
         "actual": null,
         "opponents": [
           "Wisła Kraków"
@@ -980,12 +1044,12 @@
           true
         ],
         "fixtures_count": 1,
-        "is_captain": true
+        "is_captain": false
       },
       {
-        "position": "MID",
-        "id": "2498",
-        "name": "Patrik Wålemark",
+        "position": "FWD",
+        "id": 1475,
+        "name": "Mikael Ishak",
         "team": "lech poznań",
         "predicted": 10.6,
         "actual": null,
@@ -999,27 +1063,11 @@
         "is_captain": false
       },
       {
-        "position": "DEF",
-        "id": "923",
-        "name": "Rafał Augustyniak",
-        "team": "legia warszawa",
-        "predicted": 7.6,
-        "actual": null,
-        "opponents": [
-          "Górnik Zabrze"
-        ],
-        "is_home_list": [
-          false
-        ],
-        "fixtures_count": 1,
-        "is_captain": false
-      },
-      {
-        "position": "MID",
-        "id": "2747",
-        "name": "Hugo Vallejo",
+        "position": "GK",
+        "id": 2924,
+        "name": "Domen Gril",
         "team": "piast gliwice",
-        "predicted": 7.8,
+        "predicted": 5.2,
         "actual": null,
         "opponents": [
           "Wisła Płock"
@@ -1031,30 +1079,14 @@
         "is_captain": false
       },
       {
-        "position": "GK",
-        "id": "2286",
-        "name": "Valentin Cojocaru",
-        "team": "pogoń szczecin",
-        "predicted": 7.2,
+        "position": "FWD",
+        "id": 2502,
+        "name": "Andréas Katsantónis",
+        "team": "piast gliwice",
+        "predicted": 8.3,
         "actual": null,
         "opponents": [
-          "Raków Częstochowa"
-        ],
-        "is_home_list": [
-          false
-        ],
-        "fixtures_count": 1,
-        "is_captain": false
-      },
-      {
-        "position": "MID",
-        "id": "2679",
-        "name": "Paul Mukairu",
-        "team": "pogoń szczecin",
-        "predicted": 9.9,
-        "actual": null,
-        "opponents": [
-          "Raków Częstochowa"
+          "Wisła Płock"
         ],
         "is_home_list": [
           false
@@ -1064,10 +1096,10 @@
       },
       {
         "position": "FWD",
-        "id": "1987",
+        "id": 1987,
         "name": "Jordi Sánchez",
         "team": "pogoń szczecin",
-        "predicted": 8.7,
+        "predicted": 8.5,
         "actual": null,
         "opponents": [
           "Raków Częstochowa"
@@ -1079,46 +1111,14 @@
         "is_captain": false
       },
       {
-        "position": "MID",
-        "id": "1092",
-        "name": "Piotr Samiec-Talar",
-        "team": "śląsk wrocław",
-        "predicted": 10.7,
-        "actual": null,
-        "opponents": [
-          "Radomiak Radom"
-        ],
-        "is_home_list": [
-          false
-        ],
-        "fixtures_count": 1,
-        "is_captain": false
-      },
-      {
         "position": "DEF",
-        "id": "701",
-        "name": "Patryk Kun",
-        "team": "wisła płock",
-        "predicted": 6.1,
+        "id": 1853,
+        "name": "Bogdan Racovițan",
+        "team": "raków częstochowa",
+        "predicted": 7.1,
         "actual": null,
         "opponents": [
-          "Piast Gliwice"
-        ],
-        "is_home_list": [
-          true
-        ],
-        "fixtures_count": 1,
-        "is_captain": false
-      },
-      {
-        "position": "DEF",
-        "id": "2781",
-        "name": "Žan Rogelj",
-        "team": "wisła płock",
-        "predicted": 6.0,
-        "actual": null,
-        "opponents": [
-          "Piast Gliwice"
+          "Pogoń Szczecin"
         ],
         "is_home_list": [
           true
@@ -1127,8 +1127,8 @@
         "is_captain": false
       }
     ],
-    "captain": "Pablo Rodríguez",
-    "predicted_total": 106.5,
-    "saved_at": "2026-10-30T21:46:34+00:00"
+    "captain": "Bartosz Nowak",
+    "predicted_total": 101.5,
+    "saved_at": "2026-12-17T00:52:05+00:00"
   }
 }
