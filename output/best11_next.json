@@ -1,7 +1,7 @@
 {
   "round": 13,
   "max_z_klubu": 3,
-  "formation": "3-4-3",
+  "formation": "4-3-3",
   "players": [
     {
       "position": "DEF",
@@ -12,6 +12,22 @@
       "actual": null,
       "opponents": [
         "Motor Lublin"
+      ],
+      "is_home_list": [
+        true
+      ],
+      "fixtures_count": 1,
+      "is_captain": false
+    },
+    {
+      "position": "DEF",
+      "id": 994,
+      "name": "Lukas Klemenz",
+      "team": "gks katowice",
+      "predicted": 6.6,
+      "actual": null,
+      "opponents": [
+        "Widzew Łódź"
       ],
       "is_home_list": [
         true
@@ -33,7 +49,7 @@
         true
       ],
       "fixtures_count": 1,
-      "is_captain": true
+      "is_captain": false
     },
     {
       "position": "DEF",
@@ -47,6 +63,22 @@
       ],
       "is_home_list": [
         true
+      ],
+      "fixtures_count": 1,
+      "is_captain": false
+    },
+    {
+      "position": "MID",
+      "id": 1464,
+      "name": "Kajetan Szmyt",
+      "team": "jagiellonia białystok",
+      "predicted": 6.5,
+      "actual": null,
+      "opponents": [
+        "Wieczysta Kraków"
+      ],
+      "is_home_list": [
+        false
       ],
       "fixtures_count": 1,
       "is_captain": false
@@ -68,27 +100,11 @@
       "is_captain": false
     },
     {
-      "position": "MID",
-      "id": 2717,
-      "name": "Pablo Rodríguez",
+      "position": "GK",
+      "id": 1026,
+      "name": "Mateusz Lis",
       "team": "lech poznań",
-      "predicted": 9.1,
-      "actual": null,
-      "opponents": [
-        "Wisła Kraków"
-      ],
-      "is_home_list": [
-        true
-      ],
-      "fixtures_count": 1,
-      "is_captain": false
-    },
-    {
-      "position": "MID",
-      "id": 2498,
-      "name": "Patrik Wålemark",
-      "team": "lech poznań",
-      "predicted": 7.2,
+      "predicted": 6.7,
       "actual": null,
       "opponents": [
         "Wisła Kraków"
@@ -104,7 +120,7 @@
       "id": 1475,
       "name": "Mikael Ishak",
       "team": "lech poznań",
-      "predicted": 11.1,
+      "predicted": 12.3,
       "actual": null,
       "opponents": [
         "Wisła Kraków"
@@ -113,23 +129,7 @@
         true
       ],
       "fixtures_count": 1,
-      "is_captain": false
-    },
-    {
-      "position": "GK",
-      "id": 2924,
-      "name": "Domen Gril",
-      "team": "piast gliwice",
-      "predicted": 5.0,
-      "actual": null,
-      "opponents": [
-        "Wisła Płock"
-      ],
-      "is_home_list": [
-        false
-      ],
-      "fixtures_count": 1,
-      "is_captain": false
+      "is_captain": true
     },
     {
       "position": "FWD",
@@ -180,6 +180,6 @@
       "is_captain": false
     }
   ],
-  "captain": "Bartosz Nowak",
-  "predicted_total": 103.9
+  "captain": "Mikael Ishak",
+  "predicted_total": 104.7
 }

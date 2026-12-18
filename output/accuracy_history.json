@@ -5581,23 +5581,23 @@
   },
   {
     "round": 18,
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "mae": 2.9,
     "mae_by_pos": {
-      "BR": 2.1,
+      "BR": 2.6,
       "OBR": 2.4,
-      "POM": 3.6,
-      "NAP": 3.6
+      "POM": 3.4,
+      "NAP": 3.7
     },
     "top10_mae": 6.7,
-    "hit_rate": 0.58,
+    "hit_rate": 0.59,
     "sample_size": 90,
     "worst_misses": [
       {
         "name": "Pablo Rodríguez",
         "predicted": 19.9,
-        "actual": 6,
-        "error": 13.9
+        "actual": 8,
+        "error": 11.9
       },
       {
         "name": "Jordi Sánchez",
@@ -5606,22 +5606,22 @@
         "error": 10.9
       },
       {
+        "name": "Mateusz Lis",
+        "predicted": 5.5,
+        "actual": 15,
+        "error": -9.5
+      },
+      {
+        "name": "Michał Gurgul",
+        "predicted": 10.7,
+        "actual": 2,
+        "error": 8.7
+      },
+      {
         "name": "Samuel Akere",
         "predicted": 12.3,
-        "actual": 2,
-        "error": 10.3
-      },
-      {
-        "name": "Patrik Wålemark",
-        "predicted": 12.3,
-        "actual": 5,
-        "error": 7.3
-      },
-      {
-        "name": "Allahyar Sayyadmanesh",
-        "predicted": 9.5,
-        "actual": 3,
-        "error": 6.5
+        "actual": 4,
+        "error": 8.3
       }
     ],
     "best_hits": [
@@ -5644,16 +5644,16 @@
         "error": 0.0
       },
       {
-        "name": "Luis Palma",
-        "predicted": 7.1,
-        "actual": 7,
-        "error": 0.1
-      },
-      {
         "name": "Jakub Lewicki",
         "predicted": 3.2,
         "actual": 3,
         "error": 0.2
+      },
+      {
+        "name": "Jean Carlos Silva",
+        "predicted": 1.7,
+        "actual": 2,
+        "error": -0.3
       }
     ],
     "details": [
@@ -5683,15 +5683,6 @@
         "predicted": 1.0,
         "actual": 1,
         "error": 0.0
-      },
-      {
-        "player_id": "2733",
-        "name": "Luis Palma",
-        "position": "POM",
-        "team": "lech poznań",
-        "predicted": 7.1,
-        "actual": 7,
-        "error": 0.1
       },
       {
         "player_id": "2016",
@@ -5739,6 +5730,15 @@
         "error": -0.4
       },
       {
+        "player_id": "2781",
+        "name": "Žan Rogelj",
+        "position": "OBR",
+        "team": "wisła płock",
+        "predicted": 4.4,
+        "actual": 4,
+        "error": 0.4
+      },
+      {
         "player_id": "2423",
         "name": "Mbaye N'Diaye",
         "position": "POM",
@@ -5772,15 +5772,6 @@
         "team": "jagiellonia białystok",
         "predicted": 8.6,
         "actual": 8,
-        "error": 0.6
-      },
-      {
-        "player_id": "701",
-        "name": "Patryk Kun",
-        "position": "OBR",
-        "team": "wisła płock",
-        "predicted": 5.6,
-        "actual": 5,
         "error": 0.6
       },
       {
@@ -5847,15 +5838,6 @@
         "error": -0.9
       },
       {
-        "player_id": "2000",
-        "name": "Lisandro Semedo",
-        "position": "POM",
-        "team": "wieczysta kraków",
-        "predicted": 5.0,
-        "actual": 6,
-        "error": -1.0
-      },
-      {
         "player_id": "2785",
         "name": "Hussein Ali",
         "position": "OBR",
@@ -5863,6 +5845,15 @@
         "predicted": 5.0,
         "actual": 4,
         "error": 1.0
+      },
+      {
+        "player_id": "1411",
+        "name": "Rafał Leszczyński",
+        "position": "BR",
+        "team": "wisła płock",
+        "predicted": 3.0,
+        "actual": 4,
+        "error": -1.0
       },
       {
         "player_id": "994",
@@ -5892,13 +5883,13 @@
         "error": 1.2
       },
       {
-        "player_id": "2779",
-        "name": "Deni Jurić",
-        "position": "NAP",
+        "player_id": "701",
+        "name": "Patryk Kun",
+        "position": "OBR",
         "team": "wisła płock",
-        "predicted": 3.3,
-        "actual": 2,
-        "error": 1.3
+        "predicted": 5.6,
+        "actual": 7,
+        "error": -1.4
       },
       {
         "player_id": "2387",
@@ -5928,13 +5919,13 @@
         "error": -1.4
       },
       {
-        "player_id": "1026",
-        "name": "Mateusz Lis",
-        "position": "BR",
-        "team": "lech poznań",
+        "player_id": "1653",
+        "name": "Adam Radwański",
+        "position": "POM",
+        "team": "wisła płock",
         "predicted": 5.5,
-        "actual": 7,
-        "error": -1.5
+        "actual": 4,
+        "error": 1.5
       },
       {
         "player_id": "2728",
@@ -5964,21 +5955,21 @@
         "error": 1.7
       },
       {
+        "player_id": "2733",
+        "name": "Luis Palma",
+        "position": "POM",
+        "team": "lech poznań",
+        "predicted": 7.1,
+        "actual": 9,
+        "error": -1.9
+      },
+      {
         "player_id": "2685",
         "name": "Apóstolos Konstantópoulos",
         "position": "OBR",
         "team": "jagiellonia białystok",
         "predicted": 9.0,
         "actual": 7,
-        "error": 2.0
-      },
-      {
-        "player_id": "1411",
-        "name": "Rafał Leszczyński",
-        "position": "BR",
-        "team": "wisła płock",
-        "predicted": 3.0,
-        "actual": 1,
         "error": 2.0
       },
       {
@@ -5998,6 +5989,15 @@
         "predicted": 6.1,
         "actual": 4,
         "error": 2.1
+      },
+      {
+        "player_id": "1169",
+        "name": "Mateusz Skrzypczak",
+        "position": "OBR",
+        "team": "lech poznań",
+        "predicted": 6.2,
+        "actual": 4,
+        "error": 2.2
       },
       {
         "player_id": "3021",
@@ -6045,15 +6045,6 @@
         "error": 2.3
       },
       {
-        "player_id": "2781",
-        "name": "Žan Rogelj",
-        "position": "OBR",
-        "team": "wisła płock",
-        "predicted": 4.4,
-        "actual": 2,
-        "error": 2.4
-      },
-      {
         "player_id": "2417",
         "name": "Filip Luberecki",
         "position": "OBR",
@@ -6061,6 +6052,15 @@
         "predicted": 0.4,
         "actual": -2,
         "error": 2.4
+      },
+      {
+        "player_id": "2943",
+        "name": "Peter González",
+        "position": "POM",
+        "team": "górnik zabrze",
+        "predicted": 4.4,
+        "actual": 7,
+        "error": -2.6
       },
       {
         "player_id": "2945",
@@ -6088,6 +6088,15 @@
         "predicted": 1.6,
         "actual": -1,
         "error": 2.6
+      },
+      {
+        "player_id": "2698",
+        "name": "Leo Bengtsson",
+        "position": "POM",
+        "team": "lech poznań",
+        "predicted": 6.7,
+        "actual": 4,
+        "error": 2.7
       },
       {
         "player_id": "2679",
@@ -6153,15 +6162,6 @@
         "error": -3.1
       },
       {
-        "player_id": "1169",
-        "name": "Mateusz Skrzypczak",
-        "position": "OBR",
-        "team": "lech poznań",
-        "predicted": 6.2,
-        "actual": 3,
-        "error": 3.2
-      },
-      {
         "player_id": "1770",
         "name": "Tomasz Pieńko",
         "position": "POM",
@@ -6171,12 +6171,12 @@
         "error": 3.2
       },
       {
-        "player_id": "2848",
-        "name": "Ondřej Zmrzlý",
-        "position": "OBR",
-        "team": "górnik zabrze",
-        "predicted": 5.3,
-        "actual": 2,
+        "player_id": "2779",
+        "name": "Deni Jurić",
+        "position": "NAP",
+        "team": "wisła płock",
+        "predicted": 3.3,
+        "actual": 0,
         "error": 3.3
       },
       {
@@ -6196,15 +6196,6 @@
         "predicted": 1.4,
         "actual": -2,
         "error": 3.4
-      },
-      {
-        "player_id": "1653",
-        "name": "Adam Radwański",
-        "position": "POM",
-        "team": "wisła płock",
-        "predicted": 5.5,
-        "actual": 2,
-        "error": 3.5
       },
       {
         "player_id": "2481",
@@ -6243,15 +6234,6 @@
         "error": 3.6
       },
       {
-        "player_id": "2698",
-        "name": "Leo Bengtsson",
-        "position": "POM",
-        "team": "lech poznań",
-        "predicted": 6.7,
-        "actual": 3,
-        "error": 3.7
-      },
-      {
         "player_id": "2924",
         "name": "Domen Gril",
         "position": "BR",
@@ -6268,6 +6250,24 @@
         "predicted": 5.8,
         "actual": 2,
         "error": 3.8
+      },
+      {
+        "player_id": "2989",
+        "name": "Afonso Silva",
+        "position": "OBR",
+        "team": "wisła płock",
+        "predicted": 7.0,
+        "actual": 3,
+        "error": 4.0
+      },
+      {
+        "player_id": "1712",
+        "name": "Joel Pereira",
+        "position": "OBR",
+        "team": "lech poznań",
+        "predicted": 9.2,
+        "actual": 5,
+        "error": 4.2
       },
       {
         "player_id": "1327",
@@ -6369,6 +6369,15 @@
         "error": -5.2
       },
       {
+        "player_id": "2917",
+        "name": "Allahyar Sayyadmanesh",
+        "position": "POM",
+        "team": "lech poznań",
+        "predicted": 9.5,
+        "actual": 4,
+        "error": 5.5
+      },
+      {
         "player_id": "2881",
         "name": "Ángel Rodado",
         "position": "NAP",
@@ -6405,40 +6414,13 @@
         "error": 6.0
       },
       {
-        "player_id": "2989",
-        "name": "Afonso Silva",
-        "position": "OBR",
-        "team": "wisła płock",
-        "predicted": 7.0,
-        "actual": 1,
-        "error": 6.0
-      },
-      {
-        "player_id": "1712",
-        "name": "Joel Pereira",
-        "position": "OBR",
-        "team": "lech poznań",
-        "predicted": 9.2,
-        "actual": 3,
-        "error": 6.2
-      },
-      {
-        "player_id": "2917",
-        "name": "Allahyar Sayyadmanesh",
-        "position": "POM",
-        "team": "lech poznań",
-        "predicted": 9.5,
-        "actual": 3,
-        "error": 6.5
-      },
-      {
         "player_id": "2498",
         "name": "Patrik Wålemark",
         "position": "POM",
         "team": "lech poznań",
         "predicted": 12.3,
-        "actual": 5,
-        "error": 7.3
+        "actual": 6,
+        "error": 6.3
       },
       {
         "player_id": "2686",
@@ -6446,8 +6428,26 @@
         "position": "POM",
         "team": "wisła płock",
         "predicted": 12.3,
+        "actual": 4,
+        "error": 8.3
+      },
+      {
+        "player_id": "2123",
+        "name": "Michał Gurgul",
+        "position": "OBR",
+        "team": "lech poznań",
+        "predicted": 10.7,
         "actual": 2,
-        "error": 10.3
+        "error": 8.7
+      },
+      {
+        "player_id": "1026",
+        "name": "Mateusz Lis",
+        "position": "BR",
+        "team": "lech poznań",
+        "predicted": 5.5,
+        "actual": 15,
+        "error": -9.5
       },
       {
         "player_id": "1987",
@@ -6464,8 +6464,8 @@
         "position": "POM",
         "team": "lech poznań",
         "predicted": 19.9,
-        "actual": 6,
-        "error": 13.9
+        "actual": 8,
+        "error": 11.9
       }
     ],
     "predictions": [
